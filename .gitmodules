@@ -1,6 +1,6 @@
-[submodule "monero"]
-	path = monero
-	url = https://github.com/monero-project/monero
+[submodule "traaitt"]
+	path = traaitt
+	url = https://github.com/TRRXITTE/traaitt
 	ignore = all
 [submodule "external/quirc"]
 	path = external/quirc
