@@ -337,7 +337,7 @@ QVariantMap DaemonManager::validateDataDir(const QString &dataDir) const
 
 bool DaemonManager::checkLmdbExists(QString datadir) {
     if (datadir.isEmpty() || datadir.isNull()) {
-        datadir = QString::fromStdString(tools::get_default_data_dir());
+        datadir = QString::fromStdString(Tools::getDefaultDataDirectory());
     }
     return validateDataDir(datadir).value("lmdbExists").value<bool>();
 }

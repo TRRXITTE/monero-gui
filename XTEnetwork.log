@@ -1,0 +1,261 @@
+2025-Dec-26 22:13:44.271795 INFO    [daemon] 
+
+||====================================================================||
+||////////////////////////////////////////////////////////////////////||
+|| 100$ =================| FEDERAL RESERVE NOTE |=============== 100$ ||
+|||||                    ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾                  |||||
+||<<|    TRRXITTE Int.                                             |>>||
+||>>|                          88888888888         T44737133B      |<<||
+||<<|                              888                             |>>||
+||>>|                              888                             |<<||
+||<<|      T44737133B              888             One Hundred     |>>||
+||>>|                                                              |<<||
+||<<|      Treasurer     ________________________     Secretary 17 |>>||
+|||||                   |UNITED STATES OF AMERICA|                 |||||
+|| 100$ ==================  ONE HUNDRED traaitt ================ 100$ ||
+||////////////////////////////////////////////////////////////////////||
+||====================================================================||
+
+ traaitt v0.10.45.00 ()
+ This software is distributed under the General Public License v3.0
+
+ Copyright 2020 - TODAY, TRRXITTE Int., incorporate
+
+ Additional Copyright(s) may apply, please see the included LICENSE file for more information.
+ If you did not receive a copy of the LICENSE, please visit:
+ https://traaitt.com/LICENSE
+
+
+2025-Dec-26 22:13:44.272891 INFO    [daemon] Program Working Directory: "/Users/traaitt/Documents/GitHub/monero-gui"
+2025-Dec-26 22:13:44.272971 INFO    [daemon] Loading Checkpoints for faster initial sync...
+2025-Dec-26 22:13:44.273009 INFO    [daemon] Loaded 8 default checkpoints
+2025-Dec-26 22:13:44.273318 INFO    [RocksDBWrapper] Opening Database in /Users/traaitt/.traaitt/DB
+2025-Dec-26 22:13:44.274981 ERROR   [RocksDBWrapper] DB Error. DB can't be opened in /Users/traaitt/.traaitt/DB. Error: IO error: While lock file: /Users/traaitt/.traaitt/DB/LOCK: Resource temporarily unavailable
+2025-Dec-26 22:13:44.275216 ERROR   [daemon] Exception: IO error
+2025-Dec-26 22:13:49.883074 INFO    [daemon] 
+
+||====================================================================||
+||////////////////////////////////////////////////////////////////////||
+|| 100$ =================| FEDERAL RESERVE NOTE |=============== 100$ ||
+|||||                    ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾                  |||||
+||<<|    TRRXITTE Int.                                             |>>||
+||>>|                          88888888888         T44737133B      |<<||
+||<<|                              888                             |>>||
+||>>|                              888                             |<<||
+||<<|      T44737133B              888             One Hundred     |>>||
+||>>|                                                              |<<||
+||<<|      Treasurer     ________________________     Secretary 17 |>>||
+|||||                   |UNITED STATES OF AMERICA|                 |||||
+|| 100$ ==================  ONE HUNDRED traaitt ================ 100$ ||
+||////////////////////////////////////////////////////////////////////||
+||====================================================================||
+
+ traaitt v0.10.45.00 ()
+ This software is distributed under the General Public License v3.0
+
+ Copyright 2020 - TODAY, TRRXITTE Int., incorporate
+
+ Additional Copyright(s) may apply, please see the included LICENSE file for more information.
+ If you did not receive a copy of the LICENSE, please visit:
+ https://traaitt.com/LICENSE
+
+
+2025-Dec-26 22:13:49.885328 INFO    [daemon] Program Working Directory: "/Users/traaitt/Documents/GitHub/monero-gui"
+2025-Dec-26 22:13:49.885426 INFO    [daemon] Loading Checkpoints for faster initial sync...
+2025-Dec-26 22:13:49.885451 INFO    [daemon] Loaded 8 default checkpoints
+2025-Dec-26 22:13:49.885749 INFO    [RocksDBWrapper] Opening Database in /Users/traaitt/.traaitt/DB
+2025-Dec-26 22:13:49.894806 INFO    [RocksDBWrapper] Database opened in /Users/traaitt/.traaitt/DB
+2025-Dec-26 22:13:49.895150 INFO    [daemon] Initializing core...
+2025-Dec-26 22:13:49.896423 INFO    [daemon] XTEnetwork core initialized
+2025-Dec-26 22:13:49.896646 INFO    [daemon] Initializing p2p server...
+2025-Dec-26 22:13:49.910245 INFO    [node_server] Generated new peer ID: 4705573538065220363
+2025-Dec-26 22:13:49.910302 INFO    [node_server] Binding on 0.0.0.0:14451
+2025-Dec-26 22:13:49.910392 INFO    [node_server] Net service bound on 0.0.0.0:14451
+2025-Dec-26 22:13:49.910413 INFO    [node_server] Attempting to add IGD port mapping.
+2025-Dec-26 22:13:53.915081 INFO    [node_server] No IGD was found.
+2025-Dec-26 22:13:53.915193 INFO    [daemon] P2P server initialized.
+2025-Dec-26 22:13:53.915337 INFO    [daemon] Starting core rpc server on address 127.0.0.1:14485
+2025-Dec-26 22:13:53.915470 INFO    [daemon] Core RPC server started.
+2025-Dec-26 22:13:53.915502 INFO    [daemon] Starting P2P network loop...
+2025-Dec-26 22:13:53.915518 INFO    [node_server] Starting XTEnetwork server
+2025-Dec-26 22:14:40.270163 INFO    [node_server] Stop signal sent, please only EXIT or CTRL+C one time to avoid stalling the shutdown process.
+2025-Dec-26 22:14:40.271807 INFO    [node_server] Stopping NodeServer and its 0 connections...
+2025-Dec-26 22:14:40.272032 DEBUG   [node_server] acceptLoop() is interrupted
+2025-Dec-26 22:14:40.272059 DEBUG   [node_server] acceptLoop finished
+2025-Dec-26 22:14:40.272401 DEBUG   [node_server] timedSyncLoop() is interrupted
+2025-Dec-26 22:14:40.272664 DEBUG   [node_server] timedSyncLoop finished
+2025-Dec-26 22:14:40.272723 DEBUG   [node_server] timeoutLoop() is interrupted
+2025-Dec-26 22:14:40.272816 DEBUG   [node_server] Handshake timed out
+2025-Dec-26 22:14:40.272858 DEBUG   [node_server] Connecting to 35.241.111.255:14451 (white=1, last_seen: never)...
+2025-Dec-26 22:14:45.276951 DEBUG   [node_server] Connection to 35.241.111.255:14451 timed out, interrupt it
+2025-Dec-26 22:14:45.277353 DEBUG   [node_server] Connection timed out
+2025-Dec-26 22:14:45.277398 DEBUG   [node_server] Connecting to 34.64.172.203:14451 (white=1, last_seen: never)...
+2025-Dec-26 22:14:46.797074 INFO    [node_server] Stop signal sent, please only EXIT or CTRL+C one time to avoid stalling the shutdown process.
+2025-Dec-26 22:14:46.996592 INFO    [node_server] Stop signal sent, please only EXIT or CTRL+C one time to avoid stalling the shutdown process.
+2025-Dec-26 22:14:47.540742 INFO    [node_server] Stop signal sent, please only EXIT or CTRL+C one time to avoid stalling the shutdown process.
+2025-Dec-26 22:14:47.768802 INFO    [node_server] Stop signal sent, please only EXIT or CTRL+C one time to avoid stalling the shutdown process.
+2025-Dec-26 22:14:47.951860 INFO    [node_server] Stop signal sent, please only EXIT or CTRL+C one time to avoid stalling the shutdown process.
+2025-Dec-26 22:14:50.279532 DEBUG   [node_server] Connection to 34.64.172.203:14451 timed out, interrupt it
+2025-Dec-26 22:14:50.352002 DEBUG   [node_server] Connection timed out
+2025-Dec-26 22:14:50.352270 DEBUG   [node_server] Connecting to 34.87.112.219:14451 (white=1, last_seen: never)...
+2025-Dec-26 22:14:55.374046 DEBUG   [node_server] Connection to 34.87.112.219:14451 timed out, interrupt it
+2025-Dec-26 22:14:55.374528 DEBUG   [node_server] Connection timed out
+2025-Dec-26 22:14:55.374568 DEBUG   [node_server] Connecting to 35.246.10.246:14451 (white=1, last_seen: never)...
+2025-Dec-26 22:14:55.879918 DEBUG   [node_server] Connection to 35.246.10.246:14451 failed: TcpConnector::connect, getsockopt failed, result=36, Operation now in progress
+2025-Dec-26 22:14:55.880273 DEBUG   [node_server] Connecting to 34.107.123.203:14451 (white=1, last_seen: never)...
+2025-Dec-26 22:15:11.500206 DEBUG   [node_server] Handshake with 34.107.123.203:14451 timed out, interrupt it
+2025-Dec-26 22:15:11.500847 DEBUG   [node_server] Handshake timed out
+2025-Dec-26 22:15:11.500937 ERROR   [node_server] Failed to connect to any of seed peers, continuing without seeds
+2025-Dec-26 22:15:12.503053 DEBUG   [node_server] onIdle finished
+2025-Dec-26 22:15:12.503263 INFO    [node_server] NodeServer loop stopped
+2025-Dec-26 22:15:12.503309 INFO    [daemon] p2p net loop stopped
+2025-Dec-26 22:15:12.503335 INFO    [daemon] Stopping core rpc server...
+2025-Dec-26 22:15:12.503525 INFO    [daemon] Deinitializing p2p...
+2025-Dec-26 22:15:12.504628 DEBUG   [Core] transactionPoolCleaningProcedure has been interrupted
+2025-Dec-26 22:15:12.505042 INFO    [RocksDBWrapper] Closing Database.
+2025-Dec-26 22:15:12.506513 INFO    [daemon] Node stopped.
+2025-Dec-26 22:15:21.488068 INFO    [daemon] 
+
+||====================================================================||
+||////////////////////////////////////////////////////////////////////||
+|| 100$ =================| FEDERAL RESERVE NOTE |=============== 100$ ||
+|||||                    ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾                  |||||
+||<<|    TRRXITTE Int.                                             |>>||
+||>>|                          88888888888         T44737133B      |<<||
+||<<|                              888                             |>>||
+||>>|                              888                             |<<||
+||<<|      T44737133B              888             One Hundred     |>>||
+||>>|                                                              |<<||
+||<<|      Treasurer     ________________________     Secretary 17 |>>||
+|||||                   |UNITED STATES OF AMERICA|                 |||||
+|| 100$ ==================  ONE HUNDRED traaitt ================ 100$ ||
+||////////////////////////////////////////////////////////////////////||
+||====================================================================||
+
+ traaitt v0.10.45.00 ()
+ This software is distributed under the General Public License v3.0
+
+ Copyright 2020 - TODAY, TRRXITTE Int., incorporate
+
+ Additional Copyright(s) may apply, please see the included LICENSE file for more information.
+ If you did not receive a copy of the LICENSE, please visit:
+ https://traaitt.com/LICENSE
+
+
+2025-Dec-26 22:15:21.489100 INFO    [daemon] Program Working Directory: "/Users/traaitt/Documents/GitHub/monero-gui"
+2025-Dec-26 22:15:21.489191 INFO    [daemon] Loading Checkpoints for faster initial sync...
+2025-Dec-26 22:15:21.489230 INFO    [daemon] Loaded 8 default checkpoints
+2025-Dec-26 22:15:21.489564 INFO    [RocksDBWrapper] Opening Database in /Users/traaitt/.traaitt/DB
+2025-Dec-26 22:15:21.496102 INFO    [RocksDBWrapper] Database opened in /Users/traaitt/.traaitt/DB
+2025-Dec-26 22:15:21.496395 INFO    [daemon] Initializing core...
+2025-Dec-26 22:15:21.497614 INFO    [daemon] XTEnetwork core initialized
+2025-Dec-26 22:15:21.497792 INFO    [daemon] Initializing p2p server...
+2025-Dec-26 22:15:21.507003 INFO    [node_server] Binding on 0.0.0.0:14451
+2025-Dec-26 22:15:21.507126 INFO    [node_server] Net service bound on 0.0.0.0:14451
+2025-Dec-26 22:15:21.507150 INFO    [node_server] Attempting to add IGD port mapping.
+2025-Dec-26 22:15:25.511696 INFO    [node_server] No IGD was found.
+2025-Dec-26 22:15:25.511825 INFO    [daemon] P2P server initialized.
+2025-Dec-26 22:15:25.511928 INFO    [daemon] Starting core rpc server on address 127.0.0.1:14485
+2025-Dec-26 22:15:25.512044 INFO    [daemon] Core RPC server started.
+2025-Dec-26 22:15:25.512076 INFO    [daemon] Starting P2P network loop...
+2025-Dec-26 22:15:25.512093 INFO    [node_server] Starting XTEnetwork server
+2025-Dec-26 22:15:41.368028 INFO    [node_server] Stop signal sent, please only EXIT or CTRL+C one time to avoid stalling the shutdown process.
+2025-Dec-26 22:15:41.368824 INFO    [node_server] Stopping NodeServer and its 0 connections...
+2025-Dec-26 22:15:41.368990 DEBUG   [node_server] acceptLoop() is interrupted
+2025-Dec-26 22:15:41.369015 DEBUG   [node_server] acceptLoop finished
+2025-Dec-26 22:15:41.369201 DEBUG   [node_server] timedSyncLoop() is interrupted
+2025-Dec-26 22:15:41.369221 DEBUG   [node_server] timedSyncLoop finished
+2025-Dec-26 22:15:41.369267 DEBUG   [node_server] timeoutLoop() is interrupted
+2025-Dec-26 22:15:41.369432 DEBUG   [node_server] Connection timed out
+2025-Dec-26 22:15:41.369451 DEBUG   [node_server] Connecting to 34.86.103.64:14451 (white=1, last_seen: never)...
+2025-Dec-26 22:15:56.973466 DEBUG   [node_server] Handshake with 34.86.103.64:14451 timed out, interrupt it
+2025-Dec-26 22:15:56.974130 DEBUG   [node_server] Handshake timed out
+2025-Dec-26 22:15:56.974185 DEBUG   [node_server] Connecting to 34.106.203.152:14451 (white=1, last_seen: never)...
+2025-Dec-26 22:16:11.031839 INFO    [daemon] 
+
+||====================================================================||
+||////////////////////////////////////////////////////////////////////||
+|| 100$ =================| FEDERAL RESERVE NOTE |=============== 100$ ||
+|||||                    ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾                  |||||
+||<<|    TRRXITTE Int.                                             |>>||
+||>>|                          88888888888         T44737133B      |<<||
+||<<|                              888                             |>>||
+||>>|                              888                             |<<||
+||<<|      T44737133B              888             One Hundred     |>>||
+||>>|                                                              |<<||
+||<<|      Treasurer     ________________________     Secretary 17 |>>||
+|||||                   |UNITED STATES OF AMERICA|                 |||||
+|| 100$ ==================  ONE HUNDRED traaitt ================ 100$ ||
+||////////////////////////////////////////////////////////////////////||
+||====================================================================||
+
+ traaitt v0.10.45.00 ()
+ This software is distributed under the General Public License v3.0
+
+ Copyright 2020 - TODAY, TRRXITTE Int., incorporate
+
+ Additional Copyright(s) may apply, please see the included LICENSE file for more information.
+ If you did not receive a copy of the LICENSE, please visit:
+ https://traaitt.com/LICENSE
+
+
+2025-Dec-26 22:16:11.033140 INFO    [daemon] Program Working Directory: "/Users/traaitt/Documents/GitHub/monero-gui"
+2025-Dec-26 22:16:11.033264 INFO    [daemon] Loading Checkpoints for faster initial sync...
+2025-Dec-26 22:16:11.033290 INFO    [daemon] Loaded 8 default checkpoints
+2025-Dec-26 22:16:11.033649 INFO    [RocksDBWrapper] Opening Database in /Users/traaitt/.traaitt/DB
+2025-Dec-26 22:16:11.035474 ERROR   [RocksDBWrapper] DB Error. DB can't be opened in /Users/traaitt/.traaitt/DB. Error: IO error: While lock file: /Users/traaitt/.traaitt/DB/LOCK: Resource temporarily unavailable
+2025-Dec-26 22:16:11.035724 ERROR   [daemon] Exception: IO error
+2025-Dec-26 22:16:12.427529 DEBUG   [node_server] Handshake with 34.106.203.152:14451 timed out, interrupt it
+2025-Dec-26 22:16:12.427808 DEBUG   [node_server] Handshake timed out
+2025-Dec-26 22:16:12.427921 DEBUG   [node_server] Connecting to 35.241.111.255:14451 (white=1, last_seen: never)...
+2025-Dec-26 22:16:17.431523 DEBUG   [node_server] Connection to 35.241.111.255:14451 timed out, interrupt it
+2025-Dec-26 22:16:17.431726 DEBUG   [node_server] Connection timed out
+2025-Dec-26 22:16:17.431798 DEBUG   [node_server] Connecting to 34.64.172.203:14451 (white=1, last_seen: never)...
+2025-Dec-26 22:16:20.060562 INFO    [daemon] 
+
+||====================================================================||
+||////////////////////////////////////////////////////////////////////||
+|| 100$ =================| FEDERAL RESERVE NOTE |=============== 100$ ||
+|||||                    ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾                  |||||
+||<<|    TRRXITTE Int.                                             |>>||
+||>>|                          88888888888         T44737133B      |<<||
+||<<|                              888                             |>>||
+||>>|                              888                             |<<||
+||<<|      T44737133B              888             One Hundred     |>>||
+||>>|                                                              |<<||
+||<<|      Treasurer     ________________________     Secretary 17 |>>||
+|||||                   |UNITED STATES OF AMERICA|                 |||||
+|| 100$ ==================  ONE HUNDRED traaitt ================ 100$ ||
+||////////////////////////////////////////////////////////////////////||
+||====================================================================||
+
+ traaitt v0.10.45.00 ()
+ This software is distributed under the General Public License v3.0
+
+ Copyright 2020 - TODAY, TRRXITTE Int., incorporate
+
+ Additional Copyright(s) may apply, please see the included LICENSE file for more information.
+ If you did not receive a copy of the LICENSE, please visit:
+ https://traaitt.com/LICENSE
+
+
+2025-Dec-26 22:16:20.061483 INFO    [daemon] Program Working Directory: "/Users/traaitt/Documents/GitHub/monero-gui"
+2025-Dec-26 22:16:20.061576 INFO    [daemon] Loading Checkpoints for faster initial sync...
+2025-Dec-26 22:16:20.061599 INFO    [daemon] Loaded 8 default checkpoints
+2025-Dec-26 22:16:20.061931 INFO    [RocksDBWrapper] Opening Database in /Users/traaitt/.traaitt/DB
+2025-Dec-26 22:16:20.072523 INFO    [RocksDBWrapper] Database opened in /Users/traaitt/.traaitt/DB
+2025-Dec-26 22:16:20.073012 INFO    [daemon] Initializing core...
+2025-Dec-26 22:16:20.075555 INFO    [daemon] XTEnetwork core initialized
+2025-Dec-26 22:16:20.075889 INFO    [daemon] Initializing p2p server...
+2025-Dec-26 22:16:20.084929 INFO    [node_server] Binding on 0.0.0.0:14451
+2025-Dec-26 22:16:20.085029 INFO    [node_server] Net service bound on 0.0.0.0:14451
+2025-Dec-26 22:16:20.085050 INFO    [node_server] Attempting to add IGD port mapping.
+2025-Dec-26 22:16:24.089612 INFO    [node_server] No IGD was found.
+2025-Dec-26 22:16:24.089742 INFO    [daemon] P2P server initialized.
+2025-Dec-26 22:16:24.089824 INFO    [daemon] Starting core rpc server on address 127.0.0.1:14485
+2025-Dec-26 22:16:24.090017 INFO    [daemon] Core RPC server started.
+2025-Dec-26 22:16:24.090047 INFO    [daemon] Starting P2P network loop...
+2025-Dec-26 22:16:24.090065 INFO    [node_server] Starting XTEnetwork server
+2025-Dec-26 22:17:36.173848 ERROR   [node_server] Failed to connect to any of seed peers, continuing without seeds
+2025-Dec-26 22:19:05.850482 ERROR   [node_server] Failed to connect to any of seed peers, continuing without seeds
+2025-Dec-26 22:20:35.695461 ERROR   [node_server] Failed to connect to any of seed peers, continuing without seeds

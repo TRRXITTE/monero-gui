@@ -218,6 +218,7 @@ traaitt/external/all: traaitt/external/cryptopp/all
 traaitt/external/all: traaitt/external/zstd/all
 traaitt/external/all: traaitt/external/lz4/all
 traaitt/external/all: traaitt/external/argon2/all
+traaitt/external/all: traaitt/external/qrcodegen/all
 .PHONY : traaitt/external/all
 
 # Recursive "codegen" directory target.
@@ -226,6 +227,7 @@ traaitt/external/codegen: traaitt/external/cryptopp/codegen
 traaitt/external/codegen: traaitt/external/zstd/codegen
 traaitt/external/codegen: traaitt/external/lz4/codegen
 traaitt/external/codegen: traaitt/external/argon2/codegen
+traaitt/external/codegen: traaitt/external/qrcodegen/codegen
 .PHONY : traaitt/external/codegen
 
 # Recursive "preinstall" directory target.
@@ -234,6 +236,7 @@ traaitt/external/preinstall: traaitt/external/cryptopp/preinstall
 traaitt/external/preinstall: traaitt/external/zstd/preinstall
 traaitt/external/preinstall: traaitt/external/lz4/preinstall
 traaitt/external/preinstall: traaitt/external/argon2/preinstall
+traaitt/external/preinstall: traaitt/external/qrcodegen/preinstall
 .PHONY : traaitt/external/preinstall
 
 # Recursive "clean" directory target.
@@ -243,6 +246,7 @@ traaitt/external/clean: traaitt/external/cryptopp/clean
 traaitt/external/clean: traaitt/external/zstd/clean
 traaitt/external/clean: traaitt/external/lz4/clean
 traaitt/external/clean: traaitt/external/argon2/clean
+traaitt/external/clean: traaitt/external/qrcodegen/clean
 .PHONY : traaitt/external/clean
 
 #=============================================================================
@@ -324,6 +328,25 @@ traaitt/external/miniupnpc/preinstall:
 # Recursive "clean" directory target.
 traaitt/external/miniupnpc/clean: traaitt/external/miniupnpc/CMakeFiles/upnpc-static.dir/clean
 .PHONY : traaitt/external/miniupnpc/clean
+
+#=============================================================================
+# Directory level rules for directory traaitt/external/qrcodegen
+
+# Recursive "all" directory target.
+traaitt/external/qrcodegen/all: traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/all
+.PHONY : traaitt/external/qrcodegen/all
+
+# Recursive "codegen" directory target.
+traaitt/external/qrcodegen/codegen: traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/codegen
+.PHONY : traaitt/external/qrcodegen/codegen
+
+# Recursive "preinstall" directory target.
+traaitt/external/qrcodegen/preinstall:
+.PHONY : traaitt/external/qrcodegen/preinstall
+
+# Recursive "clean" directory target.
+traaitt/external/qrcodegen/clean: traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/clean
+.PHONY : traaitt/external/qrcodegen/clean
 
 #=============================================================================
 # Directory level rules for directory traaitt/external/zstd
@@ -793,6 +816,38 @@ traaitt/external/argon2/CMakeFiles/argon2.dir/codegen:
 traaitt/external/argon2/CMakeFiles/argon2.dir/clean:
 	$(MAKE) $(MAKESILENT) -f traaitt/external/argon2/CMakeFiles/argon2.dir/build.make traaitt/external/argon2/CMakeFiles/argon2.dir/clean
 .PHONY : traaitt/external/argon2/CMakeFiles/argon2.dir/clean
+
+#=============================================================================
+# Target rules for target traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir
+
+# All Build rule for target.
+traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/all:
+	$(MAKE) $(MAKESILENT) -f traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/build.make traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/depend
+	$(MAKE) $(MAKESILENT) -f traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/build.make traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num= "Built target qrcodegen"
+.PHONY : traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/all
+
+# Build rule for subdir invocation for target.
+traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles 0
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles 0
+.PHONY : traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/rule
+
+# Convenience name for target.
+qrcodegen: traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/rule
+.PHONY : qrcodegen
+
+# codegen rule for target.
+traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/build.make traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num= "Finished codegen for target qrcodegen"
+.PHONY : traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/codegen
+
+# clean rule for target.
+traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/clean:
+	$(MAKE) $(MAKESILENT) -f traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/build.make traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/clean
+.PHONY : traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/clean
 
 #=============================================================================
 # Target rules for target traaitt/src/CMakeFiles/BlockchainExplorer.dir
@@ -2063,12 +2118,12 @@ traaitt/src/CMakeFiles/cli.dir/clean:
 external/CMakeFiles/quirc.dir/all:
 	$(MAKE) $(MAKESILENT) -f external/CMakeFiles/quirc.dir/build.make external/CMakeFiles/quirc.dir/depend
 	$(MAKE) $(MAKESILENT) -f external/CMakeFiles/quirc.dir/build.make external/CMakeFiles/quirc.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num= "Built target quirc"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=71 "Built target quirc"
 .PHONY : external/CMakeFiles/quirc.dir/all
 
 # Build rule for subdir invocation for target.
 external/CMakeFiles/quirc.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles 1
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/CMakeFiles/quirc.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles 0
 .PHONY : external/CMakeFiles/quirc.dir/rule
@@ -2080,7 +2135,7 @@ quirc: external/CMakeFiles/quirc.dir/rule
 # codegen rule for target.
 external/CMakeFiles/quirc.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f external/CMakeFiles/quirc.dir/build.make external/CMakeFiles/quirc.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num= "Finished codegen for target quirc"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=71 "Finished codegen for target quirc"
 .PHONY : external/CMakeFiles/quirc.dir/codegen
 
 # clean rule for target.
@@ -2189,9 +2244,12 @@ translations/CMakeFiles/translations_autogen.dir/clean:
 # Target rules for target src/CMakeFiles/traaittwallet++.dir
 
 # All Build rule for target.
+src/CMakeFiles/traaittwallet++.dir/all: src/CMakeFiles/traaittwallet++_autogen.dir/all
+src/CMakeFiles/traaittwallet++.dir/all: src/CMakeFiles/traaittwallet++_autogen_timestamp_deps.dir/all
 src/CMakeFiles/traaittwallet++.dir/all: traaitt/external/miniupnpc/CMakeFiles/upnpc-static.dir/all
 src/CMakeFiles/traaittwallet++.dir/all: traaitt/external/cryptopp/CMakeFiles/cryptopp-static.dir/all
 src/CMakeFiles/traaittwallet++.dir/all: traaitt/external/argon2/CMakeFiles/argon2.dir/all
+src/CMakeFiles/traaittwallet++.dir/all: traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/all
 src/CMakeFiles/traaittwallet++.dir/all: traaitt/src/CMakeFiles/Common.dir/all
 src/CMakeFiles/traaittwallet++.dir/all: traaitt/src/CMakeFiles/Config.dir/all
 src/CMakeFiles/traaittwallet++.dir/all: traaitt/src/CMakeFiles/Crypto.dir/all
@@ -2214,11 +2272,9 @@ src/CMakeFiles/traaittwallet++.dir/all: external/CMakeFiles/quirc.dir/all
 src/CMakeFiles/traaittwallet++.dir/all: translations/CMakeFiles/translations.dir/all
 src/CMakeFiles/traaittwallet++.dir/all: src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/all
 src/CMakeFiles/traaittwallet++.dir/all: src/zxcvbn-c/CMakeFiles/zxcvbn.dir/all
-src/CMakeFiles/traaittwallet++.dir/all: src/CMakeFiles/traaittwallet++_autogen.dir/all
-src/CMakeFiles/traaittwallet++.dir/all: src/CMakeFiles/traaittwallet++_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/traaittwallet++.dir/build.make src/CMakeFiles/traaittwallet++.dir/depend
 	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/traaittwallet++.dir/build.make src/CMakeFiles/traaittwallet++.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=71,72,73,74,75,76,77 "Built target traaittwallet++"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=72,73,74,75,76,77 "Built target traaittwallet++"
 .PHONY : src/CMakeFiles/traaittwallet++.dir/all
 
 # Build rule for subdir invocation for target.
@@ -2235,7 +2291,7 @@ traaittwallet++: src/CMakeFiles/traaittwallet++.dir/rule
 # codegen rule for target.
 src/CMakeFiles/traaittwallet++.dir/codegen: src/CMakeFiles/traaittwallet++_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/traaittwallet++.dir/build.make src/CMakeFiles/traaittwallet++.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=71,72,73,74,75,76,77 "Finished codegen for target traaittwallet++"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=72,73,74,75,76,77 "Finished codegen for target traaittwallet++"
 .PHONY : src/CMakeFiles/traaittwallet++.dir/codegen
 
 # clean rule for target.
@@ -2279,6 +2335,7 @@ src/CMakeFiles/deploy.dir/clean:
 # Target rules for target src/CMakeFiles/traaittwallet++_autogen_timestamp_deps.dir
 
 # All Build rule for target.
+src/CMakeFiles/traaittwallet++_autogen_timestamp_deps.dir/all: traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/all
 src/CMakeFiles/traaittwallet++_autogen_timestamp_deps.dir/all: traaitt/src/CMakeFiles/Wallet.dir/all
 src/CMakeFiles/traaittwallet++_autogen_timestamp_deps.dir/all: translations/CMakeFiles/translations.dir/all
 src/CMakeFiles/traaittwallet++_autogen_timestamp_deps.dir/all: src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/all
@@ -2290,7 +2347,7 @@ src/CMakeFiles/traaittwallet++_autogen_timestamp_deps.dir/all: src/zxcvbn-c/CMak
 
 # Build rule for subdir invocation for target.
 src/CMakeFiles/traaittwallet++_autogen_timestamp_deps.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles 77
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles 78
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/CMakeFiles/traaittwallet++_autogen_timestamp_deps.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles 0
 .PHONY : src/CMakeFiles/traaittwallet++_autogen_timestamp_deps.dir/rule
@@ -2322,7 +2379,7 @@ src/CMakeFiles/traaittwallet++_autogen.dir/all: src/CMakeFiles/traaittwallet++_a
 
 # Build rule for subdir invocation for target.
 src/CMakeFiles/traaittwallet++_autogen.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles 77
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles 78
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/CMakeFiles/traaittwallet++_autogen.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles 0
 .PHONY : src/CMakeFiles/traaittwallet++_autogen.dir/rule
@@ -2346,17 +2403,17 @@ src/CMakeFiles/traaittwallet++_autogen.dir/clean:
 # Target rules for target src/QR-Code-scanner/CMakeFiles/qrdecoder.dir
 
 # All Build rule for target.
-src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/all: external/CMakeFiles/quirc.dir/all
-src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/all: src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen_timestamp_deps.dir/all
 src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/all: src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen.dir/all
+src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/all: src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen_timestamp_deps.dir/all
+src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/all: external/CMakeFiles/quirc.dir/all
 	$(MAKE) $(MAKESILENT) -f src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/build.make src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/depend
 	$(MAKE) $(MAKESILENT) -f src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/build.make src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num= "Built target qrdecoder"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=70 "Built target qrdecoder"
 .PHONY : src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/all
 
 # Build rule for subdir invocation for target.
 src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles 1
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles 2
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles 0
 .PHONY : src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/rule
@@ -2368,7 +2425,7 @@ qrdecoder: src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/rule
 # codegen rule for target.
 src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/codegen: src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/build.make src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num= "Finished codegen for target qrdecoder"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=70 "Finished codegen for target qrdecoder"
 .PHONY : src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/codegen
 
 # clean rule for target.
@@ -2388,7 +2445,7 @@ src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen_timestamp_deps.dir/all: externa
 
 # Build rule for subdir invocation for target.
 src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen_timestamp_deps.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles 1
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen_timestamp_deps.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles 0
 .PHONY : src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen_timestamp_deps.dir/rule
@@ -2415,7 +2472,7 @@ src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen_timestamp_deps.dir/clean:
 src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen.dir/all: src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen.dir/build.make src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen.dir/depend
 	$(MAKE) $(MAKESILENT) -f src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen.dir/build.make src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=70 "Built target qrdecoder_autogen"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num= "Built target qrdecoder_autogen"
 .PHONY : src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen.dir/all
 
 # Build rule for subdir invocation for target.
@@ -2432,7 +2489,7 @@ qrdecoder_autogen: src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen.dir/rule
 # codegen rule for target.
 src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen.dir/codegen: src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen.dir/build.make src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=70 "Finished codegen for target qrdecoder_autogen"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num= "Finished codegen for target qrdecoder_autogen"
 .PHONY : src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen.dir/codegen
 
 # clean rule for target.

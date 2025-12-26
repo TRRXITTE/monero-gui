@@ -68,11 +68,11 @@ include src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen.dir/progress.make
 
 src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen: src/QR-Code-scanner/qrdecoder_autogen/timestamp
 
-src/QR-Code-scanner/qrdecoder_autogen/timestamp: /opt/homebrew/opt/qt@5/bin/moc
-src/QR-Code-scanner/qrdecoder_autogen/timestamp: /opt/homebrew/opt/qt@5/bin/uic
+src/QR-Code-scanner/qrdecoder_autogen/timestamp: /usr/local/opt/qt@5/bin/moc
+src/QR-Code-scanner/qrdecoder_autogen/timestamp: /usr/local/opt/qt@5/bin/uic
 src/QR-Code-scanner/qrdecoder_autogen/timestamp: src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target qrdecoder"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/src/QR-Code-scanner && /opt/homebrew/bin/cmake -E cmake_autogen /Users/traaitt/Documents/GitHub/monero-gui/src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen.dir/AutogenInfo.json Release
+	cd /Users/traaitt/Documents/GitHub/monero-gui/src/QR-Code-scanner && /opt/homebrew/bin/cmake -E cmake_autogen /Users/traaitt/Documents/GitHub/monero-gui/src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen.dir/AutogenInfo.json ""
 	cd /Users/traaitt/Documents/GitHub/monero-gui/src/QR-Code-scanner && /opt/homebrew/bin/cmake -E touch /Users/traaitt/Documents/GitHub/monero-gui/src/QR-Code-scanner/qrdecoder_autogen/timestamp
 
 src/QR-Code-scanner/CMakeFiles/qrdecoder_autogen.dir/codegen:

@@ -32,6 +32,8 @@
 
 #include "updater.h"
 
+#include "gui_crypto_stubs.h"
+
 #include <common/util.h>
 
 #include <openpgp/hash.h>

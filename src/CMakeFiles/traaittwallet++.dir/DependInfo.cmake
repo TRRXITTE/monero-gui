@@ -41,11 +41,9 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/Users/traaitt/Documents/GitHub/monero-gui/src/qt/KeysFiles.cpp" "src/CMakeFiles/traaittwallet++.dir/qt/KeysFiles.cpp.o" "gcc" "src/CMakeFiles/traaittwallet++.dir/qt/KeysFiles.cpp.o.d"
   "/Users/traaitt/Documents/GitHub/monero-gui/src/qt/MoneroSettings.cpp" "src/CMakeFiles/traaittwallet++.dir/qt/MoneroSettings.cpp.o" "gcc" "src/CMakeFiles/traaittwallet++.dir/qt/MoneroSettings.cpp.o.d"
   "/Users/traaitt/Documents/GitHub/monero-gui/src/qt/TailsOS.cpp" "src/CMakeFiles/traaittwallet++.dir/qt/TailsOS.cpp.o" "gcc" "src/CMakeFiles/traaittwallet++.dir/qt/TailsOS.cpp.o.d"
-  "/Users/traaitt/Documents/GitHub/monero-gui/src/qt/downloader.cpp" "src/CMakeFiles/traaittwallet++.dir/qt/downloader.cpp.o" "gcc" "src/CMakeFiles/traaittwallet++.dir/qt/downloader.cpp.o.d"
   "/Users/traaitt/Documents/GitHub/monero-gui/src/qt/ipc.cpp" "src/CMakeFiles/traaittwallet++.dir/qt/ipc.cpp.o" "gcc" "src/CMakeFiles/traaittwallet++.dir/qt/ipc.cpp.o.d"
   "/Users/traaitt/Documents/GitHub/monero-gui/src/qt/macoshelper.mm" "src/CMakeFiles/traaittwallet++.dir/qt/macoshelper.mm.o" "gcc" "src/CMakeFiles/traaittwallet++.dir/qt/macoshelper.mm.o.d"
   "/Users/traaitt/Documents/GitHub/monero-gui/src/qt/network.cpp" "src/CMakeFiles/traaittwallet++.dir/qt/network.cpp.o" "gcc" "src/CMakeFiles/traaittwallet++.dir/qt/network.cpp.o.d"
-  "/Users/traaitt/Documents/GitHub/monero-gui/src/qt/updater.cpp" "src/CMakeFiles/traaittwallet++.dir/qt/updater.cpp.o" "gcc" "src/CMakeFiles/traaittwallet++.dir/qt/updater.cpp.o.d"
   "/Users/traaitt/Documents/GitHub/monero-gui/src/qt/utils.cpp" "src/CMakeFiles/traaittwallet++.dir/qt/utils.cpp.o" "gcc" "src/CMakeFiles/traaittwallet++.dir/qt/utils.cpp.o.d"
   "/Users/traaitt/Documents/GitHub/monero-gui/src/traaittwallet++_autogen/mocs_compilation.cpp" "src/CMakeFiles/traaittwallet++.dir/traaittwallet++_autogen/mocs_compilation.cpp.o" "gcc" "src/CMakeFiles/traaittwallet++.dir/traaittwallet++_autogen/mocs_compilation.cpp.o.d"
   )

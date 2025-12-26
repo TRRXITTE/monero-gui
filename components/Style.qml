@@ -23,6 +23,8 @@ QtObject {
     property string traaittGold: "#FFD700"
     property string traaittGoldDark: "#DAA520"
     property string traaittGoldLight: "#FFF8DC"
+    // Legacy compatibility colors
+    property string moneroGrey: "#4c4c4c"
     property string traaittViolet: "#9966CC"
     property string traaittVioletDark: "#7851A9"
     property string traaittVioletLight: "#E6D9F2"

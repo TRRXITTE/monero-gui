@@ -87,9 +87,6 @@ src/qrc_qml.cpp: components/UpdateDialog.qml
 src/qrc_qml.cpp: images/whatIsIcon.png
 src/qrc_qml.cpp: images/whatIsIcon@2x.png
 src/qrc_qml.cpp: components/MenuButton.qml
-src/qrc_qml.cpp: monero/utils/gpg_keys/binaryfate.asc
-src/qrc_qml.cpp: monero/utils/gpg_keys/fluffypony.asc
-src/qrc_qml.cpp: monero/utils/gpg_keys/luigi1111.asc
 src/qrc_qml.cpp: pages/Account.qml
 src/qrc_qml.cpp: pages/Advanced.qml
 src/qrc_qml.cpp: pages/Transfer.qml
@@ -372,13 +369,13 @@ src/qrc_qml.cpp: wizard/SeedListGrid.qml
 src/qrc_qml.cpp: wizard/template.pdf
 src/qrc_qml.cpp: src/__/qml.qrc.depends
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating qrc_qml.cpp"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /opt/homebrew/opt/qt@5/bin/rcc --name qml --output /Users/traaitt/Documents/GitHub/monero-gui/src/qrc_qml.cpp /Users/traaitt/Documents/GitHub/monero-gui/qml.qrc
+	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/local/opt/qt@5/bin/rcc --name qml --output /Users/traaitt/Documents/GitHub/monero-gui/src/qrc_qml.cpp /Users/traaitt/Documents/GitHub/monero-gui/qml.qrc
 
-src/traaittwallet++_autogen/timestamp: /opt/homebrew/opt/qt@5/bin/moc
-src/traaittwallet++_autogen/timestamp: /opt/homebrew/opt/qt@5/bin/uic
+src/traaittwallet++_autogen/timestamp: /usr/local/opt/qt@5/bin/moc
+src/traaittwallet++_autogen/timestamp: /usr/local/opt/qt@5/bin/uic
 src/traaittwallet++_autogen/timestamp: src/CMakeFiles/traaittwallet++.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Automatic MOC and UIC for target traaittwallet++"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /opt/homebrew/bin/cmake -E cmake_autogen /Users/traaitt/Documents/GitHub/monero-gui/src/CMakeFiles/traaittwallet++_autogen.dir/AutogenInfo.json Release
+	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /opt/homebrew/bin/cmake -E cmake_autogen /Users/traaitt/Documents/GitHub/monero-gui/src/CMakeFiles/traaittwallet++_autogen.dir/AutogenInfo.json ""
 	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /opt/homebrew/bin/cmake -E touch /Users/traaitt/Documents/GitHub/monero-gui/src/traaittwallet++_autogen/timestamp
 
 src/CMakeFiles/traaittwallet++.dir/codegen:
@@ -780,10 +777,24 @@ src/CMakeFiles/traaittwallet++.dir/p2pool/P2PoolManager.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/traaittwallet++.dir/p2pool/P2PoolManager.cpp.s"
 	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/traaitt/Documents/GitHub/monero-gui/src/p2pool/P2PoolManager.cpp -o CMakeFiles/traaittwallet++.dir/p2pool/P2PoolManager.cpp.s
 
+src/CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.o: src/CMakeFiles/traaittwallet++.dir/flags.make
+src/CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.o: src/qrc_qml.cpp
+src/CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.o: src/CMakeFiles/traaittwallet++.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object src/CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.o"
+	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.o -MF CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.o.d -o CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.o -c /Users/traaitt/Documents/GitHub/monero-gui/src/qrc_qml.cpp
+
+src/CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.i"
+	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/traaitt/Documents/GitHub/monero-gui/src/qrc_qml.cpp > CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.i
+
+src/CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.s"
+	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/traaitt/Documents/GitHub/monero-gui/src/qrc_qml.cpp -o CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.s
+
 src/CMakeFiles/traaittwallet++.dir/qt/FutureScheduler.cpp.o: src/CMakeFiles/traaittwallet++.dir/flags.make
 src/CMakeFiles/traaittwallet++.dir/qt/FutureScheduler.cpp.o: src/qt/FutureScheduler.cpp
 src/CMakeFiles/traaittwallet++.dir/qt/FutureScheduler.cpp.o: src/CMakeFiles/traaittwallet++.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object src/CMakeFiles/traaittwallet++.dir/qt/FutureScheduler.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building CXX object src/CMakeFiles/traaittwallet++.dir/qt/FutureScheduler.cpp.o"
 	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/traaittwallet++.dir/qt/FutureScheduler.cpp.o -MF CMakeFiles/traaittwallet++.dir/qt/FutureScheduler.cpp.o.d -o CMakeFiles/traaittwallet++.dir/qt/FutureScheduler.cpp.o -c /Users/traaitt/Documents/GitHub/monero-gui/src/qt/FutureScheduler.cpp
 
 src/CMakeFiles/traaittwallet++.dir/qt/FutureScheduler.cpp.i: cmake_force
@@ -797,7 +808,7 @@ src/CMakeFiles/traaittwallet++.dir/qt/FutureScheduler.cpp.s: cmake_force
 src/CMakeFiles/traaittwallet++.dir/qt/KeysFiles.cpp.o: src/CMakeFiles/traaittwallet++.dir/flags.make
 src/CMakeFiles/traaittwallet++.dir/qt/KeysFiles.cpp.o: src/qt/KeysFiles.cpp
 src/CMakeFiles/traaittwallet++.dir/qt/KeysFiles.cpp.o: src/CMakeFiles/traaittwallet++.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building CXX object src/CMakeFiles/traaittwallet++.dir/qt/KeysFiles.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building CXX object src/CMakeFiles/traaittwallet++.dir/qt/KeysFiles.cpp.o"
 	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/traaittwallet++.dir/qt/KeysFiles.cpp.o -MF CMakeFiles/traaittwallet++.dir/qt/KeysFiles.cpp.o.d -o CMakeFiles/traaittwallet++.dir/qt/KeysFiles.cpp.o -c /Users/traaitt/Documents/GitHub/monero-gui/src/qt/KeysFiles.cpp
 
 src/CMakeFiles/traaittwallet++.dir/qt/KeysFiles.cpp.i: cmake_force
@@ -811,7 +822,7 @@ src/CMakeFiles/traaittwallet++.dir/qt/KeysFiles.cpp.s: cmake_force
 src/CMakeFiles/traaittwallet++.dir/qt/MoneroSettings.cpp.o: src/CMakeFiles/traaittwallet++.dir/flags.make
 src/CMakeFiles/traaittwallet++.dir/qt/MoneroSettings.cpp.o: src/qt/MoneroSettings.cpp
 src/CMakeFiles/traaittwallet++.dir/qt/MoneroSettings.cpp.o: src/CMakeFiles/traaittwallet++.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building CXX object src/CMakeFiles/traaittwallet++.dir/qt/MoneroSettings.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building CXX object src/CMakeFiles/traaittwallet++.dir/qt/MoneroSettings.cpp.o"
 	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/traaittwallet++.dir/qt/MoneroSettings.cpp.o -MF CMakeFiles/traaittwallet++.dir/qt/MoneroSettings.cpp.o.d -o CMakeFiles/traaittwallet++.dir/qt/MoneroSettings.cpp.o -c /Users/traaitt/Documents/GitHub/monero-gui/src/qt/MoneroSettings.cpp
 
 src/CMakeFiles/traaittwallet++.dir/qt/MoneroSettings.cpp.i: cmake_force
@@ -825,7 +836,7 @@ src/CMakeFiles/traaittwallet++.dir/qt/MoneroSettings.cpp.s: cmake_force
 src/CMakeFiles/traaittwallet++.dir/qt/TailsOS.cpp.o: src/CMakeFiles/traaittwallet++.dir/flags.make
 src/CMakeFiles/traaittwallet++.dir/qt/TailsOS.cpp.o: src/qt/TailsOS.cpp
 src/CMakeFiles/traaittwallet++.dir/qt/TailsOS.cpp.o: src/CMakeFiles/traaittwallet++.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building CXX object src/CMakeFiles/traaittwallet++.dir/qt/TailsOS.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building CXX object src/CMakeFiles/traaittwallet++.dir/qt/TailsOS.cpp.o"
 	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/traaittwallet++.dir/qt/TailsOS.cpp.o -MF CMakeFiles/traaittwallet++.dir/qt/TailsOS.cpp.o.d -o CMakeFiles/traaittwallet++.dir/qt/TailsOS.cpp.o -c /Users/traaitt/Documents/GitHub/monero-gui/src/qt/TailsOS.cpp
 
 src/CMakeFiles/traaittwallet++.dir/qt/TailsOS.cpp.i: cmake_force
@@ -835,20 +846,6 @@ src/CMakeFiles/traaittwallet++.dir/qt/TailsOS.cpp.i: cmake_force
 src/CMakeFiles/traaittwallet++.dir/qt/TailsOS.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/traaittwallet++.dir/qt/TailsOS.cpp.s"
 	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/traaitt/Documents/GitHub/monero-gui/src/qt/TailsOS.cpp -o CMakeFiles/traaittwallet++.dir/qt/TailsOS.cpp.s
-
-src/CMakeFiles/traaittwallet++.dir/qt/downloader.cpp.o: src/CMakeFiles/traaittwallet++.dir/flags.make
-src/CMakeFiles/traaittwallet++.dir/qt/downloader.cpp.o: src/qt/downloader.cpp
-src/CMakeFiles/traaittwallet++.dir/qt/downloader.cpp.o: src/CMakeFiles/traaittwallet++.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building CXX object src/CMakeFiles/traaittwallet++.dir/qt/downloader.cpp.o"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/traaittwallet++.dir/qt/downloader.cpp.o -MF CMakeFiles/traaittwallet++.dir/qt/downloader.cpp.o.d -o CMakeFiles/traaittwallet++.dir/qt/downloader.cpp.o -c /Users/traaitt/Documents/GitHub/monero-gui/src/qt/downloader.cpp
-
-src/CMakeFiles/traaittwallet++.dir/qt/downloader.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/traaittwallet++.dir/qt/downloader.cpp.i"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/traaitt/Documents/GitHub/monero-gui/src/qt/downloader.cpp > CMakeFiles/traaittwallet++.dir/qt/downloader.cpp.i
-
-src/CMakeFiles/traaittwallet++.dir/qt/downloader.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/traaittwallet++.dir/qt/downloader.cpp.s"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/traaitt/Documents/GitHub/monero-gui/src/qt/downloader.cpp -o CMakeFiles/traaittwallet++.dir/qt/downloader.cpp.s
 
 src/CMakeFiles/traaittwallet++.dir/qt/ipc.cpp.o: src/CMakeFiles/traaittwallet++.dir/flags.make
 src/CMakeFiles/traaittwallet++.dir/qt/ipc.cpp.o: src/qt/ipc.cpp
@@ -878,24 +875,10 @@ src/CMakeFiles/traaittwallet++.dir/qt/network.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/traaittwallet++.dir/qt/network.cpp.s"
 	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/traaitt/Documents/GitHub/monero-gui/src/qt/network.cpp -o CMakeFiles/traaittwallet++.dir/qt/network.cpp.s
 
-src/CMakeFiles/traaittwallet++.dir/qt/updater.cpp.o: src/CMakeFiles/traaittwallet++.dir/flags.make
-src/CMakeFiles/traaittwallet++.dir/qt/updater.cpp.o: src/qt/updater.cpp
-src/CMakeFiles/traaittwallet++.dir/qt/updater.cpp.o: src/CMakeFiles/traaittwallet++.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building CXX object src/CMakeFiles/traaittwallet++.dir/qt/updater.cpp.o"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/traaittwallet++.dir/qt/updater.cpp.o -MF CMakeFiles/traaittwallet++.dir/qt/updater.cpp.o.d -o CMakeFiles/traaittwallet++.dir/qt/updater.cpp.o -c /Users/traaitt/Documents/GitHub/monero-gui/src/qt/updater.cpp
-
-src/CMakeFiles/traaittwallet++.dir/qt/updater.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/traaittwallet++.dir/qt/updater.cpp.i"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/traaitt/Documents/GitHub/monero-gui/src/qt/updater.cpp > CMakeFiles/traaittwallet++.dir/qt/updater.cpp.i
-
-src/CMakeFiles/traaittwallet++.dir/qt/updater.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/traaittwallet++.dir/qt/updater.cpp.s"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/traaitt/Documents/GitHub/monero-gui/src/qt/updater.cpp -o CMakeFiles/traaittwallet++.dir/qt/updater.cpp.s
-
 src/CMakeFiles/traaittwallet++.dir/qt/utils.cpp.o: src/CMakeFiles/traaittwallet++.dir/flags.make
 src/CMakeFiles/traaittwallet++.dir/qt/utils.cpp.o: src/qt/utils.cpp
 src/CMakeFiles/traaittwallet++.dir/qt/utils.cpp.o: src/CMakeFiles/traaittwallet++.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building CXX object src/CMakeFiles/traaittwallet++.dir/qt/utils.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building CXX object src/CMakeFiles/traaittwallet++.dir/qt/utils.cpp.o"
 	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/traaittwallet++.dir/qt/utils.cpp.o -MF CMakeFiles/traaittwallet++.dir/qt/utils.cpp.o.d -o CMakeFiles/traaittwallet++.dir/qt/utils.cpp.o -c /Users/traaitt/Documents/GitHub/monero-gui/src/qt/utils.cpp
 
 src/CMakeFiles/traaittwallet++.dir/qt/utils.cpp.i: cmake_force
@@ -909,7 +892,7 @@ src/CMakeFiles/traaittwallet++.dir/qt/utils.cpp.s: cmake_force
 src/CMakeFiles/traaittwallet++.dir/qt/macoshelper.mm.o: src/CMakeFiles/traaittwallet++.dir/flags.make
 src/CMakeFiles/traaittwallet++.dir/qt/macoshelper.mm.o: src/qt/macoshelper.mm
 src/CMakeFiles/traaittwallet++.dir/qt/macoshelper.mm.o: src/CMakeFiles/traaittwallet++.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building CXX object src/CMakeFiles/traaittwallet++.dir/qt/macoshelper.mm.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building CXX object src/CMakeFiles/traaittwallet++.dir/qt/macoshelper.mm.o"
 	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/traaittwallet++.dir/qt/macoshelper.mm.o -MF CMakeFiles/traaittwallet++.dir/qt/macoshelper.mm.o.d -o CMakeFiles/traaittwallet++.dir/qt/macoshelper.mm.o -c /Users/traaitt/Documents/GitHub/monero-gui/src/qt/macoshelper.mm
 
 src/CMakeFiles/traaittwallet++.dir/qt/macoshelper.mm.i: cmake_force
@@ -919,20 +902,6 @@ src/CMakeFiles/traaittwallet++.dir/qt/macoshelper.mm.i: cmake_force
 src/CMakeFiles/traaittwallet++.dir/qt/macoshelper.mm.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/traaittwallet++.dir/qt/macoshelper.mm.s"
 	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/traaitt/Documents/GitHub/monero-gui/src/qt/macoshelper.mm -o CMakeFiles/traaittwallet++.dir/qt/macoshelper.mm.s
-
-src/CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.o: src/CMakeFiles/traaittwallet++.dir/flags.make
-src/CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.o: src/qrc_qml.cpp
-src/CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.o: src/CMakeFiles/traaittwallet++.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building CXX object src/CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.o"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.o -MF CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.o.d -o CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.o -c /Users/traaitt/Documents/GitHub/monero-gui/src/qrc_qml.cpp
-
-src/CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.i"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/traaitt/Documents/GitHub/monero-gui/src/qrc_qml.cpp > CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.i
-
-src/CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.s"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/traaitt/Documents/GitHub/monero-gui/src/qrc_qml.cpp -o CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.s
 
 # Object files for target traaittwallet++
 traaittwallet_______OBJECTS = \
@@ -964,17 +933,15 @@ traaittwallet_______OBJECTS = \
 "CMakeFiles/traaittwallet++.dir/model/TransactionHistoryModel.cpp.o" \
 "CMakeFiles/traaittwallet++.dir/model/TransactionHistorySortFilterModel.cpp.o" \
 "CMakeFiles/traaittwallet++.dir/p2pool/P2PoolManager.cpp.o" \
+"CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.o" \
 "CMakeFiles/traaittwallet++.dir/qt/FutureScheduler.cpp.o" \
 "CMakeFiles/traaittwallet++.dir/qt/KeysFiles.cpp.o" \
 "CMakeFiles/traaittwallet++.dir/qt/MoneroSettings.cpp.o" \
 "CMakeFiles/traaittwallet++.dir/qt/TailsOS.cpp.o" \
-"CMakeFiles/traaittwallet++.dir/qt/downloader.cpp.o" \
 "CMakeFiles/traaittwallet++.dir/qt/ipc.cpp.o" \
 "CMakeFiles/traaittwallet++.dir/qt/network.cpp.o" \
-"CMakeFiles/traaittwallet++.dir/qt/updater.cpp.o" \
 "CMakeFiles/traaittwallet++.dir/qt/utils.cpp.o" \
-"CMakeFiles/traaittwallet++.dir/qt/macoshelper.mm.o" \
-"CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.o"
+"CMakeFiles/traaittwallet++.dir/qt/macoshelper.mm.o"
 
 # External object files for target traaittwallet++
 traaittwallet_______EXTERNAL_OBJECTS =
@@ -1007,56 +974,64 @@ bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: src/CMakeFiles/traaittwa
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: src/CMakeFiles/traaittwallet++.dir/model/TransactionHistoryModel.cpp.o
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: src/CMakeFiles/traaittwallet++.dir/model/TransactionHistorySortFilterModel.cpp.o
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: src/CMakeFiles/traaittwallet++.dir/p2pool/P2PoolManager.cpp.o
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: src/CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.o
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: src/CMakeFiles/traaittwallet++.dir/qt/FutureScheduler.cpp.o
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: src/CMakeFiles/traaittwallet++.dir/qt/KeysFiles.cpp.o
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: src/CMakeFiles/traaittwallet++.dir/qt/MoneroSettings.cpp.o
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: src/CMakeFiles/traaittwallet++.dir/qt/TailsOS.cpp.o
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: src/CMakeFiles/traaittwallet++.dir/qt/downloader.cpp.o
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: src/CMakeFiles/traaittwallet++.dir/qt/ipc.cpp.o
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: src/CMakeFiles/traaittwallet++.dir/qt/network.cpp.o
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: src/CMakeFiles/traaittwallet++.dir/qt/updater.cpp.o
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: src/CMakeFiles/traaittwallet++.dir/qt/utils.cpp.o
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: src/CMakeFiles/traaittwallet++.dir/qt/macoshelper.mm.o
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: src/CMakeFiles/traaittwallet++.dir/qrc_qml.cpp.o
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: src/CMakeFiles/traaittwallet++.dir/build.make
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libWalletBackend.a
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libWallet.a
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/platforms/libqcocoa.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/imageformats/libqgif.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/imageformats/libqicns.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/imageformats/libqico.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/imageformats/libqjpeg.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/imageformats/libqmacheif.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/imageformats/libqmacjp2.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/platforms/libqminimal.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/platforms/libqoffscreen.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/iconengines/libqsvgicon.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/imageformats/libqsvg.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/imageformats/libqtga.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/imageformats/libqtiff.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/generic/libqtuiotouchplugin.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/platforminputcontexts/libqtvirtualkeyboardplugin.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/imageformats/libqwbmp.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/platforms/libqwebgl.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/imageformats/libqwebp.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/platformthemes/libqxdgdesktopportal.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/qmltooling/libqmldbg_messages.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/qmltooling/libqmldbg_local.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/qmltooling/libqmldbg_server.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/qmltooling/libqmldbg_debugger.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/qmltooling/libqmldbg_inspector.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/qmltooling/libqmldbg_native.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/qmltooling/libqmldbg_nativedebugger.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/qmltooling/libqmldbg_preview.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/qmltooling/libqmldbg_profiler.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/qmltooling/libqmldbg_quickprofiler.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/qmltooling/libqmldbg_tcp.dylib
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/plugins/bearer/libqgenericbearer.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/external/qrcodegen/libqrcodegen.a
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/lib/QtWidgets.framework/QtWidgets
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/lib/QtConcurrent.framework/QtConcurrent
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/lib/QtNetwork.framework/QtNetwork
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/platforms/libqcocoa.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/imageformats/libqgif.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/imageformats/libqicns.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/imageformats/libqico.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/imageformats/libqjpeg.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/imageformats/libqmacheif.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/imageformats/libqmacjp2.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/platforms/libqminimal.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/platforms/libqoffscreen.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/iconengines/libqsvgicon.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/imageformats/libqsvg.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/imageformats/libqtga.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/imageformats/libqtiff.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/generic/libqtuiotouchplugin.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/platforminputcontexts/libqtvirtualkeyboardplugin.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/imageformats/libqwbmp.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/platforms/libqwebgl.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/imageformats/libqwebp.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/platformthemes/libqxdgdesktopportal.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/qmltooling/libqmldbg_messages.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/qmltooling/libqmldbg_local.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/qmltooling/libqmldbg_server.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/qmltooling/libqmldbg_debugger.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/qmltooling/libqmldbg_inspector.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/qmltooling/libqmldbg_native.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/qmltooling/libqmldbg_nativedebugger.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/qmltooling/libqmldbg_preview.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/qmltooling/libqmldbg_profiler.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/qmltooling/libqmldbg_quickprofiler.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/qmltooling/libqmldbg_tcp.dylib
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/plugins/bearer/libqgenericbearer.dylib
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: src/QR-Code-scanner/libqrdecoder.a
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: translations/libtranslations.a
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: src/zxcvbn-c/libzxcvbn.a
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libWalletBackend.a
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libWallet.a
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libWalletBackend.a
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libMnemonics.a
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libNigel.a
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /Users/traaitt/x86/lib/libssl.a
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /Users/traaitt/x86/lib/libcrypto.a
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/external/cryptopp/libcryptopp.a
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libConfig.a
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libNodeRpcProxy.a
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libTransfers.a
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libCryptoNoteCore.a
@@ -1066,29 +1041,23 @@ bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libRpc.a
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libLogging.a
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libHttp.a
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libSystem.a
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libUtilities.a
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libErrors.a
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libUtilities.a
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libErrors.a
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libSubWallets.a
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libLogger.a
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libP2P.a
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/external/miniupnpc/libminiupnpc.a
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libSerialization.a
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libMnemonics.a
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libNigel.a
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libUtilities.a
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libErrors.a
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libUtilities.a
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libErrors.a
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libCrypto.a
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/external/argon2/libargon2.a
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /Users/traaitt/x86/lib/libssl.a
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /Users/traaitt/x86/lib/libcrypto.a
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/external/cryptopp/libcryptopp.a
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libSubWallets.a
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/external/miniupnpc/libminiupnpc.a
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libCommon.a
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libLogger.a
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: traaitt/src/libConfig.a
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/lib/QtGui.framework/QtGui
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/lib/QtGui.framework/QtGui
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: external/libquirc.a
-bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /opt/homebrew/opt/qt@5/lib/QtCore.framework/QtCore
+bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: /usr/local/opt/qt@5/lib/QtCore.framework/QtCore
 bin/traaittwallet++.app/Contents/MacOS/traaittwallet++: src/CMakeFiles/traaittwallet++.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Linking CXX executable ../bin/traaittwallet++.app/Contents/MacOS/traaittwallet++"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Linking CXX executable ../bin/traaittwallet++.app/Contents/MacOS/traaittwallet++"
 	cd /Users/traaitt/Documents/GitHub/monero-gui/src && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/traaittwallet++.dir/link.txt --verbose=$(VERBOSE)
 	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /opt/homebrew/bin/cmake -E copy /Users/traaitt/Documents/GitHub/monero-gui/traaitt/src/XTEnetwork /Users/traaitt/Documents/GitHub/monero-gui/bin/traaittwallet++.app/Contents/MacOS
 

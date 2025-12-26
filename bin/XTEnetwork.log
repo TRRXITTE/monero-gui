@@ -1,0 +1,113 @@
+2025-Dec-27 00:33:55.729111 INFO    [daemon] 
+
+||====================================================================||
+||////////////////////////////////////////////////////////////////////||
+|| 100$ =================| FEDERAL RESERVE NOTE |=============== 100$ ||
+|||||                    ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾                  |||||
+||<<|    TRRXITTE Int.                                             |>>||
+||>>|                          88888888888         T44737133B      |<<||
+||<<|                              888                             |>>||
+||>>|                              888                             |<<||
+||<<|      T44737133B              888             One Hundred     |>>||
+||>>|                                                              |<<||
+||<<|      Treasurer     ________________________     Secretary 17 |>>||
+|||||                   |UNITED STATES OF AMERICA|                 |||||
+|| 100$ ==================  ONE HUNDRED traaitt ================ 100$ ||
+||////////////////////////////////////////////////////////////////////||
+||====================================================================||
+
+ traaitt v0.10.45.00 ()
+ This software is distributed under the General Public License v3.0
+
+ Copyright 2020 - TODAY, TRRXITTE Int., incorporate
+
+ Additional Copyright(s) may apply, please see the included LICENSE file for more information.
+ If you did not receive a copy of the LICENSE, please visit:
+ https://traaitt.com/LICENSE
+
+
+2025-Dec-27 00:33:55.730390 INFO    [daemon] Program Working Directory: "/Users/traaitt/Documents/GitHub/monero-gui/bin"
+2025-Dec-27 00:33:55.730907 INFO    [daemon] Loading Checkpoints for faster initial sync...
+2025-Dec-27 00:33:55.730994 INFO    [daemon] Loaded 8 default checkpoints
+2025-Dec-27 00:33:55.731232 INFO    [RocksDBWrapper] Opening Database in /Users/traaitt/.traaitt/DB
+2025-Dec-27 00:33:55.741103 INFO    [RocksDBWrapper] Database opened in /Users/traaitt/.traaitt/DB
+2025-Dec-27 00:33:55.741519 INFO    [daemon] Initializing core...
+2025-Dec-27 00:33:55.743823 INFO    [daemon] XTEnetwork core initialized
+2025-Dec-27 00:33:55.743955 INFO    [daemon] Initializing p2p server...
+2025-Dec-27 00:33:55.751083 INFO    [node_server] Binding on 0.0.0.0:14451
+2025-Dec-27 00:33:55.751224 INFO    [node_server] Net service bound on 0.0.0.0:14451
+2025-Dec-27 00:33:55.751283 INFO    [node_server] Attempting to add IGD port mapping.
+2025-Dec-27 00:33:59.756700 INFO    [node_server] No IGD was found.
+2025-Dec-27 00:33:59.756985 INFO    [daemon] P2P server initialized.
+2025-Dec-27 00:33:59.757218 INFO    [daemon] Starting core rpc server on address 127.0.0.1:14485
+2025-Dec-27 00:33:59.757367 INFO    [daemon] Core RPC server started.
+2025-Dec-27 00:33:59.757449 INFO    [daemon] Starting P2P network loop...
+2025-Dec-27 00:33:59.757507 INFO    [node_server] Starting XTEnetwork server
+2025-Dec-27 00:36:19.034022 INFO    [daemon] 
+
+||====================================================================||
+||////////////////////////////////////////////////////////////////////||
+|| 100$ =================| FEDERAL RESERVE NOTE |=============== 100$ ||
+|||||                    ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾                  |||||
+||<<|    TRRXITTE Int.                                             |>>||
+||>>|                          88888888888         T44737133B      |<<||
+||<<|                              888                             |>>||
+||>>|                              888                             |<<||
+||<<|      T44737133B              888             One Hundred     |>>||
+||>>|                                                              |<<||
+||<<|      Treasurer     ________________________     Secretary 17 |>>||
+|||||                   |UNITED STATES OF AMERICA|                 |||||
+|| 100$ ==================  ONE HUNDRED traaitt ================ 100$ ||
+||////////////////////////////////////////////////////////////////////||
+||====================================================================||
+
+ traaitt v0.10.45.00 ()
+ This software is distributed under the General Public License v3.0
+
+ Copyright 2020 - TODAY, TRRXITTE Int., incorporate
+
+ Additional Copyright(s) may apply, please see the included LICENSE file for more information.
+ If you did not receive a copy of the LICENSE, please visit:
+ https://traaitt.com/LICENSE
+
+
+2025-Dec-27 00:36:19.035760 INFO    [daemon] Program Working Directory: "/Users/traaitt/Documents/GitHub/monero-gui/bin"
+2025-Dec-27 00:36:19.036249 INFO    [daemon] Loading Checkpoints for faster initial sync...
+2025-Dec-27 00:36:19.036394 INFO    [daemon] Loaded 8 default checkpoints
+2025-Dec-27 00:36:19.036675 INFO    [RocksDBWrapper] Opening Database in /Users/traaitt/.traaitt/DB
+2025-Dec-27 00:36:19.039805 ERROR   [RocksDBWrapper] DB Error. DB can't be opened in /Users/traaitt/.traaitt/DB. Error: IO error: While lock file: /Users/traaitt/.traaitt/DB/LOCK: Resource temporarily unavailable
+2025-Dec-27 00:36:19.040308 ERROR   [daemon] Exception: IO error
+2025-Dec-27 00:37:31.954930 INFO    [daemon] 
+
+||====================================================================||
+||////////////////////////////////////////////////////////////////////||
+|| 100$ =================| FEDERAL RESERVE NOTE |=============== 100$ ||
+|||||                    ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾                  |||||
+||<<|    TRRXITTE Int.                                             |>>||
+||>>|                          88888888888         T44737133B      |<<||
+||<<|                              888                             |>>||
+||>>|                              888                             |<<||
+||<<|      T44737133B              888             One Hundred     |>>||
+||>>|                                                              |<<||
+||<<|      Treasurer     ________________________     Secretary 17 |>>||
+|||||                   |UNITED STATES OF AMERICA|                 |||||
+|| 100$ ==================  ONE HUNDRED traaitt ================ 100$ ||
+||////////////////////////////////////////////////////////////////////||
+||====================================================================||
+
+ traaitt v0.10.45.00 ()
+ This software is distributed under the General Public License v3.0
+
+ Copyright 2020 - TODAY, TRRXITTE Int., incorporate
+
+ Additional Copyright(s) may apply, please see the included LICENSE file for more information.
+ If you did not receive a copy of the LICENSE, please visit:
+ https://traaitt.com/LICENSE
+
+
+2025-Dec-27 00:37:31.956560 INFO    [daemon] Program Working Directory: "/Users/traaitt/Documents/GitHub/monero-gui/bin"
+2025-Dec-27 00:37:31.957199 INFO    [daemon] Loading Checkpoints for faster initial sync...
+2025-Dec-27 00:37:31.957314 INFO    [daemon] Loaded 8 default checkpoints
+2025-Dec-27 00:37:31.957584 INFO    [RocksDBWrapper] Opening Database in /Users/traaitt/.traaitt/DB
+2025-Dec-27 00:37:31.959679 ERROR   [RocksDBWrapper] DB Error. DB can't be opened in /Users/traaitt/.traaitt/DB. Error: IO error: While lock file: /Users/traaitt/.traaitt/DB/LOCK: Resource temporarily unavailable
+2025-Dec-27 00:37:31.960489 ERROR   [daemon] Exception: IO error

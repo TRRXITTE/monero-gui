@@ -1,0 +1,7 @@
+// TRAAITT GUI Version Information
+#pragma once
+
+#define MONERO_VERSION_TAG "TRAAITT-1.0.0"
+#define MONERO_VERSION "1.0.0"
+#define MONERO_RELEASE_NAME "TRAAITT"
+#define MONERO_VERSION_FULL "TRAAITT-1.0.0"

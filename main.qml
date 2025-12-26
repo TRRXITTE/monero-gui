@@ -36,13 +36,13 @@ import QtGraphicalEffects 1.0
 
 import FontAwesome 1.0
 
-import traaittComponents.Network 1.0
-import traaittComponents.Wallet 1.0
-import traaittComponents.WalletManager 1.0
-import traaittComponents.PendingTransaction 1.0
-import traaittComponents.NetworkType 1.0
-import traaittComponents.Settings 1.0
-import traaittComponents.P2PoolManager 1.0
+import moneroComponents.Network 1.0
+import moneroComponents.Wallet 1.0
+import moneroComponents.WalletManager 1.0
+import moneroComponents.PendingTransaction 1.0
+import moneroComponents.NetworkType 1.0
+import moneroComponents.Settings 1.0
+import moneroComponents.P2PoolManager 1.0
 
 import "components"
 import "components" as TraaittComponents
@@ -75,6 +75,8 @@ ApplicationWindow {
     property int restoreHeight:0
     property bool daemonSynced: false
     property bool walletSynced: false
+    // Compatibility string for settings/info panel
+    property string moneroVersion: "traaittwallet++ 1.0.0 (stub)"
     property int maxWindowHeight: (isAndroid || isIOS)? screenAvailableHeight : (screenAvailableHeight < 900)? 720 : 800;
     property bool daemonRunning: !persistentSettings.useRemoteNode && !disconnected
     property int daemonStartStopInProgress: 0
@@ -1712,12 +1714,23 @@ ApplicationWindow {
         }
     }
 
-    TraaittComponents.UpdateDialog {
+    // Minimal stub to satisfy update dialog references (updater is disabled)
+    QtObject {
         id: updateDialog
-
-        allowed: !passwordDialog.visible && !inputDialog.visible && !splash.visible
-        x: (parent.width - width) / 2
-        y: (parent.height - height) / 2
+        property bool visible: false
+        property bool active: false
+        property bool valid: false
+        property string url: ""
+        property string hash: ""
+        property string version: ""
+        property real progress: 0
+        property string error: ""
+        property bool allowed: !passwordDialog.visible && !inputDialog.visible && !splash.visible
+        function show(v, u, h) {
+            version = v; url = u; hash = h;
+            active = false; valid = false; progress = 0; error = "";
+            visible = true;
+        }
     }
 
     TraaittComponents.RemoteNodeDialog {

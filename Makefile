@@ -292,6 +292,19 @@ argon2/fast:
 .PHONY : argon2/fast
 
 #=============================================================================
+# Target rules for targets named qrcodegen
+
+# Build rule for target.
+qrcodegen: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 qrcodegen
+.PHONY : qrcodegen
+
+# fast build rule for target.
+qrcodegen/fast:
+	$(MAKE) $(MAKESILENT) -f traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/build.make traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir/build
+.PHONY : qrcodegen/fast
+
+#=============================================================================
 # Target rules for targets named BlockchainExplorer
 
 # Build rule for target.
@@ -962,6 +975,7 @@ help:
 	@echo "... cryptotest"
 	@echo "... lz4"
 	@echo "... miner"
+	@echo "... qrcodegen"
 	@echo "... qrdecoder"
 	@echo "... quirc"
 	@echo "... traaittwallet++"

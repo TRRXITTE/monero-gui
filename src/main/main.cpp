@@ -37,8 +37,9 @@
 #include <QDesktopWidget>
 #include <QScreen>
 #include <QThread>
+#include <iostream>
 
-#include <version.h>
+#include "version.h"
 
 #include "clipboardAdapter.h"
 #include "filter.h"
@@ -62,10 +63,10 @@
 #include "model/SubaddressAccountModel.h"
 #include "Logger.h"
 #include "MainApp.h"
-#include "qt/downloader.h"
+// #include "qt/downloader.h"  // Disabled - not used
 #include "qt/ipc.h"
 #include "qt/network.h"
-#include "qt/updater.h"
+// #include "qt/updater.h"  // Disabled - not used
 #include "qt/utils.h"
 #include "qt/TailsOS.h"
 #include "qt/KeysFiles.h"
@@ -160,6 +161,7 @@ bool isARM = false;
 
 int main(int argc, char *argv[])
 {
+    qDebug() << "TRAAITT GUI starting...";
     Q_INIT_RESOURCE(translations);
 
     // platform dependant settings
@@ -216,7 +218,9 @@ int main(int argc, char *argv[])
         }
     }
 
+    qDebug() << "Creating MainApp...";
     MainApp app(argc, argv);
+    qDebug() << "MainApp created successfully";
 
 #if defined(Q_OS_WIN)
     if (isOpenGL)
@@ -293,9 +297,16 @@ Verify update binary using 'shasum'-compatible (SHA256 algo) output signed by tw
     parser.addHelpOption();
     parser.process(app);
 
+    qDebug() << "Calling Monero::Utils::onStartup()...";
     Monero::Utils::onStartup();
+    qDebug() << "onStartup() completed";
 
+    qDebug() << "Creating Logger...";
+    std::cerr << "About to construct Logger object" << std::endl;
     Logger logger(app, parser.value(logPathOption));
+    std::cerr << "Logger object constructed" << std::endl;
+    qDebug() << "Logger created";
+    std::cerr << "After logger created qDebug" << std::endl;
 
     // loglevel is configured in main.qml. Anything lower than
     // qWarning is not shown here unless MONERO_LOG_LEVEL env var is set
@@ -305,6 +316,7 @@ Verify update binary using 'shasum'-compatible (SHA256 algo) output signed by tw
         Monero::WalletManagerFactory::setLogLevel(logLevel);
     }
 
+#if 0  // Disabled - Updater module not available (requires OpenPGP)
     if (parser.isSet(verifyUpdateOption))
     {
         const QString updateBinaryFullPath = parser.value(verifyUpdateOption);
@@ -330,8 +342,11 @@ Verify update binary using 'shasum'-compatible (SHA256 algo) output signed by tw
         }
         return 1;
     }
+#endif
 
+    std::cerr << "Creating IPC..." << std::endl;
     IPC *ipc = new IPC(&app);
+    std::cerr << "IPC created" << std::endl;
     QStringList posArgs = parser.positionalArguments();
 
     for(int i = 0; i != posArgs.count(); i++){
@@ -347,20 +362,24 @@ Verify update binary using 'shasum'-compatible (SHA256 algo) output signed by tw
     // start listening
     QTimer::singleShot(0, ipc, SLOT(bind()));
 
+    std::cerr << "Getting screen settings..." << std::endl;
     // screen settings
     // Mobile is designed on 128dpi
     qreal ref_dpi = 128;
     QSize screenAvailableSize = QGuiApplication::primaryScreen()->availableSize();
+    std::cerr << "Screen settings obtained" << std::endl;
     QRect rect = QGuiApplication::primaryScreen()->geometry();
     qreal dpi = QGuiApplication::primaryScreen()->logicalDotsPerInch();
     qreal physicalDpi = QGuiApplication::primaryScreen()->physicalDotsPerInch();
     qreal calculated_ratio = physicalDpi/ref_dpi;
 
+    std::cerr << "Reading version.js..." << std::endl;
     QString GUI_VERSION = "-";
     QFile f(":/version.js");
     if(!f.open(QFile::ReadOnly)) {
-        qWarning() << "Could not read qrc:///version.js";
+        std::cerr << "Could not read qrc:///version.js" << std::endl;
     } else {
+        std::cerr << "version.js opened successfully" << std::endl;
         QByteArray contents = f.readAll();
         f.close();
 
@@ -376,61 +395,77 @@ Verify update binary using 'shasum'-compatible (SHA256 algo) output signed by tw
                                    << " - available: " << screenAvailableSize
                                    << " - dpi: " << dpi << " - ratio:" << calculated_ratio;
 
+    std::cerr << "Registering QML types..." << std::endl;
     // registering types for QML
-    qmlRegisterType<clipboardAdapter>("traaittComponents.Clipboard", 1, 0, "Clipboard");
-    qmlRegisterType<Downloader>("traaittComponents.Downloader", 1, 0, "Downloader");
-    qmlRegisterType<Network>("traaittComponents.Network", 1, 0, "Network");
-    qmlRegisterType<WalletKeysFilesModel>("traaittComponents.WalletKeysFilesModel", 1, 0, "WalletKeysFilesModel");
-    qmlRegisterType<WalletManager>("traaittComponents.WalletManager", 1, 0, "WalletManager");
+    qmlRegisterType<clipboardAdapter>("moneroComponents.Clipboard", 1, 0, "Clipboard");
+    std::cerr << "Registered Clipboard" << std::endl;
+    // qmlRegisterType<Downloader>("moneroComponents.Downloader", 1, 0, "Downloader");  // Disabled - Downloader requires OpenPGP
+    std::cerr << "Registering Network..." << std::endl;
+    qmlRegisterType<Network>("moneroComponents.Network", 1, 0, "Network");
+    std::cerr << "Registered Network" << std::endl;
+    std::cerr << "Registering WalletKeysFilesModel..." << std::endl;
+    qmlRegisterType<WalletKeysFilesModel>("moneroComponents.WalletKeysFilesModel", 1, 0, "WalletKeysFilesModel");
+    std::cerr << "Registered WalletKeysFilesModel" << std::endl;
+    std::cerr << "Registering WalletManager..." << std::endl;
+    qmlRegisterType<WalletManager>("moneroComponents.WalletManager", 1, 0, "WalletManager");
+    std::cerr << "Registered WalletManager" << std::endl;
 
     // Temporary Qt.labs.settings replacement
-    qmlRegisterType<MoneroSettings>("traaittComponents.Settings", 1, 0, "TraaittSettings");
+    std::cerr << "Registering MoneroSettings..." << std::endl;
+    qmlRegisterType<MoneroSettings>("moneroComponents.Settings", 1, 0, "MoneroSettings");
+    std::cerr << "Registered MoneroSettings" << std::endl;
 
-    qmlRegisterUncreatableType<Wallet>("traaittComponents.Wallet", 1, 0, "Wallet", "Wallet can't be instantiated directly");
+    std::cerr << "Registering uncreatable types..." << std::endl;
+    qmlRegisterUncreatableType<Wallet>("moneroComponents.Wallet", 1, 0, "Wallet", "Wallet can't be instantiated directly");
+    std::cerr << "Registered Wallet" << std::endl;
 
 
-    qmlRegisterUncreatableType<PendingTransaction>("traaittComponents.PendingTransaction", 1, 0, "PendingTransaction",
+    std::cerr << "Registering PendingTransaction..." << std::endl;
+    qmlRegisterUncreatableType<PendingTransaction>("moneroComponents.PendingTransaction", 1, 0, "PendingTransaction",
                                                    "PendingTransaction can't be instantiated directly");
+    std::cerr << "Registered PendingTransaction" << std::endl;
 
-    qmlRegisterUncreatableType<UnsignedTransaction>("traaittComponents.UnsignedTransaction", 1, 0, "UnsignedTransaction",
+    std::cerr << "Registering UnsignedTransaction..." << std::endl;
+    qmlRegisterUncreatableType<UnsignedTransaction>("moneroComponents.UnsignedTransaction", 1, 0, "UnsignedTransaction",
                                                    "UnsignedTransaction can't be instantiated directly");
+    std::cerr << "Registered UnsignedTransaction" << std::endl;
 
-    qmlRegisterUncreatableType<TranslationManager>("traaittComponents.TranslationManager", 1, 0, "TranslationManager",
+    qmlRegisterUncreatableType<TranslationManager>("moneroComponents.TranslationManager", 1, 0, "TranslationManager",
                                                    "TranslationManager can't be instantiated directly");
 
-    qmlRegisterUncreatableType<TransactionHistoryModel>("traaittComponents.TransactionHistoryModel", 1, 0, "TransactionHistoryModel",
+    qmlRegisterUncreatableType<TransactionHistoryModel>("moneroComponents.TransactionHistoryModel", 1, 0, "TransactionHistoryModel",
                                                         "TransactionHistoryModel can't be instantiated directly");
 
-    qmlRegisterUncreatableType<TransactionHistorySortFilterModel>("traaittComponents.TransactionHistorySortFilterModel", 1, 0, "TransactionHistorySortFilterModel",
+    qmlRegisterUncreatableType<TransactionHistorySortFilterModel>("moneroComponents.TransactionHistorySortFilterModel", 1, 0, "TransactionHistorySortFilterModel",
                                                         "TransactionHistorySortFilterModel can't be instantiated directly");
 
-    qmlRegisterUncreatableType<TransactionHistory>("traaittComponents.TransactionHistory", 1, 0, "TransactionHistory",
+    qmlRegisterUncreatableType<TransactionHistory>("moneroComponents.TransactionHistory", 1, 0, "TransactionHistory",
                                                         "TransactionHistory can't be instantiated directly");
 
-    qmlRegisterUncreatableType<TransactionInfo>("traaittComponents.TransactionInfo", 1, 0, "TransactionInfo",
+    qmlRegisterUncreatableType<TransactionInfo>("moneroComponents.TransactionInfo", 1, 0, "TransactionInfo",
                                                         "TransactionHistory can't be instantiated directly");
 #ifndef Q_OS_IOS
-    qmlRegisterUncreatableType<DaemonManager>("traaittComponents.DaemonManager", 1, 0, "DaemonManager",
+    qmlRegisterUncreatableType<DaemonManager>("moneroComponents.DaemonManager", 1, 0, "DaemonManager",
                                                    "DaemonManager can't be instantiated directly");
-    qmlRegisterUncreatableType<P2PoolManager>("traaittComponents.P2PoolManager", 1, 0, "P2PoolManager",
+    qmlRegisterUncreatableType<P2PoolManager>("moneroComponents.P2PoolManager", 1, 0, "P2PoolManager",
                                                    "P2PoolManager can't be instantiated directly");
 #endif
-    qmlRegisterUncreatableType<AddressBookModel>("traaittComponents.AddressBookModel", 1, 0, "AddressBookModel",
+    qmlRegisterUncreatableType<AddressBookModel>("moneroComponents.AddressBookModel", 1, 0, "AddressBookModel",
                                                         "AddressBookModel can't be instantiated directly");
 
-    qmlRegisterUncreatableType<AddressBook>("traaittComponents.AddressBook", 1, 0, "AddressBook",
+    qmlRegisterUncreatableType<AddressBook>("moneroComponents.AddressBook", 1, 0, "AddressBook",
                                                         "AddressBook can't be instantiated directly");
 
-    qmlRegisterUncreatableType<SubaddressModel>("traaittComponents.SubaddressModel", 1, 0, "SubaddressModel",
+    qmlRegisterUncreatableType<SubaddressModel>("moneroComponents.SubaddressModel", 1, 0, "SubaddressModel",
                                                         "SubaddressModel can't be instantiated directly");
 
-    qmlRegisterUncreatableType<Subaddress>("traaittComponents.Subaddress", 1, 0, "Subaddress",
+    qmlRegisterUncreatableType<Subaddress>("moneroComponents.Subaddress", 1, 0, "Subaddress",
                                                         "Subaddress can't be instantiated directly");
 
-    qmlRegisterUncreatableType<SubaddressAccountModel>("traaittComponents.SubaddressAccountModel", 1, 0, "SubaddressAccountModel",
+    qmlRegisterUncreatableType<SubaddressAccountModel>("moneroComponents.SubaddressAccountModel", 1, 0, "SubaddressAccountModel",
                                                         "SubaddressAccountModel can't be instantiated directly");
 
-    qmlRegisterUncreatableType<SubaddressAccount>("traaittComponents.SubaddressAccount", 1, 0, "SubaddressAccount",
+    qmlRegisterUncreatableType<SubaddressAccount>("moneroComponents.SubaddressAccount", 1, 0, "SubaddressAccount",
                                                         "SubaddressAccount can't be instantiated directly");
 
     qRegisterMetaType<PendingTransaction::Priority>();
@@ -438,13 +473,15 @@ Verify update binary using 'shasum'-compatible (SHA256 algo) output signed by tw
     qRegisterMetaType<TransactionHistoryModel::TransactionInfoRole>();
 
     qRegisterMetaType<NetworkType::Type>();
-    qmlRegisterType<NetworkType>("traaittComponents.NetworkType", 1, 0, "NetworkType");
+    qmlRegisterType<NetworkType>("moneroComponents.NetworkType", 1, 0, "NetworkType");
 
 #ifdef WITH_SCANNER
-    qmlRegisterType<QrCodeScanner>("traaittComponents.QRCodeScanner", 1, 0, "QRCodeScanner");
+    qmlRegisterType<QrCodeScanner>("moneroComponents.QRCodeScanner", 1, 0, "QRCodeScanner");
 #endif
 
+    std::cerr << "Creating QQmlApplicationEngine..." << std::endl;
     QQmlApplicationEngine engine;
+    std::cerr << "QQmlApplicationEngine created" << std::endl;
 
 #if QT_VERSION >= QT_VERSION_CHECK(5, 12, 0)
     engine.setNetworkAccessManagerFactory(new NetworkAccessBlockingFactory);
@@ -531,13 +568,27 @@ Verify update binary using 'shasum'-compatible (SHA256 algo) output signed by tw
 
     engine.rootContext()->setContextProperty("traaittVersion", MONERO_VERSION_FULL);
 
+    // Temporarily install a debug message handler to see QML errors
+    auto qmlErrorHandler = [](QtMsgType type, const QMessageLogContext &context, const QString &msg) {
+        std::cerr << "QML: " << msg.toStdString() << std::endl;
+    };
+    qInstallMessageHandler(qmlErrorHandler);
+
     // Load main window (context properties needs to be defined obove this line)
+    std::cerr << "About to load main.qml from qrc:///main.qml..." << std::endl;
+    qDebug() << "Loading main.qml from qrc:///main.qml";
     engine.load(QUrl(QStringLiteral("qrc:///main.qml")));
+    std::cerr << "engine.load() returned" << std::endl;
+    qDebug() << "Engine loaded, checking root objects...";
+    std::cerr << "Checking if root objects are empty..." << std::endl;
     if (engine.rootObjects().isEmpty())
     {
-        qCritical() << "Error: no root objects";
+        std::cerr << "ERROR: No root objects - main.qml failed to load!" << std::endl;
+        qCritical() << "Error: no root objects - main.qml failed to load!";
         return 1;
     }
+    std::cerr << "Root objects found: " << engine.rootObjects().size() << std::endl;
+    qDebug() << "Root objects found:" << engine.rootObjects().size();
     QObject *rootObject = engine.rootObjects().first();
     if (!rootObject)
     {

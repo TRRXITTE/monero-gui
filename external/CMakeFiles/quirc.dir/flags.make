@@ -6,7 +6,7 @@ C_DEFINES =
 
 C_INCLUDES = -I/Users/traaitt/Documents/GitHub/monero-gui/external/quirc/lib
 
-C_FLAGSx86_64 = -O3 -DNDEBUG -arch x86_64 -fPIC
+C_FLAGSx86_64 =  -arch x86_64 -fPIC
 
-C_FLAGS = -O3 -DNDEBUG -arch x86_64 -fPIC
+C_FLAGS =  -arch x86_64 -fPIC
 

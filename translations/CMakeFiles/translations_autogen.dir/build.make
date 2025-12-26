@@ -68,11 +68,11 @@ include translations/CMakeFiles/translations_autogen.dir/progress.make
 
 translations/CMakeFiles/translations_autogen: translations/translations_autogen/timestamp
 
-translations/translations_autogen/timestamp: /opt/homebrew/opt/qt@5/bin/moc
-translations/translations_autogen/timestamp: /opt/homebrew/opt/qt@5/bin/uic
+translations/translations_autogen/timestamp: /usr/local/opt/qt@5/bin/moc
+translations/translations_autogen/timestamp: /usr/local/opt/qt@5/bin/uic
 translations/translations_autogen/timestamp: translations/CMakeFiles/translations_autogen.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target translations"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/bin/cmake -E cmake_autogen /Users/traaitt/Documents/GitHub/monero-gui/translations/CMakeFiles/translations_autogen.dir/AutogenInfo.json Release
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/bin/cmake -E cmake_autogen /Users/traaitt/Documents/GitHub/monero-gui/translations/CMakeFiles/translations_autogen.dir/AutogenInfo.json ""
 	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/bin/cmake -E touch /Users/traaitt/Documents/GitHub/monero-gui/translations/translations_autogen/timestamp
 
 translations/CMakeFiles/translations_autogen.dir/codegen:

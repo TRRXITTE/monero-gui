@@ -519,6 +519,7 @@ void WalletManager::checkUpdatesAsync(
         const QByteArray hashFromDns = QByteArray::fromHex(QString::fromStdString(std::get<2>(updateInfo)).toUtf8());
         const QString downloadUrl = QString::fromStdString(std::get<4>(updateInfo));
 
+#if 0  // Disabled - Updater requires OpenPGP
         try
         {
             const QString binaryFilename = QUrl(downloadUrl).fileName();
@@ -532,6 +533,11 @@ void WalletManager::checkUpdatesAsync(
         {
             qCritical() << "Failed to fetch and verify signed hash:" << e.what();
         }
+#else
+        // Updater disabled - skip signature verification
+        qInfo() << "Update found" << version << downloadUrl << "(signature verification disabled)";
+        emit checkUpdatesComplete(version, downloadUrl, hashFromDns.toHex(), "", "");
+#endif
     });
 }
 

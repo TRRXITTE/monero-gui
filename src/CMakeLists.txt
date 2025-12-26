@@ -48,6 +48,10 @@ if(APPLE)
     list(APPEND SOURCE_FILES "qt/macoshelper.mm")
 endif()
 
+# Remove updater and downloader (require OpenPGP library not available in TRAAITT)
+list(FILTER SOURCE_FILES EXCLUDE REGEX "qt/updater\\.(cpp|h)")
+list(FILTER SOURCE_FILES EXCLUDE REGEX "qt/downloader\\.(cpp|h)")
+
 set(EXECUTABLE_FLAG)
 if(MINGW)
     set(EXECUTABLE_FLAG WIN32)
@@ -93,6 +97,7 @@ message(STATUS "OpenGL: libraries at ${OPENGL_LIBRARIES}")
 target_include_directories(traaittwallet++ PUBLIC ${Qt5Gui_PRIVATE_INCLUDE_DIRS})
 
 target_include_directories(traaittwallet++ PUBLIC
+	${CMAKE_SOURCE_DIR}
 	${CMAKE_SOURCE_DIR}/traaitt/include
     ${CMAKE_SOURCE_DIR}/traaitt/src
     ${CMAKE_SOURCE_DIR}/traaitt/external/easylogging++
@@ -122,15 +127,23 @@ if(APPLE)
     target_link_directories(traaittwallet++ PRIVATE ${ICU_ROOT}/lib)
 endif()
 
+find_package(Qt5 COMPONENTS Core Widgets Concurrent Network REQUIRED)
+
 set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} ${Qt5Widgets_EXECUTABLE_COMPILE_FLAGS}")
 
 target_link_libraries(traaittwallet++
-    epee
-    common
-    net
-    wallet_api
+    # epee  # Disabled - using header-only stubs instead
+    # common  # Disabled - using header-only stubs instead
+    # net  # Disabled - using header-only stubs instead
+    # wallet_api  # Disabled - using header-only stubs instead
+    WalletBackend
+    Wallet
     qrcodegen
-    easylogging
+    # easylogging  # Disabled - using header-only stubs instead
+    Qt5::Core
+    Qt5::Widgets
+    Qt5::Concurrent
+    Qt5::Network
     ${QT5_LIBRARIES}
     ${EXTRA_LIBRARIES}
     # openpgp  # Disabled - requires Monero epee library

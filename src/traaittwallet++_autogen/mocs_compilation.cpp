@@ -27,6 +27,5 @@
 #include "WTNNEUUVOU/moc_FutureScheduler.cpp"
 #include "WTNNEUUVOU/moc_KeysFiles.cpp"
 #include "WTNNEUUVOU/moc_MoneroSettings.cpp"
-#include "WTNNEUUVOU/moc_downloader.cpp"
 #include "WTNNEUUVOU/moc_ipc.cpp"
 #include "WTNNEUUVOU/moc_network.cpp"

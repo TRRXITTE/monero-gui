@@ -1,11 +1,11 @@
 src/CMakeFiles/traaittwallet++.dir/TranslationManager.cpp.o: \
   /Users/traaitt/Documents/GitHub/monero-gui/src/TranslationManager.cpp \
   /Users/traaitt/Documents/GitHub/monero-gui/src/TranslationManager.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/QObject \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qobject.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qobjectdefs.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qnamespace.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qglobal.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/QObject \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qobject.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qobjectdefs.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qnamespace.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qglobal.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/type_traits \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__config \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__config_site \
@@ -277,14 +277,15 @@ src/CMakeFiles/traaittwallet++.dir/TranslationManager.cpp.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__mbstate_t.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_mbstate_t.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/assert.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_assert.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_static_assert.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qconfig.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qtcore-config.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qsystemdetection.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qconfig.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qtcore-config.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qsystemdetection.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/TargetConditionals.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qprocessordetection.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qcompilerdetection.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qprocessordetection.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qcompilerdetection.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/atomic \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/algorithm \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/adjacent_find.h \
@@ -632,16 +633,16 @@ src/CMakeFiles/traaittwallet++.dir/TranslationManager.cpp.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/execution \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_execution_policy.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/bit \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qtypeinfo.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qsysinfo.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qlogging.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qflags.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qatomic.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qbasicatomic.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qatomic_cxx11.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qgenericatomic.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qglobalstatic.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qmutex.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qtypeinfo.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qsysinfo.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qlogging.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qflags.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qatomic.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qbasicatomic.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qatomic_cxx11.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qgenericatomic.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qglobalstatic.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qmutex.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/chrono \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__chrono/file_clock.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/string_view \
@@ -797,76 +798,76 @@ src/CMakeFiles/traaittwallet++.dir/TranslationManager.cpp.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/erase_if_container.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/ranges_iterator_traits.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__node_handle \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qnumeric.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qversiontagging.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qobjectdefs_impl.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qstring.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qchar.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qbytearray.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qrefcount.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qarraydata.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qstringliteral.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qstringalgorithms.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qstringview.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qlist.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qalgorithms.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qiterator.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qhashfunctions.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qpair.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qnumeric.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qversiontagging.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qobjectdefs_impl.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qstring.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qchar.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qbytearray.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qrefcount.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qarraydata.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qstringliteral.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qstringalgorithms.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qstringview.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qlist.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qalgorithms.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qiterator.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qhashfunctions.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qpair.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/numeric \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/accumulate.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/adjacent_difference.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/inner_product.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/iota.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/partial_sum.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qvector.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qcontainertools_impl.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qvector.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qcontainertools_impl.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/list \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qbytearraylist.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qstringlist.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qregexp.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qstringmatcher.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qscopedpointer.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qmetatype.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qvarlengtharray.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qcontainerfwd.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qbytearraylist.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qstringlist.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qregexp.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qstringmatcher.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qscopedpointer.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qmetatype.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qvarlengtharray.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qcontainerfwd.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/map \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__tree \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qobject_impl.h \
-  /opt/homebrew/opt/qt@5/lib/QtWidgets.framework/Headers/QApplication \
-  /opt/homebrew/opt/qt@5/lib/QtWidgets.framework/Headers/qapplication.h \
-  /opt/homebrew/opt/qt@5/lib/QtWidgets.framework/Headers/qtwidgetsglobal.h \
-  /opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qtguiglobal.h \
-  /opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qtgui-config.h \
-  /opt/homebrew/opt/qt@5/lib/QtWidgets.framework/Headers/qtwidgets-config.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qcoreapplication.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qcoreevent.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qeventloop.h \
-  /opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qwindowdefs.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qpoint.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qsize.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qmargins.h \
-  /opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qcursor.h \
-  /opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qguiapplication.h \
-  /opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qinputmethod.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qlocale.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qvariant.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qmap.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qhash.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qshareddata.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/QTranslator \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qtranslator.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/QDir \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qdir.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qfileinfo.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qfile.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qfiledevice.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qiodevice.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/QDebug \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qdebug.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qtextstream.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qset.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qcontiguouscache.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qsharedpointer.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qsharedpointer_impl.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/QFileInfo
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qobject_impl.h \
+  /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers/QApplication \
+  /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers/qapplication.h \
+  /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers/qtwidgetsglobal.h \
+  /usr/local/opt/qt@5/lib/QtGui.framework/Headers/qtguiglobal.h \
+  /usr/local/opt/qt@5/lib/QtGui.framework/Headers/qtgui-config.h \
+  /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers/qtwidgets-config.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qcoreapplication.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qcoreevent.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qeventloop.h \
+  /usr/local/opt/qt@5/lib/QtGui.framework/Headers/qwindowdefs.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qpoint.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qsize.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qmargins.h \
+  /usr/local/opt/qt@5/lib/QtGui.framework/Headers/qcursor.h \
+  /usr/local/opt/qt@5/lib/QtGui.framework/Headers/qguiapplication.h \
+  /usr/local/opt/qt@5/lib/QtGui.framework/Headers/qinputmethod.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qlocale.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qvariant.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qmap.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qhash.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qshareddata.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/QTranslator \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qtranslator.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/QDir \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qdir.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qfileinfo.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qfile.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qfiledevice.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qiodevice.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/QDebug \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qdebug.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qtextstream.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qset.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qcontiguouscache.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qsharedpointer.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qsharedpointer_impl.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/QFileInfo

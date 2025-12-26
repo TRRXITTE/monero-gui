@@ -120,7 +120,7 @@ CMAKE_ASM_FLAGS_RELWITHDEBINFO:STRING=-O2 -g -DNDEBUG
 
 //Choose the type of build, options are: None Debug Release RelWithDebInfo
 // MinSizeRel ...
-CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_BUILD_TYPE:STRING=
 
 //Enable/Disable color output during build.
 CMAKE_COLOR_MAKEFILE:BOOL=ON
@@ -287,6 +287,9 @@ CMAKE_OSX_DEPLOYMENT_TARGET:STRING=
 //The product will be built against the headers and libraries located
 // inside the indicated SDK.
 CMAKE_OSX_SYSROOT:STRING=
+
+//No help, variable specified on the command line.
+CMAKE_PREFIX_PATH:UNINITIALIZED=/usr/local/opt/qt@5
 
 //Value Computed by CMake
 CMAKE_PROJECT_COMPAT_VERSION:STATIC=
@@ -516,7 +519,7 @@ ICU_UC_LIBRARY_RELEASE:FILEPATH=/opt/homebrew/opt/icu4c@78/lib/libicuuc.dylib
 Logging_LIB_DEPENDS:STATIC=general;Common;
 
 //Path to a program.
-MACDEPLOYQT_EXECUTABLE:FILEPATH=/opt/homebrew/opt/qt@5/bin/macdeployqt
+MACDEPLOYQT_EXECUTABLE:FILEPATH=/usr/local/opt/qt@5/bin/macdeployqt
 
 //Turn off Hardware AES instructions?
 NO_AES:BOOL=OFF
@@ -554,41 +557,47 @@ PKG_CONFIG_ARGN:STRING=
 //pkg-config executable
 PKG_CONFIG_EXECUTABLE:FILEPATH=/opt/homebrew/bin/pkg-config
 
+//The directory containing a CMake configuration file for Qt5Concurrent.
+Qt5Concurrent_DIR:PATH=/usr/local/opt/qt@5/lib/cmake/Qt5Concurrent
+
 //The directory containing a CMake configuration file for Qt5Core.
-Qt5Core_DIR:PATH=/opt/homebrew/opt/qt@5/lib/cmake/Qt5Core
+Qt5Core_DIR:PATH=/usr/local/opt/qt@5/lib/cmake/Qt5Core
 
 //The directory containing a CMake configuration file for Qt5Gui.
-Qt5Gui_DIR:PATH=/opt/homebrew/opt/qt@5/lib/cmake/Qt5Gui
+Qt5Gui_DIR:PATH=/usr/local/opt/qt@5/lib/cmake/Qt5Gui
 
 //The directory containing a CMake configuration file for Qt5LinguistTools.
-Qt5LinguistTools_DIR:PATH=/opt/homebrew/opt/qt@5/lib/cmake/Qt5LinguistTools
+Qt5LinguistTools_DIR:PATH=/usr/local/opt/qt@5/lib/cmake/Qt5LinguistTools
 
 //The directory containing a CMake configuration file for Qt5MacExtras.
-Qt5MacExtras_DIR:PATH=/opt/homebrew/opt/qt@5/lib/cmake/Qt5MacExtras
+Qt5MacExtras_DIR:PATH=/usr/local/opt/qt@5/lib/cmake/Qt5MacExtras
 
 //The directory containing a CMake configuration file for Qt5Network.
-Qt5Network_DIR:PATH=/opt/homebrew/opt/qt@5/lib/cmake/Qt5Network
+Qt5Network_DIR:PATH=/usr/local/opt/qt@5/lib/cmake/Qt5Network
 
 //The directory containing a CMake configuration file for Qt5QmlModels.
-Qt5QmlModels_DIR:PATH=/opt/homebrew/opt/qt@5/lib/cmake/Qt5QmlModels
+Qt5QmlModels_DIR:PATH=/usr/local/opt/qt@5/lib/cmake/Qt5QmlModels
 
 //The directory containing a CMake configuration file for Qt5Qml.
-Qt5Qml_DIR:PATH=/opt/homebrew/opt/qt@5/lib/cmake/Qt5Qml
+Qt5Qml_DIR:PATH=/usr/local/opt/qt@5/lib/cmake/Qt5Qml
 
 //The directory containing a CMake configuration file for Qt5Quick.
-Qt5Quick_DIR:PATH=/opt/homebrew/opt/qt@5/lib/cmake/Qt5Quick
+Qt5Quick_DIR:PATH=/usr/local/opt/qt@5/lib/cmake/Qt5Quick
 
 //The directory containing a CMake configuration file for Qt5Svg.
-Qt5Svg_DIR:PATH=/opt/homebrew/opt/qt@5/lib/cmake/Qt5Svg
+Qt5Svg_DIR:PATH=/usr/local/opt/qt@5/lib/cmake/Qt5Svg
 
 //The directory containing a CMake configuration file for Qt5Widgets.
-Qt5Widgets_DIR:PATH=/opt/homebrew/opt/qt@5/lib/cmake/Qt5Widgets
+Qt5Widgets_DIR:PATH=/usr/local/opt/qt@5/lib/cmake/Qt5Widgets
 
 //The directory containing a CMake configuration file for Qt5XmlPatterns.
-Qt5XmlPatterns_DIR:PATH=/opt/homebrew/opt/qt@5/lib/cmake/Qt5XmlPatterns
+Qt5XmlPatterns_DIR:PATH=/usr/local/opt/qt@5/lib/cmake/Qt5XmlPatterns
 
 //The directory containing a CMake configuration file for Qt5Xml.
-Qt5Xml_DIR:PATH=/opt/homebrew/opt/qt@5/lib/cmake/Qt5Xml
+Qt5Xml_DIR:PATH=/usr/local/opt/qt@5/lib/cmake/Qt5Xml
+
+//The directory containing a CMake configuration file for Qt5.
+Qt5_DIR:PATH=/usr/local/opt/qt@5/lib/cmake/Qt5
 
 //Dependencies for the target
 Rpc_LIB_DEPENDS:STATIC=general;P2P;general;Utilities;general;CryptoNoteCore;
@@ -631,7 +640,7 @@ USE_INTERMEDIATE_OBJECTS_TARGET:BOOL=ON
 Utilities_LIB_DEPENDS:STATIC=general;Common;general;Errors;
 
 //The tag portion of the TRAAITT GUI software version
-VERSION_TAG_GUI:STRING=b00e8f568
+VERSION_TAG_GUI:STRING=e5aa9f5c5
 
 //Ask to install desktop entry on first startup
 WITH_DESKTOP_ENTRY:BOOL=ON
@@ -658,7 +667,7 @@ WalletBackend_LIB_DEPENDS:STATIC=general;Serialization;general;Mnemonics;general
 Wallet_LIB_DEPENDS:STATIC=general;NodeRpcProxy;general;Transfers;general;CryptoNoteCore;general;Common;general;WalletBackend;
 
 //Path to a file.
-_qt_svg_dylib:FILEPATH=/opt/homebrew/opt/qt@5/plugins/imageformats/libqsvg.dylib
+_qt_svg_dylib:FILEPATH=/usr/local/opt/qt@5/plugins/imageformats/libqsvg.dylib
 
 //The directory containing a CMake configuration file for boost_atomic.
 boost_atomic_DIR:PATH=/opt/homebrew/lib/cmake/boost_atomic-1.90.0
@@ -912,7 +921,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_NM
 CMAKE_NM-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=14
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=15
 //ADVANCED property for variable: CMAKE_OBJCOPY
 CMAKE_OBJCOPY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_OBJDUMP
@@ -1039,14 +1048,14 @@ OPENSSL_SSL_LIBRARY-ADVANCED:INTERNAL=1
 PKG_CONFIG_ARGN-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: PKG_CONFIG_EXECUTABLE
 PKG_CONFIG_EXECUTABLE-ADVANCED:INTERNAL=1
-QT5_PKG_CONFIG_CFLAGS:INTERNAL=-DQT_QUICK_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQuick.framework/Headers;-F/opt/homebrew/Cellar/qt@5/5.15.18/lib;-DQT_SVG_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtSvg.framework/Headers;-DQT_WIDGETS_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Headers;-DQT_XML_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtXml.framework/Headers;-DQT_MACEXTRAS_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtMacExtras.framework/Headers;-DQT_GUI_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Headers;-DQT_QMLMODELS_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQmlModels.framework/Headers;-DQT_QML_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQml.framework/Headers;-DQT_XMLPATTERNS_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtXmlPatterns.framework/Headers;-DQT_NETWORK_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Headers;-DQT_CORE_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Headers
+QT5_PKG_CONFIG_CFLAGS:INTERNAL=-DQT_QUICK_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtQuick.framework/Headers;-F/usr/local/Cellar/qt@5/5.15.18/lib;-DQT_SVG_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtSvg.framework/Headers;-DQT_WIDGETS_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Headers;-DQT_XML_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtXml.framework/Headers;-DQT_MACEXTRAS_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtMacExtras.framework/Headers;-DQT_GUI_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Headers;-DQT_QMLMODELS_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtQmlModels.framework/Headers;-DQT_QML_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtQml.framework/Headers;-DQT_XMLPATTERNS_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtXmlPatterns.framework/Headers;-DQT_NETWORK_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Headers;-DQT_CORE_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Headers
 QT5_PKG_CONFIG_CFLAGS_I:INTERNAL=
-QT5_PKG_CONFIG_CFLAGS_OTHER:INTERNAL=-DQT_QUICK_LIB;-F/opt/homebrew/Cellar/qt@5/5.15.18/lib;-DQT_SVG_LIB;-DQT_WIDGETS_LIB;-DQT_XML_LIB;-DQT_MACEXTRAS_LIB;-DQT_GUI_LIB;-DQT_QMLMODELS_LIB;-DQT_QML_LIB;-DQT_XMLPATTERNS_LIB;-DQT_NETWORK_LIB;-DQT_CORE_LIB
+QT5_PKG_CONFIG_CFLAGS_OTHER:INTERNAL=-DQT_QUICK_LIB;-F/usr/local/Cellar/qt@5/5.15.18/lib;-DQT_SVG_LIB;-DQT_WIDGETS_LIB;-DQT_XML_LIB;-DQT_MACEXTRAS_LIB;-DQT_GUI_LIB;-DQT_QMLMODELS_LIB;-DQT_QML_LIB;-DQT_XMLPATTERNS_LIB;-DQT_NETWORK_LIB;-DQT_CORE_LIB
 QT5_PKG_CONFIG_FOUND:INTERNAL=1
 QT5_PKG_CONFIG_INCLUDEDIR:INTERNAL=
-QT5_PKG_CONFIG_INCLUDE_DIRS:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQuick.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtSvg.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtXml.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtMacExtras.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQmlModels.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQml.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtXmlPatterns.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Headers
-QT5_PKG_CONFIG_LDFLAGS:INTERNAL=-F/opt/homebrew/Cellar/qt@5/5.15.18/lib;-framework;QtQuick;-framework;QtSvg;-framework;QtWidgets;-framework;QtXml;-framework;QtMacExtras;-framework;QtGui;-framework;QtQmlModels;-framework;QtQml;-framework;QtXmlPatterns;-framework;QtNetwork;-framework;QtCore
-QT5_PKG_CONFIG_LDFLAGS_OTHER:INTERNAL=-F/opt/homebrew/Cellar/qt@5/5.15.18/lib;-framework;QtQuick;-framework;QtSvg;-framework;QtWidgets;-framework;QtXml;-framework;QtMacExtras;-framework;QtGui;-framework;QtQmlModels;-framework;QtQml;-framework;QtXmlPatterns;-framework;QtNetwork;-framework;QtCore
+QT5_PKG_CONFIG_INCLUDE_DIRS:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib/QtQuick.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtSvg.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtXml.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtMacExtras.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtQmlModels.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtQml.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtXmlPatterns.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Headers
+QT5_PKG_CONFIG_LDFLAGS:INTERNAL=-F/usr/local/Cellar/qt@5/5.15.18/lib;-framework;QtQuick;-framework;QtSvg;-framework;QtWidgets;-framework;QtXml;-framework;QtMacExtras;-framework;QtGui;-framework;QtQmlModels;-framework;QtQml;-framework;QtXmlPatterns;-framework;QtNetwork;-framework;QtCore
+QT5_PKG_CONFIG_LDFLAGS_OTHER:INTERNAL=-F/usr/local/Cellar/qt@5/5.15.18/lib;-framework;QtQuick;-framework;QtSvg;-framework;QtWidgets;-framework;QtXml;-framework;QtMacExtras;-framework;QtGui;-framework;QtQmlModels;-framework;QtQml;-framework;QtXmlPatterns;-framework;QtNetwork;-framework;QtCore
 QT5_PKG_CONFIG_LIBDIR:INTERNAL=
 QT5_PKG_CONFIG_LIBRARIES:INTERNAL=
 QT5_PKG_CONFIG_LIBRARY_DIRS:INTERNAL=
@@ -1056,59 +1065,59 @@ QT5_PKG_CONFIG_LIBS_OTHER:INTERNAL=
 QT5_PKG_CONFIG_LIBS_PATHS:INTERNAL=
 QT5_PKG_CONFIG_MODULE_NAME:INTERNAL=
 QT5_PKG_CONFIG_PREFIX:INTERNAL=
-QT5_PKG_CONFIG_Qt5Core_INCLUDEDIR:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Headers
-QT5_PKG_CONFIG_Qt5Core_LIBDIR:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib
+QT5_PKG_CONFIG_Qt5Core_INCLUDEDIR:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Headers
+QT5_PKG_CONFIG_Qt5Core_LIBDIR:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib
 QT5_PKG_CONFIG_Qt5Core_MODULE_NAME:INTERNAL=Qt5Core
-QT5_PKG_CONFIG_Qt5Core_PREFIX:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18
+QT5_PKG_CONFIG_Qt5Core_PREFIX:INTERNAL=/usr/local/Cellar/qt@5/5.15.18
 QT5_PKG_CONFIG_Qt5Core_VERSION:INTERNAL=5.15.18
-QT5_PKG_CONFIG_Qt5Gui_INCLUDEDIR:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Headers
-QT5_PKG_CONFIG_Qt5Gui_LIBDIR:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib
+QT5_PKG_CONFIG_Qt5Gui_INCLUDEDIR:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Headers
+QT5_PKG_CONFIG_Qt5Gui_LIBDIR:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib
 QT5_PKG_CONFIG_Qt5Gui_MODULE_NAME:INTERNAL=Qt5Gui
-QT5_PKG_CONFIG_Qt5Gui_PREFIX:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18
+QT5_PKG_CONFIG_Qt5Gui_PREFIX:INTERNAL=/usr/local/Cellar/qt@5/5.15.18
 QT5_PKG_CONFIG_Qt5Gui_VERSION:INTERNAL=5.15.18
-QT5_PKG_CONFIG_Qt5MacExtras_INCLUDEDIR:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtMacExtras.framework/Headers
-QT5_PKG_CONFIG_Qt5MacExtras_LIBDIR:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib
+QT5_PKG_CONFIG_Qt5MacExtras_INCLUDEDIR:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib/QtMacExtras.framework/Headers
+QT5_PKG_CONFIG_Qt5MacExtras_LIBDIR:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib
 QT5_PKG_CONFIG_Qt5MacExtras_MODULE_NAME:INTERNAL=Qt5MacExtras
-QT5_PKG_CONFIG_Qt5MacExtras_PREFIX:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18
+QT5_PKG_CONFIG_Qt5MacExtras_PREFIX:INTERNAL=/usr/local/Cellar/qt@5/5.15.18
 QT5_PKG_CONFIG_Qt5MacExtras_VERSION:INTERNAL=5.15.18
-QT5_PKG_CONFIG_Qt5QmlModels_INCLUDEDIR:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQmlModels.framework/Headers
-QT5_PKG_CONFIG_Qt5QmlModels_LIBDIR:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib
+QT5_PKG_CONFIG_Qt5QmlModels_INCLUDEDIR:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib/QtQmlModels.framework/Headers
+QT5_PKG_CONFIG_Qt5QmlModels_LIBDIR:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib
 QT5_PKG_CONFIG_Qt5QmlModels_MODULE_NAME:INTERNAL=Qt5QmlModels
-QT5_PKG_CONFIG_Qt5QmlModels_PREFIX:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18
+QT5_PKG_CONFIG_Qt5QmlModels_PREFIX:INTERNAL=/usr/local/Cellar/qt@5/5.15.18
 QT5_PKG_CONFIG_Qt5QmlModels_VERSION:INTERNAL=5.15.18
-QT5_PKG_CONFIG_Qt5Qml_INCLUDEDIR:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQml.framework/Headers
-QT5_PKG_CONFIG_Qt5Qml_LIBDIR:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib
+QT5_PKG_CONFIG_Qt5Qml_INCLUDEDIR:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib/QtQml.framework/Headers
+QT5_PKG_CONFIG_Qt5Qml_LIBDIR:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib
 QT5_PKG_CONFIG_Qt5Qml_MODULE_NAME:INTERNAL=Qt5Qml
-QT5_PKG_CONFIG_Qt5Qml_PREFIX:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18
+QT5_PKG_CONFIG_Qt5Qml_PREFIX:INTERNAL=/usr/local/Cellar/qt@5/5.15.18
 QT5_PKG_CONFIG_Qt5Qml_VERSION:INTERNAL=5.15.18
-QT5_PKG_CONFIG_Qt5Quick_INCLUDEDIR:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQuick.framework/Headers
-QT5_PKG_CONFIG_Qt5Quick_LIBDIR:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib
+QT5_PKG_CONFIG_Qt5Quick_INCLUDEDIR:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib/QtQuick.framework/Headers
+QT5_PKG_CONFIG_Qt5Quick_LIBDIR:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib
 QT5_PKG_CONFIG_Qt5Quick_MODULE_NAME:INTERNAL=Qt5Quick
-QT5_PKG_CONFIG_Qt5Quick_PREFIX:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18
+QT5_PKG_CONFIG_Qt5Quick_PREFIX:INTERNAL=/usr/local/Cellar/qt@5/5.15.18
 QT5_PKG_CONFIG_Qt5Quick_VERSION:INTERNAL=5.15.18
-QT5_PKG_CONFIG_Qt5Svg_INCLUDEDIR:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtSvg.framework/Headers
-QT5_PKG_CONFIG_Qt5Svg_LIBDIR:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib
+QT5_PKG_CONFIG_Qt5Svg_INCLUDEDIR:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib/QtSvg.framework/Headers
+QT5_PKG_CONFIG_Qt5Svg_LIBDIR:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib
 QT5_PKG_CONFIG_Qt5Svg_MODULE_NAME:INTERNAL=Qt5Svg
-QT5_PKG_CONFIG_Qt5Svg_PREFIX:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18
+QT5_PKG_CONFIG_Qt5Svg_PREFIX:INTERNAL=/usr/local/Cellar/qt@5/5.15.18
 QT5_PKG_CONFIG_Qt5Svg_VERSION:INTERNAL=5.15.18
-QT5_PKG_CONFIG_Qt5XmlPatterns_INCLUDEDIR:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtXmlPatterns.framework/Headers
+QT5_PKG_CONFIG_Qt5XmlPatterns_INCLUDEDIR:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib/QtXmlPatterns.framework/Headers
 QT5_PKG_CONFIG_Qt5XmlPatterns_LDFLAGS_OTHER:INTERNAL=
-QT5_PKG_CONFIG_Qt5XmlPatterns_LIBDIR:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib
+QT5_PKG_CONFIG_Qt5XmlPatterns_LIBDIR:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib
 QT5_PKG_CONFIG_Qt5XmlPatterns_LIBRARIES:INTERNAL=
 QT5_PKG_CONFIG_Qt5XmlPatterns_MODULE_NAME:INTERNAL=Qt5XmlPatterns
-QT5_PKG_CONFIG_Qt5XmlPatterns_PREFIX:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18
+QT5_PKG_CONFIG_Qt5XmlPatterns_PREFIX:INTERNAL=/usr/local/Cellar/qt@5/5.15.18
 QT5_PKG_CONFIG_Qt5XmlPatterns_VERSION:INTERNAL=5.15.18
-QT5_PKG_CONFIG_Qt5Xml_INCLUDEDIR:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtXml.framework/Headers
-QT5_PKG_CONFIG_Qt5Xml_LIBDIR:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib
+QT5_PKG_CONFIG_Qt5Xml_INCLUDEDIR:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib/QtXml.framework/Headers
+QT5_PKG_CONFIG_Qt5Xml_LIBDIR:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib
 QT5_PKG_CONFIG_Qt5Xml_MODULE_NAME:INTERNAL=Qt5Xml
-QT5_PKG_CONFIG_Qt5Xml_PREFIX:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18
+QT5_PKG_CONFIG_Qt5Xml_PREFIX:INTERNAL=/usr/local/Cellar/qt@5/5.15.18
 QT5_PKG_CONFIG_Qt5Xml_VERSION:INTERNAL=5.15.18
-QT5_PKG_CONFIG_STATIC_CFLAGS:INTERNAL=-DQT_QUICK_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQuick.framework/Headers;-F/opt/homebrew/Cellar/qt@5/5.15.18/lib;-DQT_SVG_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtSvg.framework/Headers;-DQT_WIDGETS_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Headers;-DQT_XML_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtXml.framework/Headers;-DQT_MACEXTRAS_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtMacExtras.framework/Headers;-DQT_GUI_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Headers;-DQT_QMLMODELS_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQmlModels.framework/Headers;-DQT_QML_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQml.framework/Headers;-DQT_XMLPATTERNS_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtXmlPatterns.framework/Headers;-DQT_NETWORK_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Headers;-DQT_CORE_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Headers
+QT5_PKG_CONFIG_STATIC_CFLAGS:INTERNAL=-DQT_QUICK_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtQuick.framework/Headers;-F/usr/local/Cellar/qt@5/5.15.18/lib;-DQT_SVG_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtSvg.framework/Headers;-DQT_WIDGETS_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Headers;-DQT_XML_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtXml.framework/Headers;-DQT_MACEXTRAS_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtMacExtras.framework/Headers;-DQT_GUI_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Headers;-DQT_QMLMODELS_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtQmlModels.framework/Headers;-DQT_QML_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtQml.framework/Headers;-DQT_XMLPATTERNS_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtXmlPatterns.framework/Headers;-DQT_NETWORK_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Headers;-DQT_CORE_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Headers
 QT5_PKG_CONFIG_STATIC_CFLAGS_I:INTERNAL=
-QT5_PKG_CONFIG_STATIC_CFLAGS_OTHER:INTERNAL=-DQT_QUICK_LIB;-F/opt/homebrew/Cellar/qt@5/5.15.18/lib;-DQT_SVG_LIB;-DQT_WIDGETS_LIB;-DQT_XML_LIB;-DQT_MACEXTRAS_LIB;-DQT_GUI_LIB;-DQT_QMLMODELS_LIB;-DQT_QML_LIB;-DQT_XMLPATTERNS_LIB;-DQT_NETWORK_LIB;-DQT_CORE_LIB
-QT5_PKG_CONFIG_STATIC_INCLUDE_DIRS:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQuick.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtSvg.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtXml.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtMacExtras.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQmlModels.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQml.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtXmlPatterns.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Headers
-QT5_PKG_CONFIG_STATIC_LDFLAGS:INTERNAL=-F/opt/homebrew/Cellar/qt@5/5.15.18/lib;-framework;QtQuick;-framework;QtSvg;-framework;QtWidgets;-framework;QtXml;-framework;QtMacExtras;-framework;QtGui;-framework;QtQmlModels;-framework;QtQml;-framework;QtXmlPatterns;-framework;QtNetwork;-framework;QtCore
-QT5_PKG_CONFIG_STATIC_LDFLAGS_OTHER:INTERNAL=-F/opt/homebrew/Cellar/qt@5/5.15.18/lib;-framework;QtQuick;-framework;QtSvg;-framework;QtWidgets;-framework;QtXml;-framework;QtMacExtras;-framework;QtGui;-framework;QtQmlModels;-framework;QtQml;-framework;QtXmlPatterns;-framework;QtNetwork;-framework;QtCore
+QT5_PKG_CONFIG_STATIC_CFLAGS_OTHER:INTERNAL=-DQT_QUICK_LIB;-F/usr/local/Cellar/qt@5/5.15.18/lib;-DQT_SVG_LIB;-DQT_WIDGETS_LIB;-DQT_XML_LIB;-DQT_MACEXTRAS_LIB;-DQT_GUI_LIB;-DQT_QMLMODELS_LIB;-DQT_QML_LIB;-DQT_XMLPATTERNS_LIB;-DQT_NETWORK_LIB;-DQT_CORE_LIB
+QT5_PKG_CONFIG_STATIC_INCLUDE_DIRS:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib/QtQuick.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtSvg.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtXml.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtMacExtras.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtQmlModels.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtQml.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtXmlPatterns.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Headers
+QT5_PKG_CONFIG_STATIC_LDFLAGS:INTERNAL=-F/usr/local/Cellar/qt@5/5.15.18/lib;-framework;QtQuick;-framework;QtSvg;-framework;QtWidgets;-framework;QtXml;-framework;QtMacExtras;-framework;QtGui;-framework;QtQmlModels;-framework;QtQml;-framework;QtXmlPatterns;-framework;QtNetwork;-framework;QtCore
+QT5_PKG_CONFIG_STATIC_LDFLAGS_OTHER:INTERNAL=-F/usr/local/Cellar/qt@5/5.15.18/lib;-framework;QtQuick;-framework;QtSvg;-framework;QtWidgets;-framework;QtXml;-framework;QtMacExtras;-framework;QtGui;-framework;QtQmlModels;-framework;QtQml;-framework;QtXmlPatterns;-framework;QtNetwork;-framework;QtCore
 QT5_PKG_CONFIG_STATIC_LIBDIR:INTERNAL=
 QT5_PKG_CONFIG_STATIC_LIBRARIES:INTERNAL=
 QT5_PKG_CONFIG_STATIC_LIBRARY_DIRS:INTERNAL=
@@ -1117,15 +1126,15 @@ QT5_PKG_CONFIG_STATIC_LIBS_L:INTERNAL=
 QT5_PKG_CONFIG_STATIC_LIBS_OTHER:INTERNAL=
 QT5_PKG_CONFIG_STATIC_LIBS_PATHS:INTERNAL=
 QT5_PKG_CONFIG_VERSION:INTERNAL=
-Qt5QmlModels_PKG_CONFIG_CFLAGS:INTERNAL=-DQT_QMLMODELS_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQmlModels.framework/Headers;-F/opt/homebrew/Cellar/qt@5/5.15.18/lib;-DQT_QML_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQml.framework/Headers;-DQT_NETWORK_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Headers;-DQT_CORE_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Headers
+Qt5QmlModels_PKG_CONFIG_CFLAGS:INTERNAL=-DQT_QMLMODELS_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtQmlModels.framework/Headers;-F/usr/local/Cellar/qt@5/5.15.18/lib;-DQT_QML_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtQml.framework/Headers;-DQT_NETWORK_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Headers;-DQT_CORE_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Headers
 Qt5QmlModels_PKG_CONFIG_CFLAGS_I:INTERNAL=
-Qt5QmlModels_PKG_CONFIG_CFLAGS_OTHER:INTERNAL=-DQT_QMLMODELS_LIB;-F/opt/homebrew/Cellar/qt@5/5.15.18/lib;-DQT_QML_LIB;-DQT_NETWORK_LIB;-DQT_CORE_LIB
+Qt5QmlModels_PKG_CONFIG_CFLAGS_OTHER:INTERNAL=-DQT_QMLMODELS_LIB;-F/usr/local/Cellar/qt@5/5.15.18/lib;-DQT_QML_LIB;-DQT_NETWORK_LIB;-DQT_CORE_LIB
 Qt5QmlModels_PKG_CONFIG_FOUND:INTERNAL=1
-Qt5QmlModels_PKG_CONFIG_INCLUDEDIR:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQmlModels.framework/Headers
-Qt5QmlModels_PKG_CONFIG_INCLUDE_DIRS:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQmlModels.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQml.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Headers
-Qt5QmlModels_PKG_CONFIG_LDFLAGS:INTERNAL=-F/opt/homebrew/Cellar/qt@5/5.15.18/lib;-framework;QtQmlModels;-framework;QtQml;-framework;QtNetwork;-framework;QtCore
-Qt5QmlModels_PKG_CONFIG_LDFLAGS_OTHER:INTERNAL=-F/opt/homebrew/Cellar/qt@5/5.15.18/lib
-Qt5QmlModels_PKG_CONFIG_LIBDIR:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib
+Qt5QmlModels_PKG_CONFIG_INCLUDEDIR:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib/QtQmlModels.framework/Headers
+Qt5QmlModels_PKG_CONFIG_INCLUDE_DIRS:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib/QtQmlModels.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtQml.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Headers
+Qt5QmlModels_PKG_CONFIG_LDFLAGS:INTERNAL=-F/usr/local/Cellar/qt@5/5.15.18/lib;-framework;QtQmlModels;-framework;QtQml;-framework;QtNetwork;-framework;QtCore
+Qt5QmlModels_PKG_CONFIG_LDFLAGS_OTHER:INTERNAL=-F/usr/local/Cellar/qt@5/5.15.18/lib
+Qt5QmlModels_PKG_CONFIG_LIBDIR:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib
 Qt5QmlModels_PKG_CONFIG_LIBRARIES:INTERNAL=-framework QtQmlModels;-framework QtQml;-framework QtNetwork;-framework QtCore
 Qt5QmlModels_PKG_CONFIG_LIBRARY_DIRS:INTERNAL=
 Qt5QmlModels_PKG_CONFIG_LIBS:INTERNAL=
@@ -1133,17 +1142,17 @@ Qt5QmlModels_PKG_CONFIG_LIBS_L:INTERNAL=
 Qt5QmlModels_PKG_CONFIG_LIBS_OTHER:INTERNAL=
 Qt5QmlModels_PKG_CONFIG_LIBS_PATHS:INTERNAL=
 Qt5QmlModels_PKG_CONFIG_MODULE_NAME:INTERNAL=Qt5QmlModels
-Qt5QmlModels_PKG_CONFIG_PREFIX:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18
+Qt5QmlModels_PKG_CONFIG_PREFIX:INTERNAL=/usr/local/Cellar/qt@5/5.15.18
 Qt5QmlModels_PKG_CONFIG_Qt5QmlModels_INCLUDEDIR:INTERNAL=
 Qt5QmlModels_PKG_CONFIG_Qt5QmlModels_LIBDIR:INTERNAL=
 Qt5QmlModels_PKG_CONFIG_Qt5QmlModels_PREFIX:INTERNAL=
 Qt5QmlModels_PKG_CONFIG_Qt5QmlModels_VERSION:INTERNAL=
-Qt5QmlModels_PKG_CONFIG_STATIC_CFLAGS:INTERNAL=-DQT_QMLMODELS_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQmlModels.framework/Headers;-F/opt/homebrew/Cellar/qt@5/5.15.18/lib;-DQT_QML_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQml.framework/Headers;-DQT_NETWORK_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Headers;-DQT_CORE_LIB;-I/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Headers
+Qt5QmlModels_PKG_CONFIG_STATIC_CFLAGS:INTERNAL=-DQT_QMLMODELS_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtQmlModels.framework/Headers;-F/usr/local/Cellar/qt@5/5.15.18/lib;-DQT_QML_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtQml.framework/Headers;-DQT_NETWORK_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Headers;-DQT_CORE_LIB;-I/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Headers
 Qt5QmlModels_PKG_CONFIG_STATIC_CFLAGS_I:INTERNAL=
-Qt5QmlModels_PKG_CONFIG_STATIC_CFLAGS_OTHER:INTERNAL=-DQT_QMLMODELS_LIB;-F/opt/homebrew/Cellar/qt@5/5.15.18/lib;-DQT_QML_LIB;-DQT_NETWORK_LIB;-DQT_CORE_LIB
-Qt5QmlModels_PKG_CONFIG_STATIC_INCLUDE_DIRS:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQmlModels.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQml.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Headers;/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Headers
-Qt5QmlModels_PKG_CONFIG_STATIC_LDFLAGS:INTERNAL=-F/opt/homebrew/Cellar/qt@5/5.15.18/lib;-framework;QtQmlModels;-framework;QtQml;-framework;QtNetwork;-framework;QtCore
-Qt5QmlModels_PKG_CONFIG_STATIC_LDFLAGS_OTHER:INTERNAL=-F/opt/homebrew/Cellar/qt@5/5.15.18/lib;-framework;QtQmlModels;-framework;QtQml;-framework;QtNetwork;-framework;QtCore
+Qt5QmlModels_PKG_CONFIG_STATIC_CFLAGS_OTHER:INTERNAL=-DQT_QMLMODELS_LIB;-F/usr/local/Cellar/qt@5/5.15.18/lib;-DQT_QML_LIB;-DQT_NETWORK_LIB;-DQT_CORE_LIB
+Qt5QmlModels_PKG_CONFIG_STATIC_INCLUDE_DIRS:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib/QtQmlModels.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtQml.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Headers;/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Headers
+Qt5QmlModels_PKG_CONFIG_STATIC_LDFLAGS:INTERNAL=-F/usr/local/Cellar/qt@5/5.15.18/lib;-framework;QtQmlModels;-framework;QtQml;-framework;QtNetwork;-framework;QtCore
+Qt5QmlModels_PKG_CONFIG_STATIC_LDFLAGS_OTHER:INTERNAL=-F/usr/local/Cellar/qt@5/5.15.18/lib;-framework;QtQmlModels;-framework;QtQml;-framework;QtNetwork;-framework;QtCore
 Qt5QmlModels_PKG_CONFIG_STATIC_LIBDIR:INTERNAL=
 Qt5QmlModels_PKG_CONFIG_STATIC_LIBRARIES:INTERNAL=
 Qt5QmlModels_PKG_CONFIG_STATIC_LIBRARY_DIRS:INTERNAL=
@@ -1223,5 +1232,5 @@ boost_headers_DIR-ADVANCED:INTERNAL=1
 pkgcfg_lib__OPENSSL_crypto-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: pkgcfg_lib__OPENSSL_ssl
 pkgcfg_lib__OPENSSL_ssl-ADVANCED:INTERNAL=1
-prefix_result:INTERNAL=/opt/homebrew/Cellar/qt@5/5.15.18/lib
+prefix_result:INTERNAL=/usr/local/Cellar/qt@5/5.15.18/lib
 

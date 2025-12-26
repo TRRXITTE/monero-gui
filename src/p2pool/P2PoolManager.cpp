@@ -80,7 +80,7 @@ void P2PoolManager::download() {
             emit p2poolDownloadFailure(BinaryNotAvailable);
             return;
         } else if (success && response->m_response_code == 302) {
-            epee::net_utils::http::fields_list fields = response->m_header_info.m_etc_fields;
+            epee::net_utils::http::fields_list fields(response->m_header_info.m_etc_fields.begin(), response->m_header_info.m_etc_fields.end());
             for (std::pair<std::string, std::string> i : fields) {
                 if (i.first == "Location") {
                     url = QString::fromStdString(i.second);

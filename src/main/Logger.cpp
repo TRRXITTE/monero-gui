@@ -117,7 +117,7 @@ Logger::Logger(QCoreApplication &parent, QString userDefinedLogFilePath)
     c.setGlobally(el::ConfigurationType::ToFile, "false");
     c.setGlobally(el::ConfigurationType::ToStandardOutput, "true");
     el::Loggers::setDefaultConfigurations(c, true);
-    qInstallMessageHandler(messageHandler);
+    // qInstallMessageHandler(messageHandler);  // TEMPORARILY DISABLED for debugging - allows Qt default error output
 }
 
 void Logger::resetLogFilePath(bool portable)

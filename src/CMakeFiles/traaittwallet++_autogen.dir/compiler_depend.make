@@ -649,6 +649,7 @@ src/traaittwallet++_autogen/timestamp: /Applications/Xcode.app/Contents/Develope
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/queue \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/ratio \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/set \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/sstream \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/stack \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/stddef.h \
@@ -771,6 +772,9 @@ src/traaittwallet++_autogen/timestamp: /Applications/Xcode.app/Contents/Develope
   src/TranslationManager.h \
   src/daemon/DaemonManager.cpp \
   src/daemon/DaemonManager.h \
+  src/easylogging++.h \
+  src/gcrypt.h \
+  src/gui_crypto_stubs.h \
   src/libwalletqt/AddressBook.cpp \
   src/libwalletqt/AddressBook.h \
   src/libwalletqt/PassphraseHelper.cpp \
@@ -809,6 +813,7 @@ src/traaittwallet++_autogen/timestamp: /Applications/Xcode.app/Contents/Develope
   src/main/oscursor.h \
   src/main/oshelper.cpp \
   src/main/oshelper.h \
+  src/main/version.h \
   src/model/AddressBookModel.cpp \
   src/model/AddressBookModel.h \
   src/model/SubaddressAccountModel.cpp \
@@ -819,6 +824,7 @@ src/traaittwallet++_autogen/timestamp: /Applications/Xcode.app/Contents/Develope
   src/model/TransactionHistoryModel.h \
   src/model/TransactionHistorySortFilterModel.cpp \
   src/model/TransactionHistorySortFilterModel.h \
+  src/net/http.h \
   src/p2pool/P2PoolManager.cpp \
   src/p2pool/P2PoolManager.h \
   src/qt/FutureScheduler.cpp \
@@ -831,284 +837,17 @@ src/traaittwallet++_autogen/timestamp: /Applications/Xcode.app/Contents/Develope
   src/qt/ScopeGuard.h \
   src/qt/TailsOS.cpp \
   src/qt/TailsOS.h \
-  src/qt/downloader.cpp \
-  src/qt/downloader.h \
   src/qt/ipc.cpp \
   src/qt/ipc.h \
   src/qt/macoshelper.h \
   src/qt/macoshelper.mm \
   src/qt/network.cpp \
   src/qt/network.h \
-  src/qt/updater.cpp \
-  src/qt/updater.h \
   src/qt/utils.cpp \
   src/qt/utils.h \
+  src/span.h \
   src/traaittwallet++_autogen/moc_predefs.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/QtConcurrent \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/QtConcurrentDepends \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrent_global.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentcompilertest.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentexception.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentfilter.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentfilterkernel.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentfunctionwrappers.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentiteratekernel.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentmap.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentmapkernel.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentmedian.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentreducekernel.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentrun.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentrunbase.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentstoredfunctioncall.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentthreadengine.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentversion.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QAbstractListModel \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QCoreApplication \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QDate \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QDateTime \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QDeadlineTimer \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QDebug \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QElapsedTimer \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QFuture \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QList \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QMap \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QMutex \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QMutexLocker \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QObject \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QPair \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QPoint \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QPointer \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QProcess \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QReadWriteLock \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QRegularExpression \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QSet \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QSortFilterProxyModel \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QString \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QStringList \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QUrl \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QVariant \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QVariantMap \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QWaitCondition \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QtCore \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QtCoreDepends \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QtGlobal \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstractanimation.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstracteventdispatcher.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstractitemmodel.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstractnativeeventfilter.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstractproxymodel.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstractstate.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstracttransition.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qalgorithms.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qanimationgroup.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qarraydata.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qarraydataops.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qarraydatapointer.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qatomic.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbasicatomic.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbasictimer.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbitarray.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbuffer.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbytearray.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbytearraylist.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbytearraymatcher.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcache.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcalendar.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborarray.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborcommon.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcbormap.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborstream.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborstreamreader.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborstreamwriter.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborvalue.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qchar.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcollator.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcommandlineoption.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcommandlineparser.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcompilerdetection.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qconcatenatetablesproxymodel.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qconfig.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcontainerfwd.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcontainertools_impl.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcontiguouscache.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcoreapplication.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcoreevent.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcryptographichash.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdatastream.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdatetime.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdeadlinetimer.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdebug.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdir.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdiriterator.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qeasingcurve.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qelapsedtimer.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qendian.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qeventloop.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qeventtransition.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qexception.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfactoryinterface.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfile.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfiledevice.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfileinfo.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfileselector.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfilesystemwatcher.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfinalstate.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qflags.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfloat16.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfuture.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfutureinterface.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfuturesynchronizer.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfuturewatcher.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qgenericatomic.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qglobal.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qglobalstatic.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qhash.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qhashfunctions.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qhistorystate.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qidentityproxymodel.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qiodevice.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qisenum.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qitemselectionmodel.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qiterator.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qjsonarray.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qjsondocument.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qjsonobject.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qjsonvalue.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlibrary.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlibraryinfo.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qline.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlinkedlist.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlist.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlocale.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlockfile.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlogging.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qloggingcategory.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmap.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmargins.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmath.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmessageauthenticationcode.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmetaobject.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmetatype.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmimedata.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmimedatabase.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmimetype.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmutex.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qnamespace.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qnumeric.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qobject.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qobject_impl.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qobjectcleanuphandler.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qobjectdefs.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qobjectdefs_impl.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qoperatingsystemversion.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpair.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qparallelanimationgroup.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpauseanimation.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qplugin.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpluginloader.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpoint.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpointer.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qprocess.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qprocessordetection.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpropertyanimation.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qqueue.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qrandom.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qreadwritelock.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qrect.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qrefcount.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qregexp.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qregularexpression.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qresource.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qresultstore.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qrunnable.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsavefile.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qscopedpointer.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qscopedvaluerollback.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qscopeguard.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsemaphore.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsequentialanimationgroup.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qset.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsettings.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qshareddata.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsharedmemory.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsharedpointer.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsharedpointer_impl.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsignalmapper.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsignaltransition.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsize.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsocketnotifier.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsortfilterproxymodel.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstack.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstandardpaths.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstate.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstatemachine.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstorageinfo.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstring.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringalgorithms.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringbuilder.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringlist.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringlistmodel.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringliteral.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringmatcher.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringview.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsysinfo.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsystemdetection.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsystemsemaphore.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtcore-config.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtcoreversion.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtemporarydir.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtemporaryfile.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtextboundaryfinder.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtextcodec.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtextstream.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qthread.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qthreadpool.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qthreadstorage.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtimeline.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtimer.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtimezone.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtranslator.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtransposeproxymodel.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtypeinfo.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtypetraits.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qurl.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qurlquery.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/quuid.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qvariant.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qvariantanimation.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qvarlengtharray.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qvector.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qversionnumber.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qversiontagging.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qwaitcondition.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qwineventnotifier.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qxmlstream.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/QtCore \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/QClipboard \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/QGuiApplication \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qclipboard.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qcursor.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qguiapplication.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qinputmethod.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qtgui-config.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qtguiglobal.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qwindowdefs.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/Headers/QLocalServer \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/Headers/qabstractsocket.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/Headers/qlocalserver.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/Headers/qtnetwork-config.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/Headers/qtnetworkglobal.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/QtNetwork \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/QJSValue \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/qjsvalue.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/qqmlcontext.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/qqmlparserstatus.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/qtqml-config.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/qtqmlglobal.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Versions/5/Headers/QApplication \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Versions/5/Headers/qapplication.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Versions/5/Headers/qtwidgets-config.h \
-  /opt/homebrew/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Versions/5/Headers/qtwidgetsglobal.h \
+  wallet/api/wallet2_api.h \
   /opt/homebrew/bin/cmake \
   /opt/homebrew/lib/cmake/Boost-1.90.0/BoostConfig.cmake \
   /opt/homebrew/lib/cmake/Boost-1.90.0/BoostConfigVersion.cmake \
@@ -1131,14 +870,612 @@ src/traaittwallet++_autogen/timestamp: /Applications/Xcode.app/Contents/Develope
   /opt/homebrew/share/cmake/Modules/FindICU.cmake \
   /opt/homebrew/share/cmake/Modules/FindPackageHandleStandardArgs.cmake \
   /opt/homebrew/share/cmake/Modules/FindPackageMessage.cmake \
-  /opt/homebrew/share/cmake/Modules/SelectLibraryConfigurations.cmake
+  /opt/homebrew/share/cmake/Modules/SelectLibraryConfigurations.cmake \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/QtConcurrent \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/QtConcurrentDepends \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrent_global.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentcompilertest.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentexception.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentfilter.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentfilterkernel.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentfunctionwrappers.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentiteratekernel.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentmap.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentmapkernel.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentmedian.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentreducekernel.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentrun.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentrunbase.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentstoredfunctioncall.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentthreadengine.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentversion.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QAbstractListModel \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QCoreApplication \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QDate \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QDateTime \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QDeadlineTimer \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QDebug \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QElapsedTimer \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QFuture \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QList \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QMap \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QMutex \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QMutexLocker \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QObject \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QPair \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QPoint \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QPointer \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QProcess \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QReadWriteLock \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QRegularExpression \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QSet \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QSortFilterProxyModel \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QString \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QStringList \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QUrl \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QVariant \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QVariantMap \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QWaitCondition \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QtCore \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QtCoreDepends \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QtGlobal \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstractanimation.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstracteventdispatcher.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstractitemmodel.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstractnativeeventfilter.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstractproxymodel.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstractstate.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstracttransition.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qalgorithms.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qanimationgroup.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qarraydata.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qarraydataops.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qarraydatapointer.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qatomic.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbasicatomic.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbasictimer.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbitarray.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbuffer.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbytearray.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbytearraylist.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbytearraymatcher.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcache.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcalendar.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborarray.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborcommon.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcbormap.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborstream.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborstreamreader.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborstreamwriter.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborvalue.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qchar.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcollator.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcommandlineoption.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcommandlineparser.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcompilerdetection.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qconcatenatetablesproxymodel.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qconfig.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcontainerfwd.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcontainertools_impl.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcontiguouscache.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcoreapplication.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcoreevent.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcryptographichash.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdatastream.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdatetime.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdeadlinetimer.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdebug.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdir.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdiriterator.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qeasingcurve.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qelapsedtimer.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qendian.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qeventloop.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qeventtransition.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qexception.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfactoryinterface.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfile.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfiledevice.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfileinfo.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfileselector.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfilesystemwatcher.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfinalstate.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qflags.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfloat16.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfuture.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfutureinterface.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfuturesynchronizer.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfuturewatcher.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qgenericatomic.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qglobal.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qglobalstatic.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qhash.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qhashfunctions.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qhistorystate.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qidentityproxymodel.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qiodevice.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qisenum.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qitemselectionmodel.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qiterator.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qjsonarray.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qjsondocument.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qjsonobject.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qjsonvalue.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlibrary.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlibraryinfo.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qline.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlinkedlist.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlist.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlocale.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlockfile.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlogging.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qloggingcategory.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmap.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmargins.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmath.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmessageauthenticationcode.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmetaobject.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmetatype.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmimedata.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmimedatabase.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmimetype.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmutex.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qnamespace.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qnumeric.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qobject.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qobject_impl.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qobjectcleanuphandler.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qobjectdefs.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qobjectdefs_impl.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qoperatingsystemversion.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpair.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qparallelanimationgroup.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpauseanimation.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qplugin.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpluginloader.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpoint.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpointer.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qprocess.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qprocessordetection.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpropertyanimation.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qqueue.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qrandom.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qreadwritelock.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qrect.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qrefcount.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qregexp.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qregularexpression.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qresource.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qresultstore.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qrunnable.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsavefile.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qscopedpointer.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qscopedvaluerollback.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qscopeguard.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsemaphore.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsequentialanimationgroup.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qset.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsettings.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qshareddata.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsharedmemory.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsharedpointer.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsharedpointer_impl.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsignalmapper.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsignaltransition.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsize.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsocketnotifier.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsortfilterproxymodel.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstack.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstandardpaths.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstate.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstatemachine.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstorageinfo.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstring.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringalgorithms.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringbuilder.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringlist.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringlistmodel.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringliteral.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringmatcher.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringview.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsysinfo.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsystemdetection.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsystemsemaphore.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtcore-config.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtcoreversion.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtemporarydir.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtemporaryfile.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtextboundaryfinder.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtextcodec.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtextstream.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qthread.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qthreadpool.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qthreadstorage.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtimeline.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtimer.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtimezone.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtranslator.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtransposeproxymodel.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtypeinfo.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtypetraits.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qurl.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qurlquery.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/quuid.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qvariant.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qvariantanimation.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qvarlengtharray.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qvector.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qversionnumber.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qversiontagging.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qwaitcondition.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qwineventnotifier.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qxmlstream.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/QtCore \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/QClipboard \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/QGuiApplication \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qclipboard.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qcursor.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qguiapplication.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qinputmethod.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qtgui-config.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qtguiglobal.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qwindowdefs.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/Headers/QLocalServer \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/Headers/qabstractsocket.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/Headers/qlocalserver.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/Headers/qtnetwork-config.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/Headers/qtnetworkglobal.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/QtNetwork \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/QJSValue \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/qjsvalue.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/qqmlcontext.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/qqmlparserstatus.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/qtqml-config.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/qtqmlglobal.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Versions/5/Headers/QApplication \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Versions/5/Headers/qapplication.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Versions/5/Headers/qtwidgets-config.h \
+  /usr/local/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Versions/5/Headers/qtwidgetsglobal.h \
+  /usr/local/opt/qt@5/lib/cmake/Qt5/Qt5Config.cmake \
+  /usr/local/opt/qt@5/lib/cmake/Qt5/Qt5ConfigVersion.cmake \
+  /usr/local/opt/qt@5/lib/cmake/Qt5/Qt5ModuleLocation.cmake \
+  /usr/local/opt/qt@5/lib/cmake/Qt5Concurrent/Qt5ConcurrentConfig.cmake \
+  /usr/local/opt/qt@5/lib/cmake/Qt5Concurrent/Qt5ConcurrentConfigVersion.cmake \
+  /usr/local/opt/qt@5/lib/cmake/Qt5Core/Qt5CoreConfig.cmake \
+  /usr/local/opt/qt@5/lib/cmake/Qt5Core/Qt5CoreConfigVersion.cmake \
+  /usr/local/opt/qt@5/lib/cmake/Qt5Network/Qt5NetworkConfig.cmake \
+  /usr/local/opt/qt@5/lib/cmake/Qt5Network/Qt5NetworkConfigVersion.cmake \
+  /usr/local/opt/qt@5/lib/cmake/Qt5Widgets/Qt5WidgetsConfig.cmake \
+  /usr/local/opt/qt@5/lib/cmake/Qt5Widgets/Qt5WidgetsConfigVersion.cmake
 
+
+/usr/local/opt/qt@5/lib/cmake/Qt5Widgets/Qt5WidgetsConfig.cmake:
+
+/usr/local/opt/qt@5/lib/cmake/Qt5Concurrent/Qt5ConcurrentConfig.cmake:
+
+/usr/local/opt/qt@5/lib/cmake/Qt5/Qt5ConfigVersion.cmake:
+
+/usr/local/opt/qt@5/lib/cmake/Qt5/Qt5Config.cmake:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Versions/5/Headers/qtwidgetsglobal.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Versions/5/Headers/qtwidgets-config.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Versions/5/Headers/qapplication.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Versions/5/Headers/QApplication:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/qtqmlglobal.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/qtqml-config.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/qqmlparserstatus.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/qqmlcontext.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/Headers/qtnetworkglobal.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/Headers/qtnetwork-config.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/Headers/qlocalserver.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/Headers/qabstractsocket.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/Headers/QLocalServer:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qinputmethod.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/QGuiApplication:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/QtCore:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qwineventnotifier.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qwaitcondition.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qversionnumber.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qvector.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/quuid.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qurl.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtypetraits.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtypeinfo.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtimer.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qthreadpool.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qthread.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtextcodec.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtextboundaryfinder.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtemporaryfile.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtcoreversion.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtcore-config.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsystemdetection.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringliteral.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringlist.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringbuilder.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringalgorithms.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstring.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstatemachine.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstate.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstandardpaths.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstack.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsortfilterproxymodel.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsize.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsignalmapper.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsharedpointer.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qset.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsequentialanimationgroup.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qscopedvaluerollback.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qrefcount.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qrandom.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qqueue.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpropertyanimation.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qprocess.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpointer.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpoint.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/QClipboard:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpluginloader.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qplugin.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qparallelanimationgroup.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpair.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qoperatingsystemversion.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qobjectcleanuphandler.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qobject.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpauseanimation.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qnumeric.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qnamespace.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmutex.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/qjsvalue.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmimetype.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmimedatabase.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmath.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qloggingcategory.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlocale.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qline.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlibraryinfo.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qjsonobject.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qjsondocument.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qjsonarray.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qiodevice.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qhistorystate.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qglobalstatic.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qglobal.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfuturewatcher.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfuturesynchronizer.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsemaphore.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfileinfo.h:
+
+/usr/local/opt/qt@5/lib/cmake/Qt5Widgets/Qt5WidgetsConfigVersion.cmake:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfile.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qthreadstorage.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfactoryinterface.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qexception.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qendian.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qclipboard.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdatetime.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcryptographichash.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcoreapplication.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcontainertools_impl.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcontainerfwd.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qconfig.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qconcatenatetablesproxymodel.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcompilerdetection.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcommandlineparser.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qscopedpointer.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcommandlineoption.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qchar.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborvalue.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfileselector.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborstream.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborarray.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcalendar.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcache.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbytearraymatcher.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbytearraylist.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbuffer.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qatomic.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qarraydataops.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qarraydata.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstracttransition.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcbormap.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstractnativeeventfilter.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstractitemmodel.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstracteventdispatcher.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qjsonvalue.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstractanimation.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QtGlobal:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QtCore:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QWaitCondition:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QVariantMap:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QStringList:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QString:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QSet:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QRegularExpression:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qitemselectionmodel.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QReadWriteLock:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QProcess:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QPointer:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QObject:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QList:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qurlquery.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QElapsedTimer:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QDate:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QCoreApplication:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentversion.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentthreadengine.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qreadwritelock.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentstoredfunctioncall.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentrunbase.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentmedian.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentmapkernel.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentmap.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentiteratekernel.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentfunctionwrappers.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentfilter.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentcompilertest.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrent_global.h:
 
 /opt/homebrew/share/cmake/Modules/SelectLibraryConfigurations.cmake:
 
 /opt/homebrew/share/cmake/Modules/FindPackageMessage.cmake:
 
 /opt/homebrew/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qresultstore.h:
 
 /opt/homebrew/lib/cmake/boost_headers-1.90.0/boost_headers-config-version.cmake:
 
@@ -1158,325 +1495,11 @@ src/traaittwallet++_autogen/timestamp: /Applications/Xcode.app/Contents/Develope
 
 /opt/homebrew/lib/cmake/BoostDetectToolset-1.90.0.cmake:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Versions/5/Headers/qapplication.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/qtqmlglobal.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/qtqml-config.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/qqmlcontext.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/qjsvalue.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/Headers/qlocalserver.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qwindowdefs.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/QGuiApplication:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/QClipboard:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/QtCore:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qwineventnotifier.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qwaitcondition.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qversiontagging.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qvector.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qvarlengtharray.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qvariantanimation.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qurlquery.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qurl.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtypeinfo.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtransposeproxymodel.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtranslator.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qthreadstorage.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qthread.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtextcodec.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtemporarydir.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtcoreversion.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsystemsemaphore.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsysinfo.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringlistmodel.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstorageinfo.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstate.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstandardpaths.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstack.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsortfilterproxymodel.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qtguiglobal.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsocketnotifier.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsignalmapper.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsharedmemory.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsequentialanimationgroup.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qscopeguard.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qscopedvaluerollback.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qscopedpointer.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qresource.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qregexp.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qrandom.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qqueue.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpropertyanimation.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qprocess.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtcore-config.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpointer.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpoint.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpauseanimation.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qparallelanimationgroup.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qoperatingsystemversion.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qobjectdefs_impl.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qobjectdefs.h:
-
 /opt/homebrew/bin/cmake:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qobject.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qnumeric.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qnamespace.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmessageauthenticationcode.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmath.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlogging.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlockfile.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlocale.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlist.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qjsonvalue.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qvariant.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qjsonobject.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/qqmlparserstatus.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qiterator.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qitemselectionmodel.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qiodevice.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qrefcount.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qhistorystate.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qgenericatomic.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfuturewatcher.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfuturesynchronizer.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfutureinterface.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfuture.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfloat16.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfinalstate.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfileselector.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfiledevice.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfile.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfactoryinterface.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qexception.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qendian.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qeasingcurve.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdiriterator.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdebug.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdeadlinetimer.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdatetime.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdatastream.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcryptographichash.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcoreapplication.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Versions/5/Headers/QApplication:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcontiguouscache.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcontainertools_impl.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcontainerfwd.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qconfig.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qconcatenatetablesproxymodel.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Versions/5/Headers/qtwidgets-config.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcommandlineoption.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborvalue.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborstreamwriter.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborcommon.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcalendar.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcache.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbytearraymatcher.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbytearray.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbasictimer.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qarraydatapointer.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qarraydata.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qanimationgroup.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/Headers/qtnetworkglobal.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstracttransition.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstatemachine.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstractproxymodel.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstractanimation.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QtCoreDepends:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QtCore:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QVariant:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QStringList:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qthreadpool.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QString:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QSortFilterProxyModel:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QSet:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QRegularExpression:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QProcess:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QPointer:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QObject:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QMutexLocker:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QMutex:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QMap:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QElapsedTimer:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QDebug:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QDateTime:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QDate:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QCoreApplication:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QAbstractListModel:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentversion.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentstoredfunctioncall.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentrunbase.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentrun.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentreducekernel.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentmapkernel.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentmap.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtextstream.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentiteratekernel.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentfunctionwrappers.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentfilterkernel.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentfilter.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentexception.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentcompilertest.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/QtConcurrent:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstractstate.h:
+src/span.h:
 
 src/qt/utils.cpp:
-
-src/qt/updater.cpp:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringview.h:
 
 src/qt/network.h:
 
@@ -1484,9 +1507,7 @@ src/qt/macoshelper.h:
 
 src/qt/ipc.h:
 
-src/qt/downloader.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qobjectcleanuphandler.h:
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfinalstate.h:
 
 src/qt/ScopeGuard.h:
 
@@ -1496,23 +1517,25 @@ src/qt/KeysFiles.h:
 
 src/qt/KeysFiles.cpp:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmap.h:
-
 src/qt/FutureScheduler.cpp:
 
 src/p2pool/P2PoolManager.cpp:
 
 src/model/TransactionHistorySortFilterModel.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcoreevent.h:
+
 src/model/TransactionHistorySortFilterModel.cpp:
 
 src/model/TransactionHistoryModel.cpp:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborstream.h:
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstractstate.h:
 
 src/model/SubaddressModel.cpp:
 
 src/model/AddressBookModel.h:
+
+src/main/version.h:
 
 src/main/oshelper.h:
 
@@ -1524,7 +1547,13 @@ src/main/filter.cpp:
 
 src/main/clipboardAdapter.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsystemsemaphore.h:
+
 src/main/MainApp.h:
+
+src/main/Logger.h:
+
+src/libwalletqt/WalletManager.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_pthread/_pthread_types.h:
 
@@ -1537,6 +1566,8 @@ src/libwalletqt/Wallet.h:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__utility/exchange.h:
 
 src/libwalletqt/Wallet.cpp:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/QJSValue:
 
 src/libwalletqt/UnsignedTransaction.h:
 
@@ -1552,11 +1583,11 @@ src/libwalletqt/Transfer.h:
 
 src/libwalletqt/TransactionInfo.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsavefile.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_clock_t.h:
 
 src/libwalletqt/TransactionHistory.cpp:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtextboundaryfinder.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/default_random_engine.h:
 
@@ -1565,6 +1596,10 @@ src/libwalletqt/SubaddressAccount.h:
 src/libwalletqt/SubaddressAccount.cpp:
 
 src/libwalletqt/Subaddress.h:
+
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/upper_bound.h:
+
+src/easylogging++.h:
 
 src/main/Logger.cpp:
 
@@ -1602,9 +1637,15 @@ src/CMakeLists.txt:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/time.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qvariantanimation.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/types.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_u_short.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmimedata.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlockfile.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_u_int8_t.h:
 
@@ -1612,17 +1653,15 @@ src/CMakeLists.txt:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_u_int64_t.h:
 
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/set:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_u_int16_t.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_u_int.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_u_char.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtimer.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_size_t.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qisenum.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_sigset_t.h:
 
@@ -1634,11 +1673,7 @@ src/CMakeLists.txt:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_pid_t.h:
 
-src/main/Logger.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_off_t.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qclipboard.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/thread:
 
@@ -1651,8 +1686,6 @@ src/main/Logger.h:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__mutex/lock_guard.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_int16_t.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QWaitCondition:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_in_port_t.h:
 
@@ -1686,8 +1719,6 @@ src/main/Logger.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_pthread/_pthread_once_t.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsize.h:
-
 src/main/oscursor.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__tuple/sfinae_helpers.h:
@@ -1696,7 +1727,7 @@ src/main/oscursor.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_pthread/_pthread_mutexattr_t.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstractitemmodel.h:
+src/gcrypt.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_pthread/_pthread_condattr_t.h:
 
@@ -1713,6 +1744,8 @@ src/main/oscursor.h:
 src/libwalletqt/WalletListenerImpl.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/nl_types.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtimeline.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/machine/types.h:
 
@@ -1734,17 +1767,19 @@ src/libwalletqt/PendingTransaction.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/string.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtemporarydir.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/cwctype:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_fd_copy.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qline.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/stdlib.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__ranges/from_range.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/stdio.h:
+
+wallet/api/wallet2_api.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/stack:
 
@@ -1760,6 +1795,10 @@ src/libwalletqt/PendingTransaction.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/map:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qscopeguard.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qhashfunctions.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/noexcept_move_assign_container.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/locale:
@@ -1767,6 +1806,8 @@ src/libwalletqt/PendingTransaction.h:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/three_way_comp_ref_type.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/istream:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringview.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/future:
 
@@ -1784,8 +1825,6 @@ src/libwalletqt/PendingTransaction.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/errno.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsystemdetection.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/cstdlib:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/identity.h:
@@ -1802,6 +1841,8 @@ src/libwalletqt/PendingTransaction.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/cstdarg:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstractproxymodel.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/clocale:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/bitset:
@@ -1814,9 +1855,9 @@ src/libwalletqt/PendingTransaction.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/bit:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtimeline.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/streambuf:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qarraydatapointer.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/atomic:
 
@@ -1844,6 +1885,8 @@ src/daemon/DaemonManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__utility/move.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qobjectdefs_impl.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__utility/is_valid_range.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__utility/integer_sequence.h:
@@ -1862,17 +1905,25 @@ src/daemon/DaemonManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/memory:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfuture.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__utility/declval.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__utility/swap.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsharedmemory.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__utility/convert_to_integral.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QAbstractListModel:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/remove_pointer.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/ctime:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__utility/empty.h:
+
+/usr/local/opt/qt@5/lib/cmake/Qt5Network/Qt5NetworkConfig.cmake:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/ranges_iterator_concept.h:
 
@@ -1883,8 +1934,6 @@ src/daemon/DaemonManager.h:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/utility:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/type_list.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/QtConcurrentDepends:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/vector.h:
 
@@ -1898,11 +1947,11 @@ src/daemon/DaemonManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_u_int32_t.h:
 
+/usr/local/opt/qt@5/lib/cmake/Qt5Network/Qt5NetworkConfigVersion.cmake:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/result_of.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/remove_cvref.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlibrary.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__tuple/ignore.h:
 
@@ -1914,11 +1963,7 @@ src/daemon/DaemonManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/make_signed.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmargins.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbytearraylist.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QReadWriteLock:
+/usr/local/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/QtNetwork:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_pointer.h:
 
@@ -1930,13 +1975,9 @@ src/daemon/DaemonManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/lazy.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringmatcher.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/uniform_random_bit_generator.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_volatile.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmimetype.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/deque:
 
@@ -1945,8 +1986,6 @@ src/daemon/DaemonManager.h:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_constant_evaluated.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_union.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtimezone.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/sstream:
 
@@ -1960,13 +1999,9 @@ src/daemon/DaemonManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_trivial.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qprocessordetection.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__string/char_traits.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_swappable.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcollator.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_int8_t.h:
 
@@ -1975,8 +2010,6 @@ src/daemon/DaemonManager.h:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_standard_layout.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_mach_port_t.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qinputmethod.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_signed_integer.h:
 
@@ -1991,6 +2024,8 @@ src/daemon/DaemonManager.h:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/extreme_value_distribution.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_reference_wrapper.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringlistmodel.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_reference.h:
 
@@ -2034,11 +2069,11 @@ src/model/TransactionHistoryModel.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_empty.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/QtNetwork:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_convertible.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_gid_t.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QUrl:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_compound.h:
 
@@ -2058,11 +2093,15 @@ src/model/TransactionHistoryModel.h:
 
 src/libwalletqt/PassphraseHelper.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qwindowdefs.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/variant:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_arithmetic.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_always_bitcastable.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qiterator.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_abstract.h:
 
@@ -2098,10 +2137,6 @@ src/qt/ipc.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/add_rvalue_reference.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbuffer.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentmedian.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/add_lvalue_reference.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/iterator_operations.h:
@@ -2136,13 +2171,13 @@ src/libwalletqt/TransactionInfo.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__tuple/find_index.h:
 
+src/net/http.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__thread/thread.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__thread/this_thread.h:
 
 /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_arg.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfileinfo.h:
 
 src/model/SubaddressAccountModel.cpp:
 
@@ -2156,13 +2191,13 @@ src/model/SubaddressAccountModel.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__thread/id.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringmatcher.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_void.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__condition_variable/condition_variable.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__thread/formatter.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qidentityproxymodel.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/compare:
 
@@ -2172,11 +2207,11 @@ src/model/AddressBookModel.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/execution:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborstreamreader.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__system_error/error_category.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/remove_const.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qelapsedtimer.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__format/unicode.h:
 
@@ -2198,8 +2233,6 @@ src/model/AddressBookModel.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__split_buffer:
 
-src/qt/updater.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/remove_volatile.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/memory_resource.h:
@@ -2220,13 +2253,13 @@ src/main/clipboardAdapter.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__ranges/enable_borrowed_range.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QMap:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__ranges/empty.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__ranges/data.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/aligned_union.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsharedpointer.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/concepts:
 
@@ -2234,17 +2267,13 @@ src/main/clipboardAdapter.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__ranges/container_compatible_range.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtemporaryfile.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__ranges/concepts.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbitarray.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_timespec.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/remove_const_ref.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qobject_impl.h:
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qversiontagging.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_locale.h:
 
@@ -2254,11 +2283,13 @@ src/main/clipboardAdapter.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/seed_seq.h:
 
+/usr/local/opt/qt@5/lib/cmake/Qt5/Qt5ModuleLocation.cmake:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/ranlux.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_uid_t.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtypetraits.h:
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlibrary.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/random_device.h:
 
@@ -2269,8 +2300,6 @@ src/main/clipboardAdapter.cpp:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_equality_comparable.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/log2.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QUrl:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/swap_allocator.h:
 
@@ -2302,13 +2331,19 @@ src/main/clipboardAdapter.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/rank.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtimezone.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/fisher_f_distribution.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/independent_bits_engine.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlogging.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/bernoulli_distribution.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/inner_product.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlist.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__debug_utils/strict_weak_ordering_check.h:
 
@@ -2317,6 +2352,8 @@ src/main/clipboardAdapter.cpp:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__concepts/swappable.h:
 
 src/libwalletqt/TransactionHistory.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qeventtransition.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/istream.h:
 
@@ -2328,7 +2365,9 @@ src/qt/network.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/stack.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstring.h:
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qrect.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmap.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__verbose_abort:
 
@@ -2356,15 +2395,11 @@ src/qt/TailsOS.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/decay.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmetatype.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcommandlineparser.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/back_insert_iterator.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__concepts/different_from.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qeventloop.h:
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsharedpointer_impl.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_posix_availability.h:
 
@@ -2384,13 +2419,13 @@ src/qt/TailsOS.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/inverse_trigonometric_functions.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qhashfunctions.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__locale_dir/locale_base_api.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/hyperbolic_functions.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_rsize_t.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmetatype.h:
 
 src/qt/macoshelper.mm:
 
@@ -2400,19 +2435,21 @@ src/model/SubaddressAccountModel.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/exponential_functions.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QFuture:
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdir.h:
 
 src/libwalletqt/AddressBook.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qjsonarray.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__format/format_string.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__node_handle:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QDebug:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/copysign.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_intptr_t.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/QtConcurrent:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_object.h:
 
@@ -2424,23 +2461,19 @@ src/libwalletqt/AddressBook.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_time.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsavefile.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__concepts/copyable.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcontiguouscache.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/reverse_access.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__debug_utils/sanitizers.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcbormap.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discard_block_engine.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__assert:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/readable_traits.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QtGlobal:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__thread/support/pthread.h:
 
@@ -2449,6 +2482,8 @@ src/libwalletqt/AddressBook.h:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/projected.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/rounding_functions.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmetaobject.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/max_element.h:
 
@@ -2462,13 +2497,15 @@ src/libwalletqt/QRCodeImageProvider.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/next.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qglobal.h:
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtranslator.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/cstring:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__cstddef/nullptr_t.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/piecewise_constant_distribution.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QMutex:
 
 src/main/filter.h:
 
@@ -2479,6 +2516,8 @@ src/main/filter.h:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_ssize_t.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/iter_move.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qalgorithms.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/uniform_int_distribution.h:
 
@@ -2500,6 +2539,8 @@ src/main/filter.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_char_like_type.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qtguiglobal.h:
+
 src/qt/NetworkAccessBlockingFactory.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/incrementable_traits.h:
@@ -2512,13 +2553,11 @@ src/qt/MoneroSettings.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/erase_if_container.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qtgui-config.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/quuid.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/in_in_out_result.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/distance.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qvariant.h:
 
 /opt/homebrew/lib/cmake/boost_atomic-1.90.0/libboost_atomic-variant-static.cmake:
 
@@ -2532,29 +2571,23 @@ src/libwalletqt/QRCodeImageProvider.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/advance.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborcommon.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/access.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/piecewise_linear_distribution.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/machine/_endian.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringbuilder.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlinkedlist.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/typeinfo:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpair.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qloggingcategory.h:
-
-src/qt/downloader.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__hash_table:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__undef_macros:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/adjacent_difference.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qanimationgroup.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/string.h:
 
@@ -2594,7 +2627,11 @@ src/qt/downloader.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/libkern/arm/_OSByteOrder.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qxmlstream.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_destructible.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbasictimer.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/queue.h:
 
@@ -2602,9 +2639,9 @@ src/qt/downloader.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/shared_ptr.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qset.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/disjunction.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qrunnable.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/unique_ptr.h:
 
@@ -2612,13 +2649,15 @@ src/qt/downloader.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/ios.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsocketnotifier.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_fd_set.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/algorithm:
 
-/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_unsigned.h:
+/usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/QtConcurrentDepends:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstractnativeeventfilter.h:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_unsigned.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/TargetConditionals.h:
 
@@ -2634,7 +2673,7 @@ src/qt/downloader.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/weak_result_type.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QPair:
+/usr/local/opt/qt@5/lib/cmake/Qt5Core/Qt5CoreConfigVersion.cmake:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/unary_negate.h:
 
@@ -2648,15 +2687,15 @@ src/libwalletqt/PendingTransaction.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/is_transparent.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfilesystemwatcher.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__config_site:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/invoke.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/desugars_to.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qversionnumber.h:
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qisenum.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qhash.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/find_first_of.h:
 
@@ -2672,6 +2711,8 @@ src/libwalletqt/PendingTransaction.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_class.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qguiapplication.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/sort.h:
 
 /opt/homebrew/lib/cmake/boost_container-1.90.0/libboost_container-variant-shared.cmake:
@@ -2679,6 +2720,8 @@ src/libwalletqt/PendingTransaction.cpp:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__format/parser_std_format_spec.h:
 
 src/libwalletqt/UnsignedTransaction.cpp:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QFuture:
 
 qml.qrc:
 
@@ -2688,8 +2731,6 @@ qml.qrc:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_unbounded_array.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qelapsedtimer.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/is_partitioned.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/is_sorted.h:
@@ -2698,17 +2739,21 @@ qml.qrc:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/partial_sum.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlinkedlist.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/set_intersection.h:
 
 src/libwalletqt/PassphraseHelper.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__format/extended_grapheme_cluster_table.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qshareddata.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_int64_t.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qobject_impl.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/cctype:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbasicatomic.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__stop_token/stop_token.h:
 
@@ -2717,8 +2762,6 @@ src/libwalletqt/PassphraseHelper.cpp:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/iterator:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__format/concepts.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsettings.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/remainder.h:
 
@@ -2736,6 +2779,8 @@ src/libwalletqt/PassphraseHelper.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_nothrow_constructible.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborstreamwriter.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__atomic/contention_t.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__debug_utils/randomize_range.h:
@@ -2744,19 +2789,19 @@ src/libwalletqt/PassphraseHelper.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/fma.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qidentityproxymodel.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/stddef.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__cstddef/size_t.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qcursor.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/segmented_iterator.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmessageauthenticationcode.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__cstddef/ptrdiff_t.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__cstddef/max_align_t.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qjsondocument.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__configuration/language.h:
 
@@ -2772,15 +2817,21 @@ src/main/main.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/comp_ref_type.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QMutexLocker:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__assertion_handler:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qregularexpression.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__concepts/regular.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsignaltransition.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/copy_if.h:
 
-/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/reference_wrapper.h:
+/usr/local/opt/qt@5/lib/cmake/Qt5Core/Qt5CoreConfig.cmake:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdir.h:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/reference_wrapper.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__mutex/tag_types.h:
 
@@ -2794,13 +2845,9 @@ src/qt/utils.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/bit_reference.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qregularexpression.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__bit/popcount.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__string/extern_template_lists.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qlibraryinfo.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/machine/_types.h:
 
@@ -2818,8 +2865,6 @@ src/qt/utils.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/ostream.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/Headers/qabstractsocket.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__chrono/system_clock.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/partition_copy.h:
@@ -2830,7 +2875,7 @@ src/qt/utils.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__system_error/errc.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbasicatomic.h:
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdeadlinetimer.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__configuration/availability.h:
 
@@ -2852,8 +2897,6 @@ src/p2pool/P2PoolManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_base_of.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsharedpointer_impl.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__concepts/assignable.h:
 
 /opt/homebrew/lib/cmake/Boost-1.90.0/BoostConfig.cmake:
@@ -2870,11 +2913,11 @@ src/p2pool/P2PoolManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__chrono/steady_clock.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentfilterkernel.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/ranges_upper_bound.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__chrono/high_resolution_clock.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QPoint:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/tuple.h:
 
@@ -2886,9 +2929,11 @@ src/p2pool/P2PoolManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/math.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbytearray.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__exception/exception.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qguiapplication.h:
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfloat16.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/lexicographical_compare.h:
 
@@ -2900,9 +2945,9 @@ src/p2pool/P2PoolManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__bit/rotate.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qabstracteventdispatcher.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_uintptr_t.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QtCoreDepends:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__atomic/atomic_init.h:
 
@@ -2914,9 +2959,13 @@ src/p2pool/P2PoolManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__bit/countr.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QPoint:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__tuple/tuple_types.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/unwrap_ref.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcollator.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__concepts/invocable.h:
 
@@ -2924,17 +2973,13 @@ src/p2pool/P2PoolManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__atomic/to_gcc_order.h:
 
-/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/equal.h:
-
-src/libwalletqt/WalletManager.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__concepts/common_reference_with.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__format/format_arg.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qpluginloader.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__atomic/kill_dependency.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdatastream.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__configuration/compiler.h:
 
@@ -2942,19 +2987,17 @@ src/libwalletqt/WalletManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/inplace_merge.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringalgorithms.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/push_heap.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__concepts/semiregular.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qchar.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/ranges_operations.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__atomic/check_memory_order.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/locale.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qvarlengtharray.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h:
 
@@ -2964,11 +3007,11 @@ src/libwalletqt/WalletManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__utility/forward.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qflags.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/for_each_segment.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/functional.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qeventloop.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/accumulate.h:
 
@@ -2980,8 +3023,6 @@ src/libwalletqt/WalletManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__mutex/mutex.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcoreevent.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_ino_t.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/list:
@@ -2992,8 +3033,6 @@ src/libwalletqt/WalletManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/pointer_to_unary_function.h:
 
-/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/upper_bound.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/size.h:
 
 /opt/homebrew/share/cmake/Modules/FindICU.cmake:
@@ -3002,9 +3041,13 @@ src/libwalletqt/WalletManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__concepts/movable.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qresultstore.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__bit/bit_cast.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmargins.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qeasingcurve.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qbitarray.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/unique.h:
 
@@ -3012,13 +3055,15 @@ src/libwalletqt/WalletManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/transform.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qshareddata.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/assert.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/cerrno:
 
-/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__format/buffer.h:
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdebug.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QList:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__format/buffer.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/simd_utils.h:
 
@@ -3026,9 +3071,9 @@ src/libwalletqt/WalletManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/optional:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcompilerdetection.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/shuffle.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtransposeproxymodel.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/adjacent_find.h:
 
@@ -3042,17 +3087,15 @@ src/libwalletqt/WalletManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/search_n.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qplugin.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory_resource/memory_resource.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__locale:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__tuple/tuple_element.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsignaltransition.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__exception/operations.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qtgui-config.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/remove.h:
 
@@ -3062,21 +3105,21 @@ src/libwalletqt/WalletManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__configuration/abi.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qrunnable.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_trivially_copyable.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__atomic/atomic_base.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfiledevice.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_null.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/front_insert_iterator.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qarraydataops.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_allocator.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/mersenne_twister_engine.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfilesystemwatcher.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/dependent_type.h:
 
@@ -3088,6 +3131,10 @@ src/libwalletqt/WalletManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_pthread/_pthread_cond_t.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstorageinfo.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QVariant:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/replace_copy.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:
@@ -3098,6 +3145,8 @@ src/libwalletqt/WalletManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/deque.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsettings.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/ratio:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/remove_if.h:
@@ -3107,8 +3156,6 @@ src/libwalletqt/WalletManager.h:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_trivially_constructible.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_pthread/_pthread_key_t.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qeventtransition.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/iosfwd:
 
@@ -3122,10 +3169,6 @@ src/libwalletqt/WalletManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/ios:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qxmlstream.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qalgorithms.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_fd_isset.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__configuration/platform.h:
@@ -3138,7 +3181,7 @@ src/libwalletqt/WalletManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/xlocale/_time.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmimedatabase.h:
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QDateTime:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__compare/ordering.h:
 
@@ -3146,15 +3189,13 @@ src/libwalletqt/WalletManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/move.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qreadwritelock.h:
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsysinfo.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/forward_list:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__format/format_to_n_result.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/min_element.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/Headers/qtnetwork-config.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__utility/piecewise_construct.h:
 
@@ -3164,13 +3205,13 @@ src/libwalletqt/WalletManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__atomic/cxx_atomic_impl.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtNetwork.framework/Versions/5/Headers/QLocalServer:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/in_out_result.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/make_heap.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/can_extract_key.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qgenericatomic.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/prev_permutation.h:
 
@@ -3184,33 +3225,41 @@ src/libwalletqt/WalletManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/cwchar:
 
-/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/sort_heap.h:
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QSortFilterProxyModel:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qrect.h:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/sort_heap.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/concepts.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/next_permutation.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentthreadengine.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_assert.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/remove_extent.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentreducekernel.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/allocator_arg_t.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/is_sorted_until.h:
 
+src/gui_crypto_stubs.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_mode_t.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/prev.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qprocessordetection.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qfutureinterface.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_mb_cur_max.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/common_reference.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/reverse.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QDeadlineTimer:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/arm/types.h:
 
@@ -3222,13 +3271,11 @@ src/libwalletqt/WalletManager.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/generate_canonical.h:
 
-src/libwalletqt/WalletManager.cpp:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtQml.framework/Versions/5/Headers/QJSValue:
-
 cmake/Deploy.cmake:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/includes.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentrun.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__ranges/view_interface.h:
 
@@ -3236,21 +3283,19 @@ cmake/Deploy.cmake:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/allocate_at_least.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtGui.framework/Versions/5/Headers/qcursor.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_core_convertible.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/__xlocale.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_suseconds_t.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qsemaphore.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/ranges_iterator_traits.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/unordered_map:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/partial_sort_copy.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborarray.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/is_heap.h:
 
@@ -3272,11 +3317,11 @@ src/qt/TailsOS.h:
 
 src/libwalletqt/AddressBook.cpp:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qatomic.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/traits.h:
 
 src/TranslationManager.cpp:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qobjectdefs.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__bit_reference:
 
@@ -3286,11 +3331,9 @@ src/TranslationManager.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/find.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmimedata.h:
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qcborstreamreader.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/fill.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmetaobject.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__atomic/atomic.h:
 
@@ -3298,31 +3341,25 @@ src/TranslationManager.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/count_if.h:
 
-/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/allocator_traits.h:
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qdiriterator.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringlist.h:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/allocator_traits.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/aliasing_iterator.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/count.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qmutex.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrent_global.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__tuple/tuple_like_ext.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QVariantMap:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/fdim.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/copy.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qregexp.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__compare/compare_three_way.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/find_if_not.h:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtWidgets.framework/Versions/5/Headers/qtwidgetsglobal.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_blksize_t.h:
 
@@ -3334,7 +3371,11 @@ src/TranslationManager.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/arm/_types.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qtextstream.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/partition.h:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qresource.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__thread/support.h:
 
@@ -3350,13 +3391,15 @@ src/TranslationManager.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__charconv/to_chars_base_10.h:
 
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QPair:
+
+/usr/local/Cellar/qt@5/5.15.18/lib/QtConcurrent.framework/Versions/5/Headers/qtconcurrentexception.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/fill_n.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/any_of.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/initializer_list:
-
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/QDeadlineTimer:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/pop_heap.h:
 
@@ -3374,15 +3417,17 @@ src/model/SubaddressModel.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/abs.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qhash.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_types/_locale_t.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qstringliteral.h:
+/usr/local/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qflags.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/error_functions.h:
 
-/opt/homebrew/Cellar/qt@5/5.15.18/lib/QtCore.framework/Versions/5/Headers/qglobalstatic.h:
+/usr/local/opt/qt@5/lib/cmake/Qt5Concurrent/Qt5ConcurrentConfigVersion.cmake:
+
+src/libwalletqt/WalletManager.h:
+
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/equal.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__chrono/convert_to_timespec.h:
 

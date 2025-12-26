@@ -985,30 +985,6 @@ qt/TailsOS.cpp.s:
 	cd /Users/traaitt/Documents/GitHub/monero-gui && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/traaittwallet++.dir/build.make src/CMakeFiles/traaittwallet++.dir/qt/TailsOS.cpp.s
 .PHONY : qt/TailsOS.cpp.s
 
-qt/downloader.o: qt/downloader.cpp.o
-.PHONY : qt/downloader.o
-
-# target to build an object file
-qt/downloader.cpp.o:
-	cd /Users/traaitt/Documents/GitHub/monero-gui && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/traaittwallet++.dir/build.make src/CMakeFiles/traaittwallet++.dir/qt/downloader.cpp.o
-.PHONY : qt/downloader.cpp.o
-
-qt/downloader.i: qt/downloader.cpp.i
-.PHONY : qt/downloader.i
-
-# target to preprocess a source file
-qt/downloader.cpp.i:
-	cd /Users/traaitt/Documents/GitHub/monero-gui && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/traaittwallet++.dir/build.make src/CMakeFiles/traaittwallet++.dir/qt/downloader.cpp.i
-.PHONY : qt/downloader.cpp.i
-
-qt/downloader.s: qt/downloader.cpp.s
-.PHONY : qt/downloader.s
-
-# target to generate assembly for a file
-qt/downloader.cpp.s:
-	cd /Users/traaitt/Documents/GitHub/monero-gui && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/traaittwallet++.dir/build.make src/CMakeFiles/traaittwallet++.dir/qt/downloader.cpp.s
-.PHONY : qt/downloader.cpp.s
-
 qt/ipc.o: qt/ipc.cpp.o
 .PHONY : qt/ipc.o
 
@@ -1080,30 +1056,6 @@ qt/network.s: qt/network.cpp.s
 qt/network.cpp.s:
 	cd /Users/traaitt/Documents/GitHub/monero-gui && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/traaittwallet++.dir/build.make src/CMakeFiles/traaittwallet++.dir/qt/network.cpp.s
 .PHONY : qt/network.cpp.s
-
-qt/updater.o: qt/updater.cpp.o
-.PHONY : qt/updater.o
-
-# target to build an object file
-qt/updater.cpp.o:
-	cd /Users/traaitt/Documents/GitHub/monero-gui && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/traaittwallet++.dir/build.make src/CMakeFiles/traaittwallet++.dir/qt/updater.cpp.o
-.PHONY : qt/updater.cpp.o
-
-qt/updater.i: qt/updater.cpp.i
-.PHONY : qt/updater.i
-
-# target to preprocess a source file
-qt/updater.cpp.i:
-	cd /Users/traaitt/Documents/GitHub/monero-gui && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/traaittwallet++.dir/build.make src/CMakeFiles/traaittwallet++.dir/qt/updater.cpp.i
-.PHONY : qt/updater.cpp.i
-
-qt/updater.s: qt/updater.cpp.s
-.PHONY : qt/updater.s
-
-# target to generate assembly for a file
-qt/updater.cpp.s:
-	cd /Users/traaitt/Documents/GitHub/monero-gui && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/traaittwallet++.dir/build.make src/CMakeFiles/traaittwallet++.dir/qt/updater.cpp.s
-.PHONY : qt/updater.cpp.s
 
 qt/utils.o: qt/utils.cpp.o
 .PHONY : qt/utils.o
@@ -1265,9 +1217,6 @@ help:
 	@echo "... qt/TailsOS.o"
 	@echo "... qt/TailsOS.i"
 	@echo "... qt/TailsOS.s"
-	@echo "... qt/downloader.o"
-	@echo "... qt/downloader.i"
-	@echo "... qt/downloader.s"
 	@echo "... qt/ipc.o"
 	@echo "... qt/ipc.i"
 	@echo "... qt/ipc.s"
@@ -1277,9 +1226,6 @@ help:
 	@echo "... qt/network.o"
 	@echo "... qt/network.i"
 	@echo "... qt/network.s"
-	@echo "... qt/updater.o"
-	@echo "... qt/updater.i"
-	@echo "... qt/updater.s"
 	@echo "... qt/utils.o"
 	@echo "... qt/utils.i"
 	@echo "... qt/utils.s"

@@ -31,6 +31,7 @@
 #include <QDebug>
 #include <QtCore>
 
+#include "epee/string_tools.h"
 #include "utils.h"
 
 using epee::net_utils::http::fields_list;

@@ -119,13 +119,13 @@ translations/qrc_translations.cpp: translations/monero-core_zh-cn.qm
 translations/qrc_translations.cpp: translations/monero-core_zh-tw.qm
 translations/qrc_translations.cpp: translations/monero-core_zu.qm
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating qrc_translations.cpp"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/rcc --name translations --output /Users/traaitt/Documents/GitHub/monero-gui/translations/qrc_translations.cpp /Users/traaitt/Documents/GitHub/monero-gui/translations/translations.qrc
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/rcc --name translations --output /Users/traaitt/Documents/GitHub/monero-gui/translations/qrc_translations.cpp /Users/traaitt/Documents/GitHub/monero-gui/translations/translations.qrc
 
-translations/translations_autogen/timestamp: /opt/homebrew/opt/qt@5/bin/moc
-translations/translations_autogen/timestamp: /opt/homebrew/opt/qt@5/bin/uic
+translations/translations_autogen/timestamp: /usr/local/opt/qt@5/bin/moc
+translations/translations_autogen/timestamp: /usr/local/opt/qt@5/bin/uic
 translations/translations_autogen/timestamp: translations/CMakeFiles/translations.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Automatic MOC and UIC for target translations"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/bin/cmake -E cmake_autogen /Users/traaitt/Documents/GitHub/monero-gui/translations/CMakeFiles/translations_autogen.dir/AutogenInfo.json Release
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/bin/cmake -E cmake_autogen /Users/traaitt/Documents/GitHub/monero-gui/translations/CMakeFiles/translations_autogen.dir/AutogenInfo.json ""
 	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/bin/cmake -E touch /Users/traaitt/Documents/GitHub/monero-gui/translations/translations_autogen/timestamp
 
 translations/translations.qrc:
@@ -134,195 +134,195 @@ translations/translations.qrc:
 
 translations/monero-core.qm: translations/monero-core.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Generating monero-core.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core.qm
 
 translations/monero-core_af.qm: translations/monero-core_af.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Generating monero-core_af.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_af.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_af.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_af.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_af.qm
 
 translations/monero-core_ar.qm: translations/monero-core_ar.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Generating monero-core_ar.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ar.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ar.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ar.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ar.qm
 
 translations/monero-core_az.qm: translations/monero-core_az.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Generating monero-core_az.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_az.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_az.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_az.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_az.qm
 
 translations/monero-core_bg.qm: translations/monero-core_bg.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Generating monero-core_bg.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_bg.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_bg.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_bg.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_bg.qm
 
 translations/monero-core_bn.qm: translations/monero-core_bn.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Generating monero-core_bn.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_bn.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_bn.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_bn.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_bn.qm
 
 translations/monero-core_cat.qm: translations/monero-core_cat.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Generating monero-core_cat.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_cat.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_cat.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_cat.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_cat.qm
 
 translations/monero-core_cs.qm: translations/monero-core_cs.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Generating monero-core_cs.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_cs.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_cs.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_cs.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_cs.qm
 
 translations/monero-core_da.qm: translations/monero-core_da.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Generating monero-core_da.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_da.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_da.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_da.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_da.qm
 
 translations/monero-core_de.qm: translations/monero-core_de.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Generating monero-core_de.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_de.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_de.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_de.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_de.qm
 
 translations/monero-core_el.qm: translations/monero-core_el.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Generating monero-core_el.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_el.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_el.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_el.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_el.qm
 
 translations/monero-core_eo.qm: translations/monero-core_eo.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Generating monero-core_eo.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_eo.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_eo.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_eo.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_eo.qm
 
 translations/monero-core_es.qm: translations/monero-core_es.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Generating monero-core_es.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_es.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_es.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_es.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_es.qm
 
 translations/monero-core_fa.qm: translations/monero-core_fa.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Generating monero-core_fa.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_fa.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_fa.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_fa.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_fa.qm
 
 translations/monero-core_fi.qm: translations/monero-core_fi.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Generating monero-core_fi.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_fi.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_fi.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_fi.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_fi.qm
 
 translations/monero-core_fr.qm: translations/monero-core_fr.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Generating monero-core_fr.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_fr.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_fr.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_fr.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_fr.qm
 
 translations/monero-core_ga.qm: translations/monero-core_ga.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Generating monero-core_ga.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ga.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ga.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ga.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ga.qm
 
 translations/monero-core_he.qm: translations/monero-core_he.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Generating monero-core_he.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_he.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_he.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_he.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_he.qm
 
 translations/monero-core_hi.qm: translations/monero-core_hi.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Generating monero-core_hi.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_hi.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_hi.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_hi.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_hi.qm
 
 translations/monero-core_hr.qm: translations/monero-core_hr.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Generating monero-core_hr.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_hr.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_hr.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_hr.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_hr.qm
 
 translations/monero-core_hu.qm: translations/monero-core_hu.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Generating monero-core_hu.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_hu.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_hu.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_hu.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_hu.qm
 
 translations/monero-core_id.qm: translations/monero-core_id.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Generating monero-core_id.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_id.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_id.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_id.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_id.qm
 
 translations/monero-core_is.qm: translations/monero-core_is.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Generating monero-core_is.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_is.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_is.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_is.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_is.qm
 
 translations/monero-core_it.qm: translations/monero-core_it.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Generating monero-core_it.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_it.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_it.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_it.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_it.qm
 
 translations/monero-core_ja.qm: translations/monero-core_ja.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Generating monero-core_ja.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ja.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ja.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ja.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ja.qm
 
 translations/monero-core_kmr.qm: translations/monero-core_kmr.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Generating monero-core_kmr.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_kmr.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_kmr.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_kmr.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_kmr.qm
 
 translations/monero-core_ko.qm: translations/monero-core_ko.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Generating monero-core_ko.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ko.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ko.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ko.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ko.qm
 
 translations/monero-core_lt.qm: translations/monero-core_lt.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Generating monero-core_lt.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_lt.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_lt.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_lt.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_lt.qm
 
 translations/monero-core_nb.qm: translations/monero-core_nb.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Generating monero-core_nb.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_nb.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_nb.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_nb.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_nb.qm
 
 translations/monero-core_ne.qm: translations/monero-core_ne.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Generating monero-core_ne.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ne.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ne.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ne.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ne.qm
 
 translations/monero-core_nl.qm: translations/monero-core_nl.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Generating monero-core_nl.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_nl.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_nl.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_nl.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_nl.qm
 
 translations/monero-core_pl.qm: translations/monero-core_pl.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Generating monero-core_pl.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_pl.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_pl.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_pl.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_pl.qm
 
 translations/monero-core_pt-br.qm: translations/monero-core_pt-br.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Generating monero-core_pt-br.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_pt-br.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_pt-br.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_pt-br.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_pt-br.qm
 
 translations/monero-core_pt-pt.qm: translations/monero-core_pt-pt.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Generating monero-core_pt-pt.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_pt-pt.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_pt-pt.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_pt-pt.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_pt-pt.qm
 
 translations/monero-core_ro.qm: translations/monero-core_ro.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Generating monero-core_ro.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ro.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ro.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ro.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ro.qm
 
 translations/monero-core_ru.qm: translations/monero-core_ru.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Generating monero-core_ru.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ru.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ru.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ru.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ru.qm
 
 translations/monero-core_sk.qm: translations/monero-core_sk.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Generating monero-core_sk.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_sk.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_sk.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_sk.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_sk.qm
 
 translations/monero-core_sl.qm: translations/monero-core_sl.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Generating monero-core_sl.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_sl.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_sl.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_sl.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_sl.qm
 
 translations/monero-core_sr.qm: translations/monero-core_sr.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Generating monero-core_sr.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_sr.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_sr.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_sr.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_sr.qm
 
 translations/monero-core_sv.qm: translations/monero-core_sv.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Generating monero-core_sv.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_sv.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_sv.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_sv.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_sv.qm
 
 translations/monero-core_ta.qm: translations/monero-core_ta.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Generating monero-core_ta.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ta.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ta.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ta.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ta.qm
 
 translations/monero-core_tr.qm: translations/monero-core_tr.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_45) "Generating monero-core_tr.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_tr.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_tr.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_tr.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_tr.qm
 
 translations/monero-core_uk.qm: translations/monero-core_uk.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_46) "Generating monero-core_uk.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_uk.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_uk.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_uk.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_uk.qm
 
 translations/monero-core_ur.qm: translations/monero-core_ur.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_47) "Generating monero-core_ur.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ur.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ur.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ur.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_ur.qm
 
 translations/monero-core_vi.qm: translations/monero-core_vi.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_48) "Generating monero-core_vi.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_vi.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_vi.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_vi.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_vi.qm
 
 translations/monero-core_zh-cn.qm: translations/monero-core_zh-cn.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_49) "Generating monero-core_zh-cn.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_zh-cn.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_zh-cn.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_zh-cn.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_zh-cn.qm
 
 translations/monero-core_zh-tw.qm: translations/monero-core_zh-tw.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_50) "Generating monero-core_zh-tw.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_zh-tw.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_zh-tw.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_zh-tw.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_zh-tw.qm
 
 translations/monero-core_zu.qm: translations/monero-core_zu.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_51) "Generating monero-core_zu.qm"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /opt/homebrew/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_zu.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_zu.qm
+	cd /Users/traaitt/Documents/GitHub/monero-gui/translations && /usr/local/opt/qt@5/bin/lrelease -compress -nounfinished -removeidentical /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_zu.ts -qm /Users/traaitt/Documents/GitHub/monero-gui/translations/monero-core_zu.qm
 
 translations/CMakeFiles/translations.dir/codegen:
 .PHONY : translations/CMakeFiles/translations.dir/codegen

@@ -56,6 +56,13 @@
 /Users/traaitt/Documents/GitHub/monero-gui/traaitt/external/argon2/CMakeFiles/install.dir
 /Users/traaitt/Documents/GitHub/monero-gui/traaitt/external/argon2/CMakeFiles/install/local.dir
 /Users/traaitt/Documents/GitHub/monero-gui/traaitt/external/argon2/CMakeFiles/install/strip.dir
+/Users/traaitt/Documents/GitHub/monero-gui/traaitt/external/qrcodegen/CMakeFiles/qrcodegen.dir
+/Users/traaitt/Documents/GitHub/monero-gui/traaitt/external/qrcodegen/CMakeFiles/edit_cache.dir
+/Users/traaitt/Documents/GitHub/monero-gui/traaitt/external/qrcodegen/CMakeFiles/rebuild_cache.dir
+/Users/traaitt/Documents/GitHub/monero-gui/traaitt/external/qrcodegen/CMakeFiles/list_install_components.dir
+/Users/traaitt/Documents/GitHub/monero-gui/traaitt/external/qrcodegen/CMakeFiles/install.dir
+/Users/traaitt/Documents/GitHub/monero-gui/traaitt/external/qrcodegen/CMakeFiles/install/local.dir
+/Users/traaitt/Documents/GitHub/monero-gui/traaitt/external/qrcodegen/CMakeFiles/install/strip.dir
 /Users/traaitt/Documents/GitHub/monero-gui/traaitt/src/CMakeFiles/BlockchainExplorer.dir
 /Users/traaitt/Documents/GitHub/monero-gui/traaitt/src/CMakeFiles/Common.dir
 /Users/traaitt/Documents/GitHub/monero-gui/traaitt/src/CMakeFiles/Config.dir

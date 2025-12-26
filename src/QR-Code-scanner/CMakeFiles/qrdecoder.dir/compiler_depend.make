@@ -17,6 +17,7 @@ src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/Decoder.cpp.o: src/QR-Code-scanner/
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/__wctype.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/__xlocale.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_abort.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_assert.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_bounds.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_ctermid.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_ctype.h \
@@ -794,172 +795,164 @@ src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/Decoder.cpp.o: src/QR-Code-scanner/
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdint.h \
   external/quirc/lib/quirc.h \
   src/QR-Code-scanner/Decoder.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qalgorithms.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qarraydata.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qatomic.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qatomic_cxx11.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qbasicatomic.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qbytearray.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qbytearraylist.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qchar.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qcompilerdetection.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qconfig.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qcontainerfwd.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qcontainertools_impl.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qdatastream.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qflags.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qgenericatomic.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qglobal.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qglobalstatic.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qhashfunctions.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qiodevice.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qiterator.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qline.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qlist.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qlogging.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qmargins.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qmetatype.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qmutex.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qnamespace.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qnumeric.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qobject.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qobject_impl.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qobjectdefs.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qobjectdefs_impl.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qpair.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qpoint.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qprocessordetection.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qrect.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qrefcount.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qregexp.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qscopedpointer.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qsize.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qstring.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qstringalgorithms.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qstringlist.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qstringliteral.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qstringmatcher.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qstringview.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qsysinfo.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qsystemdetection.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qtcore-config.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qtypeinfo.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qvarlengtharray.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qvector.h \
-  /opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qversiontagging.h \
-  /opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/QImage \
-  /opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qcolor.h \
-  /opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qimage.h \
-  /opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qmatrix.h \
-  /opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qpaintdevice.h \
-  /opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qpixelformat.h \
-  /opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qpolygon.h \
-  /opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qregion.h \
-  /opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qrgb.h \
-  /opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qrgba64.h \
-  /opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qtgui-config.h \
-  /opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qtguiglobal.h \
-  /opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qtransform.h \
-  /opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qwindowdefs.h
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qalgorithms.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qarraydata.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qatomic.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qatomic_cxx11.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qbasicatomic.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qbytearray.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qbytearraylist.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qchar.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qcompilerdetection.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qconfig.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qcontainerfwd.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qcontainertools_impl.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qdatastream.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qflags.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qgenericatomic.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qglobal.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qglobalstatic.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qhashfunctions.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qiodevice.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qiterator.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qline.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qlist.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qlogging.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qmargins.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qmetatype.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qmutex.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qnamespace.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qnumeric.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qobject.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qobject_impl.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qobjectdefs.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qobjectdefs_impl.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qpair.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qpoint.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qprocessordetection.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qrect.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qrefcount.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qregexp.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qscopedpointer.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qsize.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qstring.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qstringalgorithms.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qstringlist.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qstringliteral.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qstringmatcher.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qstringview.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qsysinfo.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qsystemdetection.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qtcore-config.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qtypeinfo.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qvarlengtharray.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qvector.h \
+  /usr/local/opt/qt@5/lib/QtCore.framework/Headers/qversiontagging.h \
+  /usr/local/opt/qt@5/lib/QtGui.framework/Headers/QImage \
+  /usr/local/opt/qt@5/lib/QtGui.framework/Headers/qcolor.h \
+  /usr/local/opt/qt@5/lib/QtGui.framework/Headers/qimage.h \
+  /usr/local/opt/qt@5/lib/QtGui.framework/Headers/qmatrix.h \
+  /usr/local/opt/qt@5/lib/QtGui.framework/Headers/qpaintdevice.h \
+  /usr/local/opt/qt@5/lib/QtGui.framework/Headers/qpixelformat.h \
+  /usr/local/opt/qt@5/lib/QtGui.framework/Headers/qpolygon.h \
+  /usr/local/opt/qt@5/lib/QtGui.framework/Headers/qregion.h \
+  /usr/local/opt/qt@5/lib/QtGui.framework/Headers/qrgb.h \
+  /usr/local/opt/qt@5/lib/QtGui.framework/Headers/qrgba64.h \
+  /usr/local/opt/qt@5/lib/QtGui.framework/Headers/qtgui-config.h \
+  /usr/local/opt/qt@5/lib/QtGui.framework/Headers/qtguiglobal.h \
+  /usr/local/opt/qt@5/lib/QtGui.framework/Headers/qtransform.h \
+  /usr/local/opt/qt@5/lib/QtGui.framework/Headers/qwindowdefs.h
 
 src/QR-Code-scanner/CMakeFiles/qrdecoder.dir/qrdecoder_autogen/mocs_compilation.cpp.o: src/QR-Code-scanner/qrdecoder_autogen/mocs_compilation.cpp
 
 
-/opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qwindowdefs.h:
+/usr/local/opt/qt@5/lib/QtGui.framework/Headers/qtransform.h:
 
-/opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qtguiglobal.h:
+/usr/local/opt/qt@5/lib/QtGui.framework/Headers/qtguiglobal.h:
 
-/opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qtgui-config.h:
+/usr/local/opt/qt@5/lib/QtGui.framework/Headers/qtgui-config.h:
 
-/opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qrgba64.h:
+/usr/local/opt/qt@5/lib/QtGui.framework/Headers/qrgba64.h:
 
-/opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qrgb.h:
+/usr/local/opt/qt@5/lib/QtGui.framework/Headers/qrgb.h:
 
-/opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qregion.h:
+/usr/local/opt/qt@5/lib/QtGui.framework/Headers/qpixelformat.h:
 
-/opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qpolygon.h:
+/usr/local/opt/qt@5/lib/QtGui.framework/Headers/qpaintdevice.h:
 
-/opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qpixelformat.h:
+/usr/local/opt/qt@5/lib/QtGui.framework/Headers/qimage.h:
 
-/opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qmatrix.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qvarlengtharray.h:
 
-/opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qcolor.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qtypeinfo.h:
 
-/opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/QImage:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qtcore-config.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qversiontagging.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qsystemdetection.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qtypeinfo.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qsysinfo.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qtcore-config.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qstringview.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qsysinfo.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qstringalgorithms.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qstringmatcher.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qstring.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qstringliteral.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qsize.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qstring.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qrect.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qsize.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qprocessordetection.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qregexp.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qpair.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qrect.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qobject_impl.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qprocessordetection.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qobject.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qobject_impl.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qmutex.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qnamespace.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qmetatype.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qmutex.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qmargins.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qmetatype.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qlist.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qlogging.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qline.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qlist.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qiodevice.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qline.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qglobalstatic.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qiterator.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qglobal.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qiodevice.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qflags.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qhashfunctions.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qdatastream.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qglobalstatic.h:
+/usr/local/opt/qt@5/lib/QtGui.framework/Headers/qwindowdefs.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qglobal.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qcontainerfwd.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qgenericatomic.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qchar.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qflags.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qbytearraylist.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qdatastream.h:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__thread/poll_with_backoff.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qcontainertools_impl.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qbytearray.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qcontainerfwd.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qatomic.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qchar.h:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_fd_set.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qbytearraylist.h:
-
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qbytearray.h:
-
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qstringview.h:
-
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qpair.h:
-
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qatomic_cxx11.h:
-
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qalgorithms.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qarraydata.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/make_heap.h:
 
 external/quirc/lib/quirc.h:
+
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qconfig.h:
 
 /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdint.h:
 
@@ -1000,8 +993,6 @@ external/quirc/lib/quirc.h:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_pthread/_pthread_types.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/wait.h:
-
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qobjectdefs_impl.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/types.h:
 
@@ -1073,8 +1064,6 @@ external/quirc/lib/quirc.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_fd_setsize.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qstringlist.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_fd_clr.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_errno_t.h:
@@ -1088,8 +1077,6 @@ external/quirc/lib/quirc.h:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_blkcnt_t.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types.h:
-
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qrefcount.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_symbol_aliasing.h:
 
@@ -1107,10 +1094,6 @@ src/QR-Code-scanner/qrdecoder_autogen/mocs_compilation.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_ucontext.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qvector.h:
-
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qobject.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_pthread/_pthread_condattr_t.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/lower_bound.h:
@@ -1124,6 +1107,8 @@ src/QR-Code-scanner/qrdecoder_autogen/mocs_compilation.cpp:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_ino64_t.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_pthread/_pthread_mutexattr_t.h:
+
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qstringmatcher.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/ranges_copy.h:
 
@@ -1208,6 +1193,8 @@ src/QR-Code-scanner/qrdecoder_autogen/mocs_compilation.cpp:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__system_error/system_error.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/map:
+
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qobjectdefs_impl.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h:
 
@@ -1295,6 +1282,8 @@ src/QR-Code-scanner/qrdecoder_autogen/mocs_compilation.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__utility/integer_sequence.h:
 
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qiterator.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/appleapiopts.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/climits:
@@ -1304,6 +1293,8 @@ src/QR-Code-scanner/qrdecoder_autogen/mocs_compilation.cpp:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/move_backward.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__utility/exception_guard.h:
+
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qatomic_cxx11.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/pointer_to_binary_function.h:
 
@@ -1383,13 +1374,13 @@ src/QR-Code-scanner/qrdecoder_autogen/mocs_compilation.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_void.h:
 
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qnamespace.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_valid_expansion.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_constant_evaluated.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_union.h:
-
-/opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qpaintdevice.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__cstddef/max_align_t.h:
 
@@ -1432,6 +1423,8 @@ src/QR-Code-scanner/qrdecoder_autogen/mocs_compilation.cpp:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_referenceable.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_reference_wrapper.h:
+
+/usr/local/opt/qt@5/lib/QtGui.framework/Headers/qpolygon.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_reference.h:
 
@@ -1500,8 +1493,6 @@ src/QR-Code-scanner/qrdecoder_autogen/mocs_compilation.cpp:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_array.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/variant:
-
-/opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qimage.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_arithmetic.h:
 
@@ -1573,6 +1564,8 @@ src/QR-Code-scanner/qrdecoder_autogen/mocs_compilation.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__tuple/tuple_indices.h:
 
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qstringliteral.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/numeric:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/minmax.h:
@@ -1605,6 +1598,8 @@ src/QR-Code-scanner/qrdecoder_autogen/mocs_compilation.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__string/constexpr_c_functions.h:
 
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qcontainertools_impl.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__std_mbstate_t.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__split_buffer:
@@ -1631,13 +1626,19 @@ src/QR-Code-scanner/qrdecoder_autogen/mocs_compilation.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__ranges/data.h:
 
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/aligned_union.h:
+
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/concepts:
+
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/find_if.h:
+
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__ranges/container_compatible_range.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__ranges/access.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_equality_comparable.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/log2.h:
-
-/opt/homebrew/opt/qt@5/lib/QtGui.framework/Headers/qtransform.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/is_valid.h:
 
@@ -1669,10 +1670,6 @@ src/QR-Code-scanner/qrdecoder_autogen/mocs_compilation.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/stdint.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qsystemdetection.h:
-
-/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__thread/poll_with_backoff.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_string.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/back_insert_iterator.h:
@@ -1700,8 +1697,6 @@ src/QR-Code-scanner/qrdecoder_autogen/mocs_compilation.cpp:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/rounding_functions.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/min_max.h:
-
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qscopedpointer.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/inverse_trigonometric_functions.h:
 
@@ -1737,7 +1732,7 @@ src/QR-Code-scanner/qrdecoder_autogen/mocs_compilation.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/readable_traits.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qobjectdefs.h:
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qobjectdefs.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__thread/support/pthread.h:
 
@@ -1757,7 +1752,11 @@ src/QR-Code-scanner/qrdecoder_autogen/mocs_compilation.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/next.h:
 
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qstringlist.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/cstring:
+
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qalgorithms.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_ssize_t.h:
 
@@ -1803,6 +1802,8 @@ src/QR-Code-scanner/qrdecoder_autogen/mocs_compilation.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/typeinfo:
 
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qvector.h:
+
 src/QR-Code-scanner/Decoder.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__hash_table:
@@ -1816,6 +1817,8 @@ src/QR-Code-scanner/Decoder.cpp:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/string.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/inverse_hyperbolic_functions.h:
+
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qbasicatomic.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__atomic/is_always_lock_free.h:
 
@@ -1842,8 +1845,6 @@ src/QR-Code-scanner/Decoder.cpp:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/memory.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/ios.h:
-
-/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_fd_set.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/algorithm:
 
@@ -1905,11 +1906,9 @@ src/QR-Code-scanner/Decoder.cpp:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__format/parser_std_format_spec.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qnumeric.h:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/binary_function.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__concepts/convertible_to.h:
-
-/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/binary_function.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_unbounded_array.h:
 
@@ -1993,6 +1992,8 @@ src/QR-Code-scanner/Decoder.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/reference_wrapper.h:
 
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qscopedpointer.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__mutex/tag_types.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/temporary_buffer.h:
@@ -2025,6 +2026,8 @@ src/QR-Code-scanner/Decoder.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/istream_iterator.h:
 
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qhashfunctions.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/i386/_endian.h:
@@ -2033,13 +2036,15 @@ src/QR-Code-scanner/Decoder.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__concepts/movable.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qconfig.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__cstddef/nullptr_t.h:
+
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/iterator_traits.h:
+
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_trivially_constructible.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uses_allocator.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qbasicatomic.h:
+/usr/local/opt/qt@5/lib/QtGui.framework/Headers/qcolor.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/partition_point.h:
 
@@ -2093,6 +2098,8 @@ src/QR-Code-scanner/Decoder.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/max.h:
 
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qcompilerdetection.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__bit/rotate.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/builtin_new_allocator.h:
@@ -2131,11 +2138,13 @@ src/QR-Code-scanner/Decoder.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__atomic/atomic_sync.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qarraydata.h:
+/usr/local/opt/qt@5/lib/QtGui.framework/Headers/QImage:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__math/gamma.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__atomic/atomic_lock_free.h:
+
+/usr/local/opt/qt@5/lib/QtGui.framework/Headers/qregion.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__mutex/mutex.h:
 
@@ -2170,8 +2179,6 @@ src/QR-Code-scanner/Decoder.h:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/swap_ranges.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/assert.h:
-
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qcompilerdetection.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/cerrno:
 
@@ -2241,6 +2248,8 @@ src/QR-Code-scanner/Decoder.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_pthread/_pthread_cond_t.h:
 
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qrefcount.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/replace_copy.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:
@@ -2268,12 +2277,6 @@ src/QR-Code-scanner/Decoder.h:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/minmax_element.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/ios:
-
-/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/concepts:
-
-/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__ranges/container_compatible_range.h:
-
-/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/find_if.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/none_of.h:
 
@@ -2307,11 +2310,15 @@ src/QR-Code-scanner/Decoder.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/concepts.h:
 
+/usr/local/opt/qt@5/lib/QtGui.framework/Headers/qmatrix.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/forward_list:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/min_element.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__format/format_to_n_result.h:
+
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_assert.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/next_permutation.h:
 
@@ -2323,15 +2330,9 @@ src/QR-Code-scanner/Decoder.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/copy_move_common.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qstringalgorithms.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__atomic/cxx_atomic_impl.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/in_out_result.h:
-
-/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/iterator_traits.h:
-
-/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_trivially_constructible.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_pthread/_pthread_key_t.h:
 
@@ -2385,9 +2386,13 @@ src/QR-Code-scanner/Decoder.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/copy.h:
 
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qlogging.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__compare/compare_three_way.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/find_if_not.h:
+
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qversiontagging.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/hash.h:
 
@@ -2395,13 +2400,13 @@ src/QR-Code-scanner/Decoder.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/unwrap_iter.h:
 
-/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/aligned_union.h:
-
 src/QR-Code-scanner/CMakeLists.txt:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__compare/synth_three_way.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/find.h:
+
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qregexp.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/fill.h:
 
@@ -2437,8 +2442,6 @@ src/QR-Code-scanner/CMakeLists.txt:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/pop_heap.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qatomic.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/remove_extent.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/allocator_arg_t.h:
@@ -2454,8 +2457,6 @@ src/QR-Code-scanner/CMakeLists.txt:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/nat.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__format/format_parse_context.h:
-
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qvarlengtharray.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/partition_copy.h:
 
@@ -2521,11 +2522,11 @@ src/QR-Code-scanner/CMakeLists.txt:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/string.h:
 
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qmargins.h:
-
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/count.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/aliasing_iterator.h:
+
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qnumeric.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_execution_policy.h:
 
@@ -2536,8 +2537,6 @@ src/QR-Code-scanner/CMakeLists.txt:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__atomic/atomic.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__concepts/invocable.h:
-
-/opt/homebrew/opt/qt@5/lib/QtCore.framework/Headers/qpoint.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/malloc/_ptrcheck.h:
 
@@ -2559,6 +2558,8 @@ src/QR-Code-scanner/CMakeLists.txt:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/iter_swap.h:
 
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qgenericatomic.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/segmented_iterator.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__cstddef/ptrdiff_t.h:
@@ -2574,6 +2575,8 @@ src/QR-Code-scanner/CMakeLists.txt:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_wctype.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/unique.h:
+
+/usr/local/opt/qt@5/lib/QtCore.framework/Headers/qpoint.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/align.h:
 

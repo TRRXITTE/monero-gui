@@ -68,11 +68,11 @@ include src/CMakeFiles/traaittwallet++_autogen.dir/progress.make
 
 src/CMakeFiles/traaittwallet++_autogen: src/traaittwallet++_autogen/timestamp
 
-src/traaittwallet++_autogen/timestamp: /opt/homebrew/opt/qt@5/bin/moc
-src/traaittwallet++_autogen/timestamp: /opt/homebrew/opt/qt@5/bin/uic
+src/traaittwallet++_autogen/timestamp: /usr/local/opt/qt@5/bin/moc
+src/traaittwallet++_autogen/timestamp: /usr/local/opt/qt@5/bin/uic
 src/traaittwallet++_autogen/timestamp: src/CMakeFiles/traaittwallet++_autogen.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/traaitt/Documents/GitHub/monero-gui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target traaittwallet++"
-	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /opt/homebrew/bin/cmake -E cmake_autogen /Users/traaitt/Documents/GitHub/monero-gui/src/CMakeFiles/traaittwallet++_autogen.dir/AutogenInfo.json Release
+	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /opt/homebrew/bin/cmake -E cmake_autogen /Users/traaitt/Documents/GitHub/monero-gui/src/CMakeFiles/traaittwallet++_autogen.dir/AutogenInfo.json ""
 	cd /Users/traaitt/Documents/GitHub/monero-gui/src && /opt/homebrew/bin/cmake -E touch /Users/traaitt/Documents/GitHub/monero-gui/src/traaittwallet++_autogen/timestamp
 
 src/CMakeFiles/traaittwallet++_autogen.dir/codegen:
