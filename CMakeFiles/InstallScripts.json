@@ -1,0 +1,20 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/traaitt/Documents/GitHub/monero-gui/cmake_install.cmake",
+		"/Users/traaitt/Documents/GitHub/monero-gui/traaitt/cmake_install.cmake",
+		"/Users/traaitt/Documents/GitHub/monero-gui/traaitt/external/cmake_install.cmake",
+		"/Users/traaitt/Documents/GitHub/monero-gui/traaitt/external/miniupnpc/cmake_install.cmake",
+		"/Users/traaitt/Documents/GitHub/monero-gui/traaitt/external/cryptopp/cmake_install.cmake",
+		"/Users/traaitt/Documents/GitHub/monero-gui/traaitt/external/zstd/cmake_install.cmake",
+		"/Users/traaitt/Documents/GitHub/monero-gui/traaitt/external/lz4/cmake_install.cmake",
+		"/Users/traaitt/Documents/GitHub/monero-gui/traaitt/external/argon2/cmake_install.cmake",
+		"/Users/traaitt/Documents/GitHub/monero-gui/traaitt/src/cmake_install.cmake",
+		"/Users/traaitt/Documents/GitHub/monero-gui/external/cmake_install.cmake",
+		"/Users/traaitt/Documents/GitHub/monero-gui/translations/cmake_install.cmake",
+		"/Users/traaitt/Documents/GitHub/monero-gui/src/cmake_install.cmake",
+		"/Users/traaitt/Documents/GitHub/monero-gui/src/QR-Code-scanner/cmake_install.cmake",
+		"/Users/traaitt/Documents/GitHub/monero-gui/src/zxcvbn-c/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

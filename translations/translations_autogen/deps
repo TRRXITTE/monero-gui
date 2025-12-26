@@ -1,0 +1,9 @@
+translations_autogen/timestamp: \
+	/Users/traaitt/Documents/GitHub/monero-gui/translations/CMakeLists.txt \
+	/opt/homebrew/opt/qt@5/lib/cmake/Qt5Core/Qt5CoreConfig.cmake \
+	/opt/homebrew/opt/qt@5/lib/cmake/Qt5Core/Qt5CoreConfigVersion.cmake \
+	/opt/homebrew/opt/qt@5/lib/cmake/Qt5LinguistTools/Qt5LinguistToolsConfig.cmake \
+	/opt/homebrew/opt/qt@5/lib/cmake/Qt5LinguistTools/Qt5LinguistToolsConfigVersion.cmake \
+	/opt/homebrew/opt/qt@5/lib/cmake/Qt5LinguistTools/Qt5LinguistToolsMacros.cmake \
+	/opt/homebrew/share/cmake/Modules/CMakeParseArguments.cmake \
+	/opt/homebrew/bin/cmake

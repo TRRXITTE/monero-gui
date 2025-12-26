@@ -1,5 +1,6 @@
 add_subdirectory(QR-Code-scanner)
-add_subdirectory(openpgp)
+# openpgp disabled - requires Monero epee library not available in TRAAITT
+# add_subdirectory(openpgp)
 add_subdirectory(zxcvbn-c)
 
 qt5_add_resources(RESOURCES ../qml.qrc)
@@ -66,37 +67,37 @@ if(APPLE)
     list(APPEND RESOURCES ${ICON})
 endif()
 
-set(monero_wallet_gui_sources
+set(traaitt_wallet_gui_sources
     ${SOURCE_FILES}
     ${RESOURCES}
 )
 
 if(NOT ANDROID)
-    add_executable(monero-wallet-gui ${EXECUTABLE_FLAG} ${monero_wallet_gui_sources})
+    add_executable(traaittwallet++ ${EXECUTABLE_FLAG} ${traaitt_wallet_gui_sources})
 else()
-    add_library(monero-wallet-gui SHARED ${monero_wallet_gui_sources})
-    set_target_properties(monero-wallet-gui PROPERTIES COMPILE_DEFINITIONS "ANDROID")
+    add_library(traaittwallet++ SHARED ${traaitt_wallet_gui_sources})
+    set_target_properties(traaittwallet++ PROPERTIES COMPILE_DEFINITIONS "ANDROID")
 endif()
 
-set_target_properties(monero-wallet-gui PROPERTIES
+set_target_properties(traaittwallet++ PROPERTIES
     RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/bin"
     MACOSX_BUNDLE TRUE
     MACOSX_BUNDLE_INFO_PLIST "${CMAKE_SOURCE_DIR}/share/Info.plist"
 )
 
 # OpenGL
-target_include_directories(monero-wallet-gui PUBLIC ${OPENGL_INCLUDE_DIR})
+target_include_directories(traaittwallet++ PUBLIC ${OPENGL_INCLUDE_DIR})
 message(STATUS "OpenGL: include dir at ${OPENGL_INCLUDE_DIR}")
 message(STATUS "OpenGL: libraries at ${OPENGL_LIBRARIES}")
 
-target_include_directories(monero-wallet-gui PUBLIC ${Qt5Gui_PRIVATE_INCLUDE_DIRS})
+target_include_directories(traaittwallet++ PUBLIC ${Qt5Gui_PRIVATE_INCLUDE_DIRS})
 
-target_include_directories(monero-wallet-gui PUBLIC
-	${CMAKE_SOURCE_DIR}/monero/include
-    ${CMAKE_SOURCE_DIR}/monero/src
-    ${CMAKE_SOURCE_DIR}/monero/external/easylogging++
-    ${CMAKE_SOURCE_DIR}/monero/contrib/epee/include
-    ${CMAKE_SOURCE_DIR}/monero/external/qrcodegen
+target_include_directories(traaittwallet++ PUBLIC
+	${CMAKE_SOURCE_DIR}/traaitt/include
+    ${CMAKE_SOURCE_DIR}/traaitt/src
+    ${CMAKE_SOURCE_DIR}/traaitt/external/easylogging++
+    ${CMAKE_SOURCE_DIR}/traaitt/contrib/epee/include
+    ${CMAKE_SOURCE_DIR}/traaitt/external/qrcodegen
 	${CMAKE_CURRENT_SOURCE_DIR}
 	${CMAKE_CURRENT_SOURCE_DIR}/daemon
     ${CMAKE_CURRENT_SOURCE_DIR}/p2pool
@@ -107,7 +108,7 @@ target_include_directories(monero-wallet-gui PUBLIC
     ${X11_INCLUDE_DIR}
 )
 
-target_compile_definitions(monero-wallet-gui
+target_compile_definitions(traaittwallet++
 	PUBLIC
 	${Qt5Widgets_DEFINITIONS}
     ${Qt5Qml_DEFINITIONS}
@@ -118,12 +119,12 @@ if(APPLE)
         execute_process(COMMAND brew --prefix icu4c OUTPUT_VARIABLE ICU_ROOT OUTPUT_STRIP_TRAILING_WHITESPACE)
     endif()
     find_package(ICU REQUIRED COMPONENTS data i18n uc)
-    target_link_directories(monero-wallet-gui PRIVATE ${ICU_ROOT}/lib)
+    target_link_directories(traaittwallet++ PRIVATE ${ICU_ROOT}/lib)
 endif()
 
 set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} ${Qt5Widgets_EXECUTABLE_COMPILE_FLAGS}")
 
-target_link_libraries(monero-wallet-gui
+target_link_libraries(traaittwallet++
     epee
     common
     net
@@ -132,20 +133,20 @@ target_link_libraries(monero-wallet-gui
     easylogging
     ${QT5_LIBRARIES}
     ${EXTRA_LIBRARIES}
-    openpgp
+    # openpgp  # Disabled - requires Monero epee library
     qrdecoder
     translations
     zxcvbn
 )
 
 if(X11_FOUND)
-    target_link_libraries(monero-wallet-gui ${X11_LIBRARIES})
+    target_link_libraries(traaittwallet++ ${X11_LIBRARIES})
 endif()
 
 if(WITH_SCANNER)
-    target_link_libraries(monero-wallet-gui qrscanner)
+    target_link_libraries(traaittwallet++ qrscanner)
     if(LINUX AND NOT ANDROID)
-        target_link_libraries(monero-wallet-gui
+        target_link_libraries(traaittwallet++
             jpeg
             v4l2
             v4lconvert
@@ -154,10 +155,10 @@ if(WITH_SCANNER)
     endif()
 endif()
 
-add_custom_command(TARGET monero-wallet-gui POST_BUILD COMMAND ${CMAKE_COMMAND} -E copy $<TARGET_FILE:daemon> $<TARGET_FILE_DIR:monero-wallet-gui>)
+add_custom_command(TARGET traaittwallet++ POST_BUILD COMMAND ${CMAKE_COMMAND} -E copy $<TARGET_FILE:TurtleCoind> $<TARGET_FILE_DIR:traaittwallet++>)
 
 include(Deploy)
 
-install(TARGETS monero-wallet-gui
+install(TARGETS traaittwallet++
     DESTINATION bin
 )

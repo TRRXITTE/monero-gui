@@ -1,0 +1,5 @@
+qrdecoder_autogen/timestamp: \
+	/Users/traaitt/Documents/GitHub/monero-gui/src/QR-Code-scanner/CMakeLists.txt \
+	/Users/traaitt/Documents/GitHub/monero-gui/src/QR-Code-scanner/Decoder.cpp \
+	/Users/traaitt/Documents/GitHub/monero-gui/src/QR-Code-scanner/Decoder.h \
+	/opt/homebrew/bin/cmake

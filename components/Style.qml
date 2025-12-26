@@ -18,7 +18,15 @@ QtObject {
     property string orange: "#FF6C3C"
     property string white: "#FFFFFF"
     property string green: "#2EB358"
-    property string moneroGrey: "#4C4C4C"
+
+    // TRAAITT color palette
+    property string traaittGold: "#FFD700"
+    property string traaittGoldDark: "#DAA520"
+    property string traaittGoldLight: "#FFF8DC"
+    property string traaittViolet: "#9966CC"
+    property string traaittVioletDark: "#7851A9"
+    property string traaittVioletLight: "#E6D9F2"
+
     property string warningColor: "orange"
 
     property string defaultFontColor: blackTheme ? _b_defaultFontColor : _w_defaultFontColor
@@ -99,13 +107,13 @@ QtObject {
     property string _b_inputBorderColorInActive: Qt.rgba(255, 255, 255, 0.32)
     property string _b_inputBorderColorInvalid: Qt.rgba(255, 0, 0, 0.40)
 
-    property string _b_buttonBackgroundColor: "#FA6800"
-    property string _b_buttonBackgroundColorHover: "#E65E00"
+    property string _b_buttonBackgroundColor: "#FFD700"
+    property string _b_buttonBackgroundColorHover: "#DAA520"
     property string _b_buttonBackgroundColorDisabled: "#707070"
     property string _b_buttonBackgroundColorDisabledHover: "#808080"
     property string _b_buttonInlineBackgroundColor: "#707070"
     property string _b_buttonInlineBackgroundColorHover: "#808080"
-    property string _b_buttonTextColor: "white"
+    property string _b_buttonTextColor: "black"
     property string _b_buttonTextColorDisabled: "black"
     property string _b_buttonSecondaryBackgroundColor: "#707070"
     property string _b_buttonSecondaryBackgroundColorHover: "#808080"
@@ -161,13 +169,13 @@ QtObject {
     property string _w_inputBorderColorInActive: Qt.rgba(0, 0, 0, 0.16)
     property string _w_inputBorderColorInvalid: Qt.rgba(255, 0, 0, 0.50)
 
-    property string _w_buttonBackgroundColor: "#FA6800"
-    property string _w_buttonBackgroundColorHover: "#E65E00"
+    property string _w_buttonBackgroundColor: "#FFD700"
+    property string _w_buttonBackgroundColorHover: "#DAA520"
     property string _w_buttonBackgroundColorDisabled: "#bbbbbb"
     property string _w_buttonBackgroundColorDisabledHover: "#D1D1D1"
     property string _w_buttonInlineBackgroundColor: "#d9d9d9"
     property string _w_buttonInlineBackgroundColorHover: "#C8C8C8"
-    property string _w_buttonTextColor: "white"
+    property string _w_buttonTextColor: "black"
     property string _w_buttonTextColorDisabled: "black"
     property string _w_buttonSecondaryBackgroundColor: "#d9d9d9"
     property string _w_buttonSecondaryBackgroundColorHover: "#C8C8C8"

@@ -1,0 +1,5 @@
+zxcvbn_autogen/timestamp: \
+	/Users/traaitt/Documents/GitHub/monero-gui/src/zxcvbn-c/CMakeLists.txt \
+	/Users/traaitt/Documents/GitHub/monero-gui/src/zxcvbn-c/zxcvbn.c \
+	/Users/traaitt/Documents/GitHub/monero-gui/src/zxcvbn-c/zxcvbn.h \
+	/opt/homebrew/bin/cmake

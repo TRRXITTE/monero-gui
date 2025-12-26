@@ -36,18 +36,18 @@ import QtGraphicalEffects 1.0
 
 import FontAwesome 1.0
 
-import moneroComponents.Network 1.0
-import moneroComponents.Wallet 1.0
-import moneroComponents.WalletManager 1.0
-import moneroComponents.PendingTransaction 1.0
-import moneroComponents.NetworkType 1.0
-import moneroComponents.Settings 1.0
-import moneroComponents.P2PoolManager 1.0
+import traaittComponents.Network 1.0
+import traaittComponents.Wallet 1.0
+import traaittComponents.WalletManager 1.0
+import traaittComponents.PendingTransaction 1.0
+import traaittComponents.NetworkType 1.0
+import traaittComponents.Settings 1.0
+import traaittComponents.P2PoolManager 1.0
 
 import "components"
-import "components" as MoneroComponents
-import "components/effects" as MoneroEffects
-import "pages/merchant" as MoneroMerchant
+import "components" as TraaittComponents
+import "components/effects" as TraaittEffects
+import "pages/merchant" as TraaittMerchant
 import "wizard"
 import "js/Utils.js" as Utils
 import "js/Windows.js" as Windows
@@ -55,7 +55,7 @@ import "version.js" as Version
 
 ApplicationWindow {
     id: appWindow
-    title: "Monero" +
+    title: "traaittwallet++" +
         (persistentSettings.displayWalletNameInTitleBar && walletName
         ? " - " + walletName
         : "")
@@ -67,7 +67,7 @@ ApplicationWindow {
     property bool hideBalanceForced: false
     property bool ctrlPressed: false
     property alias persistentSettings : persistentSettings
-    property string accountsDir: !persistentSettings.portable ? moneroAccountsDir : persistentSettings.portableFolderName + "/wallets"
+    property string accountsDir: !persistentSettings.portable ? traaittAccountsDir : persistentSettings.portableFolderName + "/wallets"
     property var currentWallet;
     property bool disconnected: currentWallet ? currentWallet.disconnected : false
     property var transaction;
@@ -94,7 +94,7 @@ ApplicationWindow {
     readonly property string localDaemonAddress : "localhost:" + getDefaultDaemonRpcPort(persistentSettings.nettype)
     property string currentDaemonAddress;
     property int disconnectedEpoch: 0
-    property int estimatedBlockchainSize: persistentSettings.pruneBlockchain ? 100 : 225 // GB
+    property int estimatedBlockchainSize: persistentSettings.pruneBlockchain ? 5 : 10 // GB (TRAAITT blockchain is much smaller)
     property alias viewState: rootItem.state
     property string prevSplashText;
     property bool splashDisplayedBeforeButtonRequest;
@@ -1228,7 +1228,7 @@ ApplicationWindow {
     height: screenAvailableHeight > maxWindowHeight
         ? maxWindowHeight
         : Math.min(screenAvailableHeight, 700)
-    color: MoneroComponents.Style.appWindowBackgroundColor
+    color: TraaittComponents.Style.appWindowBackgroundColor
     flags: persistentSettings.customDecorations ? Windows.flagsCustomDecorations : Windows.flags
 
     Timer {
@@ -1516,7 +1516,7 @@ ApplicationWindow {
         property bool lockOnUserInActivity: true
         property int walletMode: 2
         property int lockOnUserInActivityInterval: 10  // minutes
-        property bool blackTheme: MoneroComponents.Style.blackTheme
+        property bool blackTheme: TraaittComponents.Style.blackTheme
         property bool checkForUpdates: true
         property bool autosave: true
         property int autosaveMinutes: 10
@@ -1554,7 +1554,7 @@ ApplicationWindow {
         }
 
         Component.onCompleted: {
-            MoneroComponents.Style.blackTheme = persistentSettings.blackTheme
+            TraaittComponents.Style.blackTheme = persistentSettings.blackTheme
         }
     }
 
@@ -1712,7 +1712,7 @@ ApplicationWindow {
         }
     }
 
-    MoneroComponents.UpdateDialog {
+    TraaittComponents.UpdateDialog {
         id: updateDialog
 
         allowed: !passwordDialog.visible && !inputDialog.visible && !splash.visible
@@ -1720,7 +1720,7 @@ ApplicationWindow {
         y: (parent.height - height) / 2
     }
 
-    MoneroComponents.RemoteNodeDialog {
+    TraaittComponents.RemoteNodeDialog {
         id: remoteNodeDialog
     }
 
@@ -1972,11 +1972,11 @@ ApplicationWindow {
             height: 34
             width: 34
 
-            MoneroEffects.ImageMask {
+            TraaittEffects.ImageMask {
                 anchors.centerIn: parent
                 visible: persistentSettings.customDecorations
                 image: "qrc:///images/resize.png"
-                color: MoneroComponents.Style.defaultFontColor
+                color: TraaittComponents.Style.defaultFontColor
                 width: 12
                 height: 12
                 opacity: (parent.containsMouse || parent.pressed) ? 0.5 : 1.0
@@ -2020,7 +2020,7 @@ ApplicationWindow {
             onMinimizeClicked: appWindow.visibility = Window.Minimized
         }
 
-        MoneroMerchant.MerchantTitlebar {
+        TraaittMerchant.MerchantTitlebar {
             id: titleBarOrange
             visible: persistentSettings.customDecorations && middlePanel.state === "Merchant"
             anchors.left: parent.left
@@ -2048,7 +2048,7 @@ ApplicationWindow {
                 source: "qrc:///images/tip.png"
             }
 
-            MoneroComponents.TextPlain {
+            TraaittComponents.TextPlain {
                 id: content
                 anchors.horizontalCenter: parent.horizontalCenter
                 y: 6
@@ -2165,14 +2165,14 @@ ApplicationWindow {
         anchors.bottom: parent.bottom
         width: statusMessageText.contentWidth + 20
         anchors.horizontalCenter: parent.horizontalCenter
-        color: MoneroComponents.Style.blackTheme ? "black" : "white"
+        color: TraaittComponents.Style.blackTheme ? "black" : "white"
         height: 40
-        MoneroComponents.TextPlain {
+        TraaittComponents.TextPlain {
             id: statusMessageText
             anchors.fill: parent
             anchors.margins: 10
             font.pixelSize: 14
-            color: MoneroComponents.Style.defaultFontColor
+            color: TraaittComponents.Style.defaultFontColor
             themeTransition: false
         }
     }
@@ -2369,11 +2369,11 @@ ApplicationWindow {
     function getDefaultDaemonRpcPort(networkType) {
         switch (parseInt(networkType)) {
             case NetworkType.STAGENET:
-                return 38081;
+                return 24485;  // TRAAITT stagenet
             case NetworkType.TESTNET:
-                return 28081;
+                return 34485;  // TRAAITT testnet
             default:
-                return 18081;
+                return 14485;  // TRAAITT mainnet RPC
         }
     }
 
@@ -2399,10 +2399,10 @@ ApplicationWindow {
         visible: blur.visible
         anchors.fill: parent
         anchors.topMargin: titleBar.height
-        color: MoneroComponents.Style.blackTheme ? "black" : "white"
+        color: TraaittComponents.Style.blackTheme ? "black" : "white"
         opacity: isOpenGL ? 0.3 : inputDialog.visible || splash.visible ? 0.7 : 1.0
 
-        MoneroEffects.ColorTransition {
+        TraaittEffects.ColorTransition {
             targetObj: parent
             blackColor: "black"
             whiteColor: "white"
@@ -2416,77 +2416,77 @@ ApplicationWindow {
 
     // borders on white theme + linux
     Rectangle {
-        visible: isLinux && !MoneroComponents.Style.blackTheme && middlePanel.state !== "Merchant"
+        visible: isLinux && !TraaittComponents.Style.blackTheme && middlePanel.state !== "Merchant"
         z: parent.z + 1
         anchors.left: parent.left
         anchors.top: parent.top
         anchors.bottom: parent.bottom
         width: 1
-        color: MoneroComponents.Style.appWindowBorderColor
+        color: TraaittComponents.Style.appWindowBorderColor
 
-        MoneroEffects.ColorTransition {
+        TraaittEffects.ColorTransition {
             targetObj: parent
-            blackColor: MoneroComponents.Style._b_appWindowBorderColor
-            whiteColor: MoneroComponents.Style._w_appWindowBorderColor
+            blackColor: TraaittComponents.Style._b_appWindowBorderColor
+            whiteColor: TraaittComponents.Style._w_appWindowBorderColor
         }
     }
 
     Rectangle {
-        visible: isLinux && !MoneroComponents.Style.blackTheme && middlePanel.state !== "Merchant"
+        visible: isLinux && !TraaittComponents.Style.blackTheme && middlePanel.state !== "Merchant"
         z: parent.z + 1
         anchors.right: parent.right
         anchors.top: parent.top
         anchors.bottom: parent.bottom
         width: 1
-        color: MoneroComponents.Style.appWindowBorderColor
+        color: TraaittComponents.Style.appWindowBorderColor
 
-        MoneroEffects.ColorTransition {
+        TraaittEffects.ColorTransition {
             targetObj: parent
-            blackColor: MoneroComponents.Style._b_appWindowBorderColor
-            whiteColor: MoneroComponents.Style._w_appWindowBorderColor
+            blackColor: TraaittComponents.Style._b_appWindowBorderColor
+            whiteColor: TraaittComponents.Style._w_appWindowBorderColor
         }
     }
 
     Rectangle {
-        visible: isLinux && !MoneroComponents.Style.blackTheme && middlePanel.state !== "Merchant"
+        visible: isLinux && !TraaittComponents.Style.blackTheme && middlePanel.state !== "Merchant"
         z: parent.z + 1
         anchors.right: parent.right
         anchors.top: parent.top
         anchors.left: parent.left
         height: 1
-        color: MoneroComponents.Style.appWindowBorderColor
+        color: TraaittComponents.Style.appWindowBorderColor
 
-        MoneroEffects.ColorTransition {
+        TraaittEffects.ColorTransition {
             targetObj: parent
-            blackColor: MoneroComponents.Style._b_appWindowBorderColor
-            whiteColor: MoneroComponents.Style._w_appWindowBorderColor
+            blackColor: TraaittComponents.Style._b_appWindowBorderColor
+            whiteColor: TraaittComponents.Style._w_appWindowBorderColor
         }
     }
 
     Rectangle {
-        visible: isLinux && !MoneroComponents.Style.blackTheme && middlePanel.state !== "Merchant"
+        visible: isLinux && !TraaittComponents.Style.blackTheme && middlePanel.state !== "Merchant"
         z: parent.z + 1
         anchors.right: parent.right
         anchors.bottom: parent.bottom
         anchors.left: parent.left
         height: 1
-        color: MoneroComponents.Style.appWindowBorderColor
+        color: TraaittComponents.Style.appWindowBorderColor
 
-        MoneroEffects.ColorTransition {
+        TraaittEffects.ColorTransition {
             targetObj: parent
-            blackColor: MoneroComponents.Style._b_appWindowBorderColor
-            whiteColor: MoneroComponents.Style._w_appWindowBorderColor
+            blackColor: TraaittComponents.Style._b_appWindowBorderColor
+            whiteColor: TraaittComponents.Style._w_appWindowBorderColor
         }
     }
 
-    MoneroComponents.LanguageSidebar {
+    TraaittComponents.LanguageSidebar {
         id: languageSidebar
         dragMargin: 0
         onAboutToShow: previousActiveFocusItem = activeFocusItem;
         onClosed: { if (previousActiveFocusItem) previousActiveFocusItem.forceActiveFocus() }
     }
 
-    MoneroComponents.MenuBar { }
+    TraaittComponents.MenuBar { }
 
     Network {
         id: network

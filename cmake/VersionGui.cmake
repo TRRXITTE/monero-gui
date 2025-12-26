@@ -26,8 +26,21 @@
 # STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF
 # THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+function (get_version_tag_from_git git_exe)
+  execute_process(COMMAND "${git_exe}" rev-parse --short=9 HEAD
+    WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}
+    RESULT_VARIABLE RET
+    OUTPUT_VARIABLE VERSIONTAG
+    OUTPUT_STRIP_TRAILING_WHITESPACE)
+  if(RET)
+    set(VERSIONTAG "unknown" PARENT_SCOPE)
+  else()
+    set(VERSIONTAG "${VERSIONTAG}" PARENT_SCOPE)
+  endif()
+endfunction()
+
 function (write_static_version_header tag)
-    set(VERSION_TAG_GUI "${tag}" CACHE STRING "The tag portion of the Monero GUI software version" FORCE)
+    set(VERSION_TAG_GUI "${tag}" CACHE STRING "The tag portion of the TRAAITT GUI software version" FORCE)
   configure_file("${CMAKE_CURRENT_SOURCE_DIR}/src/version.js.in" "${CMAKE_CURRENT_SOURCE_DIR}/version.js")
 endfunction ()
 

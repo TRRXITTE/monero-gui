@@ -34,13 +34,13 @@ import QtGraphicalEffects 1.0
 import QtQuick.Controls.Styles 1.4
 import QtQuick.Layouts 1.2
 import QtQuick.Dialogs 1.2
-import moneroComponents.Wallet 1.0
+import traaittComponents.Wallet 1.0
 
 import "../js/Wizard.js" as Wizard
 import "../js/Windows.js" as Windows
 import "../js/Utils.js" as Utils
-import "../components" as MoneroComponents
-import "../components/effects/" as MoneroEffects
+import "../components" as TraaittComponents
+import "../components/effects/" as TraaittEffects
 import "../pages"
 
 Rectangle {
@@ -248,15 +248,15 @@ Rectangle {
             }
         ]
 
-        MoneroEffects.GradientBackground {
+        TraaittEffects.GradientBackground {
             anchors.fill: parent
-            fallBackColor: MoneroComponents.Style.middlePanelBackgroundColor
-            initialStartColor: MoneroComponents.Style.wizardBackgroundGradientStart
-            initialStopColor: MoneroComponents.Style.middlePanelBackgroundGradientStop
-            blackColorStart: MoneroComponents.Style._b_wizardBackgroundGradientStart
-            blackColorStop: MoneroComponents.Style._b_middlePanelBackgroundGradientStop
-            whiteColorStart: MoneroComponents.Style._w_wizardBackgroundGradientStart
-            whiteColorStop: MoneroComponents.Style._w_middlePanelBackgroundGradientStop
+            fallBackColor: TraaittComponents.Style.middlePanelBackgroundColor
+            initialStartColor: TraaittComponents.Style.wizardBackgroundGradientStart
+            initialStopColor: TraaittComponents.Style.middlePanelBackgroundGradientStop
+            blackColorStart: TraaittComponents.Style._b_wizardBackgroundGradientStart
+            blackColorStop: TraaittComponents.Style._b_middlePanelBackgroundGradientStop
+            whiteColorStart: TraaittComponents.Style._w_wizardBackgroundGradientStart
+            whiteColorStop: TraaittComponents.Style._w_middlePanelBackgroundGradientStop
             start: Qt.point(0, 0)
             end: Qt.point(height, width)
         }
